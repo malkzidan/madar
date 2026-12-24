@@ -1,0 +1,222 @@
+[
+ {
+  "en": "The purpose of computing is insight, not numbers.",
+  "book": "Numerical Methods for Scientists and Engineers",
+  "author": "Richard Hamming",
+  "year": "1962",
+  "where": "Preface",
+  "what_ar": "كتاب في الطرق العددية كتبه هامنج بعد سنين شغل في لوس ألاموس، وفيه فصل عن إن أصعب حاجة هي اختيار السؤال.",
+  "why_ar": "الرقم اللي بيطلع من البرنامج مش هو الهدف، الفهم هو الهدف.",
+  "what_en": "A numerical-methods textbook Hamming wrote after years at Los Alamos, with a chapter on choosing the right question.",
+  "why_en": "The number the program prints is not the point. The understanding is."
+ },
+ {
+  "en": "Programs must be written for people to read, and only incidentally for machines to execute.",
+  "book": "Structure and Interpretation of Computer Programs",
+  "author": "Harold Abelson and Gerald Jay Sussman",
+  "year": "1985",
+  "where": "Preface",
+  "what_ar": "من أشهر كتب علوم الحاسب: بيعلّم البرمجة من أول مبادئها بلغة Scheme، وبيعتبر البرنامج طريقة لتنظيم الأفكار.",
+  "why_ar": "بيحط القارئ قبل الكمبيوتر، وده عكس اللي بيحصل في معظم الكود اللي بيتكتب.",
+  "what_en": "The book that taught a generation to program from first principles in Scheme, treating a program as organised thought.",
+  "why_en": "It puts the reader before the machine, which is the opposite of most code written today."
+ },
+ {
+  "en": "Adding manpower to a late software project makes it later.",
+  "book": "The Mythical Man-Month",
+  "author": "Fred Brooks",
+  "year": "1975",
+  "where": "Chapter 2",
+  "what_ar": "عن إدارة مشاريع البرمجيات، ومبني على تجربة بروكس في إدارة نظام IBM 360.",
+  "why_ar": "قانون بروكس: الوقت مش بيتقسم على عدد الناس.",
+  "what_en": "Brooks on managing software projects, drawn from his years running IBM's OS/360.",
+  "why_en": "Brooks's law: time does not divide by headcount."
+ },
+ {
+  "en": "All programmers are optimists.",
+  "book": "The Mythical Man-Month",
+  "author": "Fred Brooks",
+  "year": "1975",
+  "where": "Chapter 1",
+  "what_ar": "نفس الكتاب، في أول فصل عن طبيعة شغل البرمجة.",
+  "why_ar": "جملة واحدة بتفسّر ليه الجداول الزمنية بتفشل دايمًا.",
+  "what_en": "The same book, in its first chapter on what programming work is really like.",
+  "why_en": "One sentence that explains why the schedules always slip."
+ },
+ {
+  "en": "The hardest single part of building a software system is deciding precisely what to build.",
+  "book": "The Mythical Man-Month (No Silver Bullet)",
+  "author": "Fred Brooks",
+  "year": "1986",
+  "where": "",
+  "what_ar": "مقال لبروكس اتضم للكتاب بعد كده، وبيقول إن مفيش حل سحري هيخلي بناء البرمجيات أسهل عشر مرات.",
+  "why_ar": "أصعب قرار هو إيه اللي هتبنيه، مش إزاي هتبنيه.",
+  "what_en": "Brooks's essay added to later editions, arguing there is no single trick that makes software ten times easier.",
+  "why_en": "The hard decision is what to build, not how to build it."
+ },
+ {
+  "en": "Everyone knows that debugging is twice as hard as writing a program in the first place.",
+  "book": "The Elements of Programming Style",
+  "author": "Brian Kernighan and P. J. Plauger",
+  "year": "1978",
+  "where": "",
+  "what_ar": "كتاب صغير عن أسلوب كتابة الكود، فيه أمثلة من كود حقيقي وطريقة تحسينه.",
+  "why_ar": "لو التصليح أصعب مرتين، يبقى اكتب الكود وهو بيبقى أوضح من الأول.",
+  "what_en": "A short book on programming style, built from real code and how to improve it.",
+  "why_en": "If fixing is twice as hard, write the code so it is obvious the first time."
+ },
+ {
+  "en": "Science is what we understand well enough to explain to a computer. Art is everything else we do.",
+  "book": "A=B (foreword)",
+  "author": "Donald Knuth",
+  "year": "1996",
+  "where": "",
+  "what_ar": "كتاب عن الهوية الرياضية A=B، ومقدمة كنوث فيه بقت مشهورة لوحدها.",
+  "why_ar": "الخط الفاصل بين العلم والفن عنده هو قدرتك على الشرح لكمبيوتر.",
+  "what_en": "Knuth's foreword to a book about the identity A=B, which became famous on its own.",
+  "why_en": "His line between science and art is whether you can explain it to a machine."
+ },
+ {
+  "en": "C is not a big language, and it is not well served by a big book.",
+  "book": "The C Programming Language",
+  "author": "Brian Kernighan and Dennis Ritchie",
+  "year": "1978",
+  "where": "Preface",
+  "what_ar": "الكتاب اللي عرّف لغة C للعالم، ولسه بيتقرا كمرجع في الأسلوب.",
+  "why_ar": "حجة إن اللغة الكبيرة مش بالضرورة أحسن من الصغيرة.",
+  "what_en": "The book that introduced C to the world and is still read for style.",
+  "why_en": "The argument that a small language does not need a large book, or a large design."
+ },
+ {
+  "en": "The medium is the message.",
+  "book": "Understanding Media",
+  "author": "Marshall McLuhan",
+  "year": "1964",
+  "where": "",
+  "what_ar": "عن الإعلام: الوسيلة نفسها بتغيّر اللي بيوصل، مش بس المحتوى اللي جواها.",
+  "why_ar": "كل منصة جديدة بتغيّر شكل الكلام اللي بيتقال عليها.",
+  "what_en": "McLuhan on media: the channel itself changes what arrives, not only the content inside it.",
+  "why_en": "Every new platform changes the shape of what gets said on it."
+ },
+ {
+  "en": "Any sufficiently advanced technology is indistinguishable from magic.",
+  "book": "Profiles of the Future",
+  "author": "Arthur C. Clarke",
+  "year": "1962",
+  "where": "",
+  "what_ar": "مجموعة مقالات عن مستقبل التكنولوجيا، كتبها كلارك وحدّثها بعد كده.",
+  "why_ar": "بيفسّر ليه التكنولوجيا اللي بنستخدمها كل يوم بقت غير مرئية.",
+  "what_en": "Clarke's essays on the future, written in 1962 and revised later.",
+  "why_en": "It explains why the technology we use every day stops being visible to us."
+ },
+ {
+  "en": "Information is information, not matter or energy.",
+  "book": "Cybernetics",
+  "author": "Norbert Wiener",
+  "year": "1948",
+  "where": "",
+  "what_ar": "الكتاب اللي أسّس علم السيبرنطيقا: التحكم والاتصال في الحيوان والآلة.",
+  "why_ar": "المعلومة مش مادة، وعشان كده قوانينها مختلفة.",
+  "what_en": "The book that founded cybernetics: control and communication in animals and machines.",
+  "why_en": "Information is not a substance, so it does not follow the rules of substances."
+ },
+ {
+  "en": "The world of the future will be an ever more demanding struggle against the limitations of our intelligence, not a comfortable hammock in which we can lie down to be waited upon by our robot slaves.",
+  "book": "The Human Use of Human Beings",
+  "author": "Norbert Wiener",
+  "year": "1950",
+  "where": "",
+  "what_ar": "عن العلاقة بين البشر والآلات في مجتمع بيعتمد على المعلومات، كتبه وينر بعد الحرب العالمية.",
+  "why_ar": "بيحذّر إن المستقبل شغل، مش راحة.",
+  "what_en": "Wiener on people and machines in an information society, written after the Second World War.",
+  "why_en": "The future he saw was work, not rest."
+ },
+ {
+  "en": "Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.",
+  "book": "The Sciences of the Artificial",
+  "author": "Herbert Simon",
+  "year": "1969",
+  "where": "",
+  "what_ar": "عن العلوم اللي بتدرس المصنوع: التصميم والهندسة والاقتصاد وعلوم الحاسب.",
+  "why_ar": "بيوسّع معنى التصميم لأي خطوة بتغيّر الواقع لحاجة أحسن.",
+  "what_en": "Simon on the sciences of the artificial: design, engineering, economics and computing.",
+  "why_en": "It widens design to mean any step that turns what is into what you would rather have."
+ },
+ {
+  "en": "A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.",
+  "book": "Machine Learning",
+  "author": "Tom Mitchell",
+  "year": "1997",
+  "where": "",
+  "what_ar": "الكتاب اللي ثبّت تعريف تعلّم الآلة اللي لسه بيتدرّس لحد اليوم.",
+  "why_ar": "كل نقاش عن التعلّم لسه بيبدأ من التعريف ده.",
+  "what_en": "The textbook that fixed the definition of machine learning still taught today.",
+  "why_en": "Every argument about learning still starts from this sentence."
+ },
+ {
+  "en": "Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction.",
+  "book": "Deep Learning",
+  "author": "Ian Goodfellow, Yoshua Bengio and Aaron Courville",
+  "year": "2016",
+  "where": "",
+  "what_ar": "مرجع الـ deep learning، من الرياضيات الأساسية لحد الأبحاث.",
+  "why_ar": "سطر واحد بيشرح فكرة الطبقات: تمثيلات أعلى فوق بعضها.",
+  "what_en": "The reference book on deep learning, from the mathematics up to the research.",
+  "why_en": "One sentence for the whole idea: layers building higher representations on top of each other."
+ },
+ {
+  "en": "Data are profoundly dumb.",
+  "book": "The Book of Why",
+  "author": "Judea Pearl",
+  "year": "2018",
+  "where": "",
+  "what_ar": "عن الاستدلال السببي: الفرق بين إنك تلاحظ ارتباط وإنك تعرف السبب.",
+  "why_ar": "البيانات لوحدها ما بتجاوبش سؤال ليه.",
+  "what_en": "Pearl on causal inference, and the difference between seeing a correlation and knowing a cause.",
+  "why_en": "Data on its own will not answer the question why."
+ },
+ {
+  "en": "We are drowning in information but starved for knowledge.",
+  "book": "Megatrends",
+  "author": "John Naisbitt",
+  "year": "1982",
+  "where": "",
+  "what_ar": "عن التحوّل من مجتمع صناعي لمجتمع معلومات، ومن أشهر كتب التوقعات في التمانينات.",
+  "why_ar": "الفرق بين كمية المعلومة وفهمها بقى أوضح من أي وقت.",
+  "what_en": "Naisbitt on the shift from an industrial society to an information society.",
+  "why_en": "The gap between the amount of information and the amount of understanding is wider than ever."
+ },
+ {
+  "en": "Above all else show the data.",
+  "book": "The Visual Display of Quantitative Information",
+  "author": "Edward Tufte",
+  "year": "1983",
+  "where": "",
+  "what_ar": "عن تصميم الرسوم البيانية، وبيعتبره كثيرون المرجع الأول في المجال.",
+  "why_ar": "قاعدة واحدة بتختصر الكتاب كله.",
+  "what_en": "Tufte on how to draw charts, still the first reference in the field.",
+  "why_en": "One rule that summarises the book."
+ },
+ {
+  "en": "Two of the most important characteristics of good design are discoverability and understanding.",
+  "book": "The Design of Everyday Things",
+  "author": "Don Norman",
+  "year": "1988",
+  "where": "",
+  "what_ar": "عن التصميم من ناحية اللي بيستخدم، وأشهر كتاب في تصميم المنتجات.",
+  "why_ar": "الحاجة الكويسة تلاقيها وتفهمها من غير دليل.",
+  "what_en": "Norman on design from the user's side, the best known book on product design.",
+  "why_en": "A good thing is one you can find and understand without a manual."
+ },
+ {
+  "en": "We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.",
+  "book": "The Road Ahead",
+  "author": "Bill Gates",
+  "year": "1995",
+  "where": "",
+  "what_ar": "كتاب بيل جيتس عن مستقبل الإنترنت، كتبه في 1995 وحدّثه بعدها.",
+  "why_ar": "قاعدة بتتكرر مع كل موجة تقنية جديدة.",
+  "what_en": "Gates on the future of the internet, written in 1995 and revised after.",
+  "why_en": "The same pattern returns with every new wave of technology."
+ }
+]

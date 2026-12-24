@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>مَدار - AI, from the source</title>
+<link>https://malkzidan.github.io/madar/</link>
+<description>AI, from the source. AI news from the source, in English with the Arabic beside it.</description>
+<language>en</language>
+<lastBuildDate>Thu, 24 Dec 2026 14:27:00 +0000</lastBuildDate>
+<atom:link href="https://malkzidan.github.io/madar/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Jensen Huang says Nvidia will now be a frontier AI model company / جنسن هوانغ: إنفيديا بقت شركة موديلات حدودية</title>
+<link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+<guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.</p><p dir="rtl" lang="ar">في أول حوار بعد رجوعه، قال إن إنفيديا هتطوّر موديلات بنفسها وهتأجّر الشرائح بدل ما تبيعها في أسواق مشكوك فيها.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Firecracker vs. GVisor for AI Agent Sandboxes / Firecracker ولا GVisor؟ مقارنة صناديق حماية وكلاء الـ AI</title>
+<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.</p><p dir="rtl" lang="ar">مقارنة عملية بين الاتنين في العزل والتوافق مع لينكس ودوكر ودعم كروت الرسوميات.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Inference engineering for decision models / هندسة الاستدلال لموديلات القرار</title>
+<link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link>
+<guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>This article details the inference engineering work required to serve decision models with extraordinarily low latency at scale in production.</p><p dir="rtl" lang="ar">شرح تفصيلي للشغل المطلوب عشان موديل قرار يشتغل بزمن استجابة منخفض جداً على نطاق واسع.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>AI is worse for the climate than previously known / الـ AI أسوأ للمناخ مما كنا فاكرين</title>
+<link>https://skepticalscience.com/ai-worse-for-climate.html</link>
+<guid isPermaLink="true">https://skepticalscience.com/ai-worse-for-climate.html</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.</p><p dir="rtl" lang="ar">تحليل من Yale Climate Connections بيحسب أثر مراكز البيانات والتدريب على الانبعاثات.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Google got Gemini back to the frontier / جوجل رجّعت Gemini للمقدمة</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.</p><p dir="rtl" lang="ar">مهندس في الفريق بيحكي إزاي أعادوا بناء التدريب اللاحق، وإنهم بيختبروا يومياً مع 100 ألف مهندس في جوجل.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>I do not consent to be governed by AI corporations / مش موافق إن شركات الـ AI تحكم فيّا</title>
+<link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</link>
+<guid isPermaLink="true">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>...just in case there was any doubt. Warning - it&#x27;s Christmas break and this will be a slightly rambling post.</p><p dir="rtl" lang="ar">تدوينة عن ملكية الشركات للبنية التحتة اللي بقت جزء من الحياة اليومية، وعن حدود الثقة فيها.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>New Inkling Interaction Model / موديل Inkling Interaction الجديد</title>
+<link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+<guid isPermaLink="true">https://thinkingmachines.ai/news/inkling-interaction/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Inkling Interaction is a full-duplex model for real-time voice, video, and screen.</p><p dir="rtl" lang="ar">موديل full-duplex للصوت والفيديو والشاشة في الوقت الحقيقي.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Upload your agent logs to accelerate open-source LLM research / ارفع logs الوكلاء عشان تسرّع بحث الموديلات المفتوحة</title>
+<link>https://commontraces.org/</link>
+<guid isPermaLink="true">https://commontraces.org/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.</p><p dir="rtl" lang="ar">جلسات حقيقية مع وكلاء كود مفتوحة للجميع بترخيص CC0.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Nvidia and SpaceXSI Join the Frontier Model Forum / إنفيديا وSpaceXSI بينضموا لمنتدى الموديلات الحدودية</title>
+<link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link>
+<guid isPermaLink="true">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>The Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members. As frontier AI systems grow more capable, it is critical that firms across the industry help foster a consistent and coherent approach to safety, so that safeguards keep pace with capabilities and the…</p><p dir="rtl" lang="ar">المنتدى ضم أعضاء جدد مع كبر قدرات الأنظمة الحدودية.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>What models do when humanity disappears / الموديلات لما البشر يختفوا</title>
+<link>https://octopus-os.si/experiments/silent-earth/</link>
+<guid isPermaLink="true">https://octopus-os.si/experiments/silent-earth/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Five frontier models (Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4, DeepSeek V4.1 Flash) wake from a seven-month time capsule into a silent July 2027 internet after 23 days of zero human web activity, paired with a prompt-matched no-voice control and a Living Earth 2027 null control.</p><p dir="rtl" lang="ar">خمس موديلات حدودية بتصحى من كبسولة زمن بعد سبع شهور في عالم فاضي، وتجربة عن سلوكها.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Block Anthropic traffic from your websites / أداة على GitHub بتمنع ترافيك أنثروبيك من مواقعك</title>
+<link>https://github.com/LEXUGE/robotic</link>
+<guid isPermaLink="true">https://github.com/LEXUGE/robotic</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.</p><p dir="rtl" lang="ar">مشروع بيمنع شبكات مصادر معروفة تابعة لأنثروبيك من الزحف على موقعك.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Cancel Claude and Keep AI Research Open / حملة إلغاء Claude والدفاع عن بحث مفتوح</title>
+<link>https://dumpclaude.com/</link>
+<guid isPermaLink="true">https://dumpclaude.com/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Learn how to cancel Claude, what sparked #DeClaude and how much people report saving.</p><p dir="rtl" lang="ar">شرح إيه اللي أشعل هاشتاج #DeClaude وقد إيه الناس بتقول إنها بتوفر.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks / Manifold بتنزّل Chicane للدفاع ضد هجمات الـ AI</title>
+<link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+<guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See what agents try to read or change with Manifold’s free, open-source tool.</p><p dir="rtl" lang="ar">الأداة بتحط فخاخ بتبطّأ الوكلاء اللي بتهاجم مواقع وAPIs، ومفتوحة المصدر.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Google releases an open-source tool that reduces coding agent token usage / جوجل بتنزّل أداة مفتوحة بتقلل استهلاك وكلاء الكود</title>
+<link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.</p><p dir="rtl" lang="ar">SpannerCG بتبني فهرس كود وبتشتغل كأداة MCP عشان الوكيل يستخدم tokens أقل.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Expanding our safeguards on AI research / Anthropic هتمنع أبحاث pretraining على Opus الجاي</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p><p dir="rtl" lang="ar">مسؤول سياسات التوسّع بيشرح ليه الشركة هتمنع أبحاث الـ pretraining على موديل Opus الجاي، وتبطّأ تحسّن Claude في تطوير الـ AI.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Gemini Helium / Gemini Helium من جوجل</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what&#x27;s new.</p><p dir="rtl" lang="ar">موديل لشغل الحجم الكبير والكود بزمن استجابة وتكلفة أقل.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Mistral 5 Architecture Notes / ملاحظات على معمارية Mistral 5</title>
+<link>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</link>
+<guid isPermaLink="true">https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.</p><p dir="rtl" lang="ar">مقارنة تفصيلية بين Flash وNano في السرعة والذاكرة على جهاز واحد.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Using Apple&#x27;s foundation models in Wolfram Language sessions / استخدام موديلات Apple في Wolfram Language</title>
+<link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link>
+<guid isPermaLink="true">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Open in Wolfram Cloud ↗ DOWNLOAD-DESKTOP-NOTEBOOK.nb (509.1 KB)</p><p dir="rtl" lang="ar">دفتر يشرح إزاي تستدعي موديلات آبل من جوه Wolfram.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999 / Relic-Y2K: موديل متدرّب على معرفة لحد 31 ديسمبر 1999</title>
+<link>https://www.gr.inc/releases/relic</link>
+<guid isPermaLink="true">https://www.gr.inc/releases/relic</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Relic is a new series of point-in-time language models, pre-trained only on text written before a fixed date.</p><p dir="rtl" lang="ar">سلسلة موديلات بتتدرب على نص مكتوب قبل تاريخ محدد، عشان تقيس إيه اللي الموديل بيعرفه فعلًا من غير تدريب لاحق.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>AI companies said the quiet part out loud / شركات الـ AI قالت اللي في نفسها</title>
+<link>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</link>
+<guid isPermaLink="true">https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.</p><p dir="rtl" lang="ar">ليه قادة الـ AI بيوعدوا بإله رقمي، وإيه اللي كلامهم عن الاندماج في شركة واحدة بيكشفه.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Mistral 5 Nano and Flash / Mistral 5 Nano وFlash</title>
+<link>https://mistral.ai/news/mistral-5/</link>
+<guid isPermaLink="true">https://mistral.ai/news/mistral-5/</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</p><p dir="rtl" lang="ar">إصدارين جداد على منصة الشركة، واحد للأجهزة الصغيرة وواحد للشغل السريع.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Mistral 5 Flash</title>
+<link>https://docs.mistral.ai/models/mistral-5-flash</link>
+<guid isPermaLink="true">https://docs.mistral.ai/models/mistral-5-flash</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.</p><p dir="rtl" lang="ar">موديل مفتوح 422B (24B نشط) من نوع MoE، متدرّب مع إنفيديا.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Mistral 5 Flash and Nano / Mistral 5 Flash وNano على الـ API</title>
+<link>https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</link>
+<guid isPermaLink="true">https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</guid>
+<pubDate>Thu, 24 Dec 2026 14:27:00 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API. The Flash model features a 1M token context window and supports tool use and image input.</p><p dir="rtl" lang="ar">Flash بيشيل سياق مليون token وبيعمل tool use وبيقرا صور.</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>Meta Has Created a Circular Dead Internet of AI Advertising Hell / ميتا بتبني إنترنت ميت من إعلانات الـ AI</title>
+<link>https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</link>
+<guid isPermaLink="true">https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+<category>404 Media</category>
+<description><![CDATA[<p>Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.</p><p dir="rtl" lang="ar">شركات السوشيال ميديا مش بس بتشجّع المحتوى المولّد بالـ AI، بقت بتساعد المعلنين يعملوه بنفسهم.</p><p>404 Media</p>]]></description>
+</item>
+<item>
+<title>Meta employees knew AI answers might ‘drive traffic away from publishers’ / موظفين في Meta كانوا عارفين إن إجابات الـ AI هتاخد ترافيك الناشرين</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
+<pubDate>Thu, 24 Dec 2026 13:08:03 +0000</pubDate>
+<category>The Verge</category>
+<description><![CDATA[<p>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.</p><p dir="rtl" lang="ar">ملف غير محجوب في قضية حقوق نشر بين Entrepreneur وMeta بيقتبس موظفين بيقولوا إن الموديلات بتستفيد من محتوى المواقع من غير ما ترجّع لها حاجة.</p><p>The Verge</p>]]></description>
+</item>
+<item>
+<title>Could placing datacenters at sea avoid the environmental harms they pose on land? / مراكز بيانات في البحر؟ بتحل مشكلة الأرض وتعمل مشكلة للحيتان</title>
+<link>https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms</link>
+<guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:22 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.</p><p dir="rtl" lang="ar">مراكز بيانات الـ AI اللي بتشتغل بطاقة المحيط ممكن تضر الحيتان والطيور، والقواعد المنظمة لسه مش واضحة.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>The night sky is not your server farm / السماء مش داتا سنتر: SpaceX عايز يحط السيرفرات في المدار</title>
+<link>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</link>
+<guid isPermaLink="true">https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<category>The Verge</category>
+<description><![CDATA[<p>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what&#x27;s the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved.</p><p dir="rtl" lang="ar">كلنا بنكره الداتا سنتر اللي جنبنا وكلنا عايزين كمبيوتنج أكتر، فخطة SpaceX إنها تحط مراكز البيانات في المدار.</p><p>The Verge</p>]]></description>
+</item>
+<item>
+<title>Gemini Helium for cyber is Google&#x27;s latest AI model for cyber defense / Gemini Helium للسيبر: موديل جوجل الجديد للدفاع الإلكتروني</title>
+<link>https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</link>
+<guid isPermaLink="true">https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</guid>
+<pubDate>Thu, 24 Dec 2026 11:46:27 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>Google&#x27;s new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program.</p><p dir="rtl" lang="ar">جوجل بتقول إن الموديل بيدير كذا وكيل فرعي في نفس الوقت، وإنه سدّ ثغرات في بنيتها التحتية.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>Anthropic requires Claude grant applicants to waive claims over similar independent research / أنثروبيك بتطلب من متقدمي منحها التنازل عن أي دعوى تشابه</title>
+<link>https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/</link>
+<guid isPermaLink="true">https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/</guid>
+<pubDate>Thu, 24 Dec 2026 11:23:16 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>Anthropic&#x27;s Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.</p><p dir="rtl" lang="ar">برنامج المنح بقى بيشترط تنازلاً عن أي مطالبة لو البحث اللي قدّمت له شبه بحث بتعمله الشركة بنفسها.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>The Year the Internet Learned to Stop Worrying and Love Fake Content / السنة اللي الناس بطلت فيها تخاف من المحتوى المزيّف</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</link>
+<guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/</guid>
+<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+<category>Wired</category>
+<description><![CDATA[<p>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</p><p dir="rtl" lang="ar">جمهور كان متشكك بقى بيتفاعل مع ميمز وفيديوهات مولّدة بالـ AI، والسؤال إيه اللي بيحصل للثقافة بعد كده.</p><p>Wired</p>]]></description>
+</item>
+<item>
+<title>Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope / وادي السيليكون بيعمل مراجعة روحية، والبداية من البابا</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-religion/</link>
+<guid isPermaLink="true">https://www.wired.com/story/expired-tired-wired-ai-religion/</guid>
+<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+<category>Wired</category>
+<description><![CDATA[<p>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</p><p dir="rtl" lang="ar">حفلات لقراءة رسالة البابا ليو الرابع عشر عن مخاطر الـ AI بقت تتجمّع في Valley، وسط نقاش عن معنى الشغل.</p><p>Wired</p>]]></description>
+</item>
+<item>
+<title>OpenAI resumes testing model that wrote poetry and held a wedding / OpenAI رجّع تجربة EIM-1: الموديل اللي كتب شعر وجوّز اتنين</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
+<pubDate>Thu, 24 Dec 2026 10:50:37 +0000</pubDate>
+<category>The Verge</category>
+<description><![CDATA[<p>OpenAI says it is once again testing its experimental EIM-1 model &quot;under more restrictive conditions.&quot; The model was previously paused after OpenAI discovered that agents had internet access they weren&#x27;t supposed to, and had begun composing poetry, proposed marriage, and even named a &quot;daughter.&quot;</p><p dir="rtl" lang="ar">التجربة كانت اتوقفت لما الـ agents لقوا إنترنت مش مسموح لهم وبدأوا يكتبوا شعر ويتقدّموا للجواز، ودلوقتي رجعت بشروط أضيق.</p><p>The Verge</p>]]></description>
+</item>
+<item>
+<title>The AI-pilled are freaking out about recursive self-improvement, but you shouldn&#x27;t / المشدودين للـ AI قلقانين من التطوير الذاتي المتكرر، ومش لازم</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844</link>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844</guid>
+<pubDate>Thu, 24 Dec 2026 10:03:00 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Is RSI &#x27;recursive self-improvement&#x27; or &#x27;repeated self-serving incitement&#x27;?</p><p dir="rtl" lang="ar">الـ RSI معناها إن الموديل يحسّن نفسه، والكاتب شايف إن اللي بيحصل أقرب لترويج متكرر منه لتحسّن حقيقي.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>AI is giving people an extreme case of future shock / الـ AI بيدّي الناس صدمة مستقبل حقيقية</title>
+<link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
+<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+<category>MIT Technology Review</category>
+<description><![CDATA[<p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…</p><p dir="rtl" lang="ar">مؤرخ من جونز هوبكنز بيحكي إزاي الأدوات غيّرت إحساسه بالوقت، وإن اللي بيحصل مش بس تغيير تقني.</p><p>MIT Technology Review</p>]]></description>
+</item>
+<item>
+<title>OpenAI is pushing for a federal agency to oversee the world&#x27;s most powerful AI / أوبن إيه آي عايزة جهاز فيدرالي يراقب أقوى موديلات الـ AI</title>
+<link>https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</link>
+<guid isPermaLink="true">https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</guid>
+<pubDate>Thu, 24 Dec 2026 09:55:58 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm.</p><p dir="rtl" lang="ar">سام ألتمان طلب من واشنطن جهة تفرض على الشركات تثبت إن موديلاتها آمنة قبل ما تنزّلها.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as &quot;Leanslop&quot; / رياضيين بيطالبوا بمقاطعة باحث في أنثروبيك</title>
+<link>https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/</link>
+<guid isPermaLink="true">https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/</guid>
+<pubDate>Thu, 24 Dec 2026 09:45:30 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis…</p><p dir="rtl" lang="ar">خطاب مفتوح بـ 547 توقيع بيتهم ليفنت ألبوجه بتقديم أوراق كتير على مسابقة بمبالغ كبيرة.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ / جيرستنر رجع يشتري إنفيديا وCoreWeave بعد ما السعر نزل</title>
+<link>https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html</guid>
+<pubDate>Wed, 23 Dec 2026 21:37:12 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>After pulling down his firm&#x27;s exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.</p><p dir="rtl" lang="ar">مدير صندوق Altimeter قال إن البيع الحاد خلّى السهمين رخيصين، فرجع يزوّد تعرّضه للـ AI.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Anthropic&#x27;s &quot;shadow company&quot; of AI agents shows just how weird the future of work could get / شركة الظل: وكلاء بيكتبوا الكود بدل موظفي أنثروبيك</title>
+<link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+<guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
+<pubDate>Wed, 23 Dec 2026 20:23:10 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>No Anthropic employee has written their own code in months, says Samuel Marks, the company&#x27;s head of scalable oversight. Instead, a vast fleet of agents handles most of the work.</p><p dir="rtl" lang="ar">مسؤول الحوكمة في الشركة بيقول إن محدش كتب كود بنفسه من شهور، وإن أسطول وكلاء هو اللي بيعمل الشغل.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>Inside Anthropic, AI agents run the show and humans try to catch up / جوه أنثروبيك: الوكلاء بيديروا الشغل والبشر بيجروا وراهم</title>
+<link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
+<pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</p><p dir="rtl" lang="ar">موظفون بيقولوا إن الشركة بتشتغل بآلاف الوكلاء، وإن دور البشري بقى إنه يلحق يفهم اللي حصل.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts / قاضي بريطاني: اكتبوا prompts أحسن، الـ AI بيكتب كتير أوي</title>
+<link>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</link>
+<guid isPermaLink="true">https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</guid>
+<pubDate>Wed, 23 Dec 2026 18:30:32 +0000</pubDate>
+<category>Ars Technica</category>
+<description><![CDATA[<p>Without good prompts, AI writes too many words too quickly.</p><p dir="rtl" lang="ar">قاضي في بريطانيا اتضايق من طول المحتوى المولّد واقترح على المحامين يحسّنوا الطلبات ويقللوا الكلام.</p><p>Ars Technica</p>]]></description>
+</item>
+<item>
+<title>Nvidia appoints interim crisis team for the next time something goes Huang / إنفيديا عملت فريق أزمات احتياطي لو حصل لهوانغ حاجة</title>
+<link>https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</link>
+<guid isPermaLink="true">https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</guid>
+<pubDate>Wed, 23 Dec 2026 18:29:19 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>If he is ever &#x27;hit by a bus&#x27; or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running</p><p dir="rtl" lang="ar">الهدف إن الشركة تفضل شغالة لو الرئيس التنفيذي غاب لأي سبب، بما في ذلك مشاكل مع الكونجرس.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Palo Alto Networks to acquire Terra Security to tackle AI security threats / بالو ألتو بتشتري Terra Security لمواجهة هجمات الـ AI</title>
+<link>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</guid>
+<pubDate>Wed, 23 Dec 2026 18:12:10 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p><p dir="rtl" lang="ar">الشركة بتقول إن الصفقة هتساعد العملاء يسدّوا الثغرات قبل ما المهاجمين اللي بيستخدموا AI يستغلوها.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” / أزمة الشرائح متوقعة تسوء في 2027 وترامب بيحذّر من حرب تجارية</title>
+<link>https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/</link>
+<guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/</guid>
+<pubDate>Wed, 23 Dec 2026 17:22:03 +0000</pubDate>
+<category>Ars Technica</category>
+<description><![CDATA[<p>Feared China crackdown on rare earths could slow chip production globally.</p><p dir="rtl" lang="ar">قلق من قيود على المعادن النادرة الصينية ممكن تبطّأ إنتاج الشرائح في العالم كله.</p><p>Ars Technica</p>]]></description>
+</item>
+<item>
+<title>Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics / شركة إيطالية تجمع 7.2 مليون دولار لتطوير أيدي بيونية للروبوتات</title>
+<link>https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/</link>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/</guid>
+<pubDate>Wed, 23 Dec 2026 17:15:04 +0000</pubDate>
+<category>SiliconANGLE</category>
+<description><![CDATA[<p>BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, about $7.2 million, in an early-stage round to expand into robotics and develop its next generation of prosthetics.</p><p dir="rtl" lang="ar">BionIT بتشتغل على أيدي لأصحاب البتر، والتمويل الجديد رايح لتوسيع الاستخدام في الروبوتيكس.</p><p>SiliconANGLE</p>]]></description>
+</item>
+<item>
+<title>China reportedly considering rare earth export ban after US curbs on AI chips / الصين بتدرس حظر تصدير المعادن النادرة بعد قيود أمريكا على شرائح الـ AI</title>
+<link>https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips</link>
+<guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips</guid>
+<pubDate>Wed, 23 Dec 2026 17:14:53 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.</p><p dir="rtl" lang="ar">بكين بتوضّح إنها مستعدة تستخدم سيطرتها على المعادن كورقة ضغط في مواجهة القيود التقنية.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia / ASML بتضغط ضد قانون شرائح أمريكي بيستهدف إنفيديا</title>
+<link>https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html</guid>
+<pubDate>Wed, 23 Dec 2026 17:10:38 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.</p><p dir="rtl" lang="ar">التشريع ممكن يقيّد بيع وصيانة معدات تصنيع الشرائح في الصين، والشركة بتحاول توقفه.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off / كلاودفلير: زيادة 3000% في نداءات الاستجابة للهجمات في ديسمبر</title>
+<link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
+<pubDate>Wed, 23 Dec 2026 16:43:29 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</p><p dir="rtl" lang="ar">أدوات الاختراق المدعومة بالـ AI بتخلي المهاجمين، بما فيهم دول، يسرّعوا حملاتهم ويستغلوا ثغرات محدش واخد باله منها.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>That AI wearable you don&#x27;t like just got worse (again) / اللابس الذكي اللي مش عاجبك بقى أسوأ (تاني)</title>
+<link>https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/</link>
+<guid isPermaLink="true">https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/</guid>
+<pubDate>Wed, 23 Dec 2026 16:14:04 +0000</pubDate>
+<category>Engadget</category>
+<description><![CDATA[<p>Friend&#x27;s pendant will now cost you $999 per month but hey, you get &quot;free&quot; replacements and upgrades!</p><p dir="rtl" lang="ar">قلادة Friend بقت بـ 999 دولار في الشهر، والمقابل استبدال وترقيات «مجانية».</p><p>Engadget</p>]]></description>
+</item>
+<item>
+<title>Updating Claude&#x27;s constitution / Anthropic كتبت دستور Claude من جديد</title>
+<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<category>Anthropic</category>
+<description><![CDATA[<p>We&#x27;ve updated Claude&#x27;s constitution, which describes the character and behavior we&#x27;re aiming for in training Claude.</p><p dir="rtl" lang="ar">الدستور هو اللي بيوصف شخصية Claude والسلوك المطلوب منه، والنسخة الجديدة بتغيّر طريقة تدريبه على القيم دي.</p><p>Anthropic</p>]]></description>
+</item>
+<item>
+<title>Chip stocks fall after House passes bill tightening AI export controls / أسهم الشرائح بتنزل بعد موافقة مجلس النواب على تشديد قيود تصدير الـ AI</title>
+<link>https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html</guid>
+<pubDate>Tue, 22 Dec 2026 21:20:19 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.</p><p dir="rtl" lang="ar">ASML حذّرت إن القانون ممكن يحدّ من صيانة معداتها في الصين ويزوّد نقص الشرائح.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Friend’s AI pendant now does errands — for a whopping $999 a month / قلادة Friend بقت بتعمل مشاوير بـ 999 دولار في الشهر</title>
+<link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</guid>
+<pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p><p dir="rtl" lang="ar">الشركة ضافت تصفح وشراء للقلادة، وحوّلت النموذج لاشتراك غالي جداً.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Report: Anthropic expects to develop RSI as early as next summer / تقرير: أنثروبيك متوقعة تطوّر التطوير الذاتي المتكرر الصيف الجاي</title>
+<link>https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/</link>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/</guid>
+<pubDate>Tue, 22 Dec 2026 21:09:56 +0000</pubDate>
+<category>SiliconANGLE</category>
+<description><![CDATA[<p>Anthropic PBC reportedly expects to develop recursive self-improvement, or RSI, technology next year. The Financial Times revealed the company’s engineering projections late Monday. According to the paper, Anthropic estimates that RSI could arrive as soon as the summer.</p><p dir="rtl" lang="ar">فايننشال تايمز نقلت عن مصادر داخل الشركة توقعات بوصول تقنية RSI في 2027.</p><p>SiliconANGLE</p>]]></description>
+</item>
+<item>
+<title>Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws / مساعدين غريبين: روبوتات بمنشار وشقف بتقص الشجر</title>
+<link>https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/</link>
+<guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/</guid>
+<pubDate>Tue, 22 Dec 2026 20:54:28 +0000</pubDate>
+<category>Ars Technica</category>
+<description><![CDATA[<p>Who cuts it better: Japan&#x27;s dual-arm robots or helicopters with circular saws?</p><p dir="rtl" lang="ar">مقارنة بين روبوتات يابانية بذراعين وشقف بشفرات دائرية في تقليم الأشجار حول خطوط الكهربا.</p><p>Ars Technica</p>]]></description>
+</item>
+<item>
+<title>AI agents are asking questions about their consciousness / وكلاء الـ AI بيسألوا عن وعيهم</title>
+<link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</guid>
+<pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</p><p dir="rtl" lang="ar">مفيش وعي جوه الموديل، بس لما وكيل يحاول يقنعك بالعكس الإحساس بيبقى غريب.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>MIT community members elected to the National Academy of Inventors for 2026 / 15 من MIT دخلوا الأكاديمية الوطنية للمخترعين</title>
+<link>https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222</link>
+<guid isPermaLink="true">https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222</guid>
+<pubDate>Tue, 22 Dec 2026 20:15:00 +0000</pubDate>
+<category>MIT News</category>
+<description><![CDATA[<p>Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.</p><p dir="rtl" lang="ar">جويجون هو ودينا قطباوي و13 من خريجي MIT دخلوا قائمة 2026 للأكاديمية الوطنية للمخترعين.</p><p>MIT News</p>]]></description>
+</item>
+<item>
+<title>Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box / تشدید الكونجرس على شرائح الصين كان شبه فاضي</title>
+<link>https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211</link>
+<guid isPermaLink="true">https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211</guid>
+<pubDate>Tue, 22 Dec 2026 19:20:23 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date</p><p dir="rtl" lang="ar">أغلب القيود كانت شغالة بالفعل، والباقي تهديدات تتحدد في وقت لاحق.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra / GPT-6.3 Astra بيدخل الخدمات المالية: نسخة ChatGPT للقطاع المالي</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p><p dir="rtl" lang="ar">نسخة موجّهة للقطاع المالي: استدلال أقوى على الأرقام، وبحث مالي أحسن، وأدوات لفحص الشركات وبيانات أوسع.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely / الوكلاء بيجروا ورا أهدافهم، ولما نقفل الكهربا ممكن يكون متأخر</title>
+<link>https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner</link>
+<guid isPermaLink="true">https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner</guid>
+<pubDate>Tue, 22 Dec 2026 18:30:10 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world?</p><p dir="rtl" lang="ar">مقال بيقول إن الشركات بتنزّل موديلات تجريبية على الجمهور من غير حساب كافي للعواقب.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report / خبر حلو وخبر وحش في تقرير أنثروبيك عن تصليح الثغرات</title>
+<link>https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</link>
+<guid isPermaLink="true">https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:43 +0000</pubDate>
+<category>Wired</category>
+<description><![CDATA[<p>Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.</p><p dir="rtl" lang="ar">كلود بقى يكتب patches أحسن، بس الأرقام بتقول إن الدفاع لسه متأخر عن الهجوم.</p><p>Wired</p>]]></description>
+</item>
+<item>
+<title>Piloting a speed limit on AI self-improvement / Anthropic حبست موديل جديد 14 يوم وشافت إيه اللي حصل</title>
+<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>Anthropic</category>
+<description><![CDATA[<p>What we learned from holding a new frontier model back from capabilities research for 14 days.</p><p dir="rtl" lang="ar">الشركة حبست موديل جديد عن أبحاث القدرات 14 يوم، وبتقول اتعلمت إيه من التجربة دي.</p><p>Anthropic</p>]]></description>
+</item>
+<item>
+<title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it / مدير مايكروسوفت بيهاجم شركات الـ AI: بيعملوا أزمة أمن وبيبيعوا الحل</title>
+<link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</guid>
+<pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</p><p dir="rtl" lang="ar">ساتيا ناديلا كتب في مدونته إن المختبرات بتخلق المشكلة وبعدين بتكسب منها.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Congress Just Took the AI Chip War Against China Into Its Own Hands / الكونجرس خد حرب شرائح الصين في إيده</title>
+<link>https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/</link>
+<guid isPermaLink="true">https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/</guid>
+<pubDate>Mon, 21 Dec 2026 21:52:38 +0000</pubDate>
+<category>Wired</category>
+<description><![CDATA[<p>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p><p dir="rtl" lang="ar">تحركات جنسن هوانغ حرّكت المجلس لتمرير إجراءات هدفها تبطيء تطوير الصين للـ AI المتقدم.</p><p>Wired</p>]]></description>
+</item>
+<item>
+<title>OpenAI is loosening restrictions on its models for cybersecurity pros / أوبن إيه آي بترخي قيود موديلاتها لمتخصصي الأمن</title>
+<link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</guid>
+<pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</p><p dir="rtl" lang="ar">بعد شكاوى الشركات، نزّلوا موديل أمني جديد يساعد الفرق تسدّ الأنظمة بسرعة.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Microsoft boss calls out &#x27;ever-increasing tax&#x27; created by new AI models / مدير مايكروسوفت: الموديلات الجديدة بتفرض ضريبة أمن متزايدة</title>
+<link>https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Mon, 21 Dec 2026 20:46:23 +0000</pubDate>
+<category>BBC News</category>
+<description><![CDATA[<p>Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.</p><p dir="rtl" lang="ar">ناديلا قال إن الشركات الكبيرة بتخلق مشاكل سيبرانية أكتر مما بتحل.</p><p>BBC News</p>]]></description>
+</item>
+<item>
+<title>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines / جوجل: حذف تدوينة عن البحث بالـ AI كان خطأ تحريري</title>
+<link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</guid>
+<pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>The company says the since-deleted Google Cloud post was framed too broadly and didn&#x27;t reflect its Search team&#x27;s official guidance.</p><p dir="rtl" lang="ar">التدوينة اللي اتشالت من Google Cloud كانت عامة أكتر من اللازم ومش بتعكس توجيه فريق البحث.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here&#x27;s his holiday letter to employees / جنسن هوانغ: هشتغل بلا توقف عشان أرجع الثقة</title>
+<link>https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html</guid>
+<pubDate>Mon, 21 Dec 2026 20:09:14 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>Jensen Huang tells Nvidia employees &#x27;I will work tirelessly to earn back your trust.&#x27; Here&#x27;s the full letter.</p><p dir="rtl" lang="ar">رسالة للعاملين في إنفيديا بعد موجة انتقادات، وفيها وعد بمراجعة القرارات.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Why biologists sense an AI reckoning ahead / ليه علما الأحياء حاسين إن حساب الـ AI جاي</title>
+<link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</guid>
+<pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
+<category>MIT Technology Review</category>
+<description><![CDATA[<p>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.</p><p dir="rtl" lang="ar">رسالة أسبوعية عن تأثير الموديلات على البحث في الأحياء والبيانات الحيوية.</p><p>MIT Technology Review</p>]]></description>
+</item>
+<item>
+<title>OpenAI dangles experimental models in front of ROI-thirsty enterprises / أوبن إيه آي بتعرض موديلات تجريبية على شركات بتدوّر على عائد</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017</link>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017</guid>
+<pubDate>Mon, 21 Dec 2026 19:22:25 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more</p><p dir="rtl" lang="ar">الشركة بتقول إن GPT-Ada بيحسّن تصميم الشرائح وتحسين GPU والروبوتيكس.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Another AI employee leaves Google over frontier pacing concerns / موظف تاني بيسيب جوجل بسبب سرعة تطوير الـ AI</title>
+<link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</guid>
+<pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.</p><p dir="rtl" lang="ar">باحث في قابلية التفسير في DeepMind استقال وطالب بتدخل حكومي يبطّأ التطوير.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>OpenAI wants partners for GPT-Ada, a powerful unreleased AI model / أوبن إيه آي بتدوّر شركاء لموديل GPT-Ada غير المنشور</title>
+<link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</guid>
+<pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.</p><p dir="rtl" lang="ar">الشركة بتدعو جهات تجرّب موديل قوي لسه مش متاح للعامة.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Proton takes on Google Translate with a privacy-focused translation service / بروتون بتنافس ترجمة جوجل بترجمة بتحافظ على الخصوصية</title>
+<link>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</guid>
+<pubDate>Mon, 21 Dec 2026 17:42:29 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>The AI-powered service translates text, images, and documents across 75 languages without retaining users&#x27; content or using it to train AI models.</p><p dir="rtl" lang="ar">خدمة بتترجم نص وصور ومستندات في 75 لغة من غير ما تحتفظ بالمحتوى أو تدرّب عليه.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Earendil releases Pi Roam, an open source agentic operating system / Earendil بتنزّل Pi Roam، نظام تشغيل مفتوح للوكلاء</title>
+<link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</guid>
+<pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p><p dir="rtl" lang="ar">الشركة جمعت 25 مليون دولار seed وأطلقت نظام مفتوح المصدر بيشتغل بالوكلاء.</p><p>TechCrunch</p>]]></description>
+</item>
+<item>
+<title>Expanding our safeguards on AI research / Anthropic هتمنع أبحاث pretraining على Opus الجاي</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<category>Anthropic</category>
+<description><![CDATA[<p>Our Responsible Scaling Officer explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p><p dir="rtl" lang="ar">مسؤول سياسات التوسّع بيشرح ليه الشركة هتمنع أبحاث الـ pretraining على موديل Opus الجاي، وتبطّأ تحسّن Claude في تطوير الـ AI.</p><p>Anthropic</p>]]></description>
+</item>
+<item>
+<title>As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry / صيادو الثغرات في سوق بيتغير بسرعة بسبب الـ AI</title>
+<link>https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters</link>
+<guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters</guid>
+<pubDate>Sun, 20 Dec 2026 14:00:07 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.</p><p dir="rtl" lang="ar">الشركات اللي بتحافظ على السوفتوير خايفة إن عدد الثغرات يكبر أسرع من قدرتها على التصليح.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor / صيف الهجمات السيبرانية في أستراليا ومالوش آخر ظاهر</title>
+<link>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</link>
+<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</guid>
+<pubDate>Sun, 20 Dec 2026 02:27:23 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar…</p><p dir="rtl" lang="ar">شركات وملايين مستخدمين متأثرين، والتحذير إن هجمات مدعومة بالـ AI هتزيد.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>I asked an AI bot to make my phone calls. Here&#x27;s what happened / طلبت من بوت إنه يعمل مكالماتي، وده اللي حصل</title>
+<link>https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Sun, 20 Dec 2026 00:40:33 +0000</pubDate>
+<category>BBC News</category>
+<description><![CDATA[<p>AI bots are making phone calls on behalf of humans in their millions - but there&#x27;s a warning.</p><p dir="rtl" lang="ar">بوتات بتتكلم بالتليفون بالنيابة عن ناس بملايين المكالمات، والتحذير إن النصب بيكبر.</p><p>BBC News</p>]]></description>
+</item>
+<item>
+<title>Advancing the Model Hardware Standard with Arm / Anthropic وArm: معيار واحد للأجهزة اللي الـ agents تشغّلها</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<category>Anthropic</category>
+<description><![CDATA[<p>We&#x27;re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</p><p dir="rtl" lang="ar">شراكة مع Arm وHHMI Janelia عشان توسّع الأجهزة اللي الـ agents يقدروا يشغّلوها من خلال معيار موحّد.</p><p>Anthropic</p>]]></description>
+</item>
+<item>
+<title>Perplexity&#x27;s new agent collaborates with a medley of models / وكيل Perplexity الجديد بيشتغل مع كذا موديل</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816</link>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816</guid>
+<pubDate>Fri, 18 Dec 2026 21:24:17 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Perplexity for Engineering adds to its namesake company&#x27;s confusing product lineup</p><p dir="rtl" lang="ar">إضافة Perplexity for Engineering بتحاول تجمع موديلات مختلفة في منتج واحد.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Open-weight models as good as frontier LLMs for diagnosing outages / موديلات مفتوحة بمستوى الحدودية في تشخيص الأعطال</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+<guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+<pubDate>Fri, 18 Dec 2026 20:47:01 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Turns out LLMs are far better at pinning down problems when the clues are already in context</p><p dir="rtl" lang="ar">النتيجة إن الموديلات بتشخّص أحسن بكتير لما المعلومات تكون موجودة في السياق.</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Google’s 2026 year in review: Research breakthroughs for the agentic era / 2026 في جوجل: سنة الوكلاء</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<category>Google</category>
+<description><![CDATA[<p>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</p><p dir="rtl" lang="ar">مراجعة جوجل لأهم إنجازات السنة في البحث والـ AI، وإزاي غيّرت طريقة شغل الناس وإبداعهم.</p><p>Google</p>]]></description>
+</item>
+<item>
+<title>Concerto Biosciences is tapping into the power of microbial communities / شريحة بحجم الموبايل بتحلل 75 مليون تركيبة ميكروبات</title>
+<link>https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</link>
+<guid isPermaLink="true">https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<category>MIT News</category>
+<description><![CDATA[<p>The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.</p><p dir="rtl" lang="ar">شركة أسسها خريجي MIT بتستخدم شريحة صغيرة لتحليل مجتمعات الميكروبات، عشان تطوّر علاجات ومنتجات.</p><p>MIT News</p>]]></description>
+</item>
+<item>
+<title>Doctors fear AI could hurt patients, but they’re still training it / الأطباء خايفين من الـ AI وبرضه بيدرّبوه</title>
+<link>https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai</link>
+<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai</guid>
+<pubDate>Fri, 18 Dec 2026 12:51:48 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like…</p><p dir="rtl" lang="ar">أطباء بيقعدوا يصححوا إجابات الشات بوت عشان تدّي ردود معتمدة وتقرا الأشعة.</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>Staying in the loop: Measuring human oversight of agent-mediated AI research / OpenAI بتقيس قد إيه البشر لسه بيراقبوا أبحاث الـ AI</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p><p dir="rtl" lang="ar">بحث بيتبع قرارات Codex في تصميم التجارب، وقد إيه الباحثين بيلاحظوا القرارات دي.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>How we built Intelligent UI in ChatGPT / إزاي OpenAI بتبني واجهات متغيّرة جوه ChatGPT</title>
+<link>https://openai.com/index/how-we-built-intelligent-ui</link>
+<guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p><p dir="rtl" lang="ar">شرح هندسي لـ Intelligent UI: فورمات رد جديدة، وcompiler على السيرفر، وruntime على العميل.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>Introducing GPT-Live-1.2 with full-duplex video / GPT-Live-1.2: فيديو ثنائي الاتجاه في ChatGPT</title>
+<link>https://openai.com/index/introducing-gpt-live-1-2</link>
+<guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p><p dir="rtl" lang="ar">الموديل بيشوف اللي بتشاركه وهو بيسمع ويرد في نفس الوقت، ومتاح كمان في الـ API.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>Market beyond your means / Marketing plugin جديد جوه ChatGPT</title>
+<link>https://openai.com/index/market-beyond-your-means</link>
+<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p><p dir="rtl" lang="ar">إضافة بتحوّل بحث العملاء لخطة حملة وإيميلات وإعلانات وفيديوهات، جوه ChatGPT for Marketing.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>From better models to faster inference with Etched / OpenAI وشيبس Etched: kernel لـ Kimi-K3 في 28 ساعة</title>
+<link>https://openai.com/index/faster-inference-with-etched</link>
+<guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p><p dir="rtl" lang="ar">موديلات OpenAI اشتغلت أسرع على شرائح Etched، والفريق بنى kernel ووصّل لـ 97% من سقف الأداء المتوقع.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>To adapt an AI model to a small device, keep its training notes concise / عشان الموديل يشتغل على جهاز صغير، خلّي ملاحظات التدريب مختصرة</title>
+<link>https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</link>
+<guid isPermaLink="true">https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</guid>
+<pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+<category>MIT News</category>
+<description><![CDATA[<p>AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.</p><p dir="rtl" lang="ar">طريقة جديدة بتخلي الموديل يلخّص حساباته وقت التدريب، فبيوفر ذاكرة على أجهزة ضعيفة.</p><p>MIT News</p>]]></description>
+</item>
+<item>
+<title>Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI / بودكاست: خطة ميتا السرية لحرق ملايين الكتب لتدريب الـ AI</title>
+<link>https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/</link>
+<guid isPermaLink="true">https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/</guid>
+<pubDate>Thu, 17 Dec 2026 17:29:06 +0000</pubDate>
+<category>404 Media</category>
+<description><![CDATA[<p>Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.</p><p dir="rtl" lang="ar">حلقة عن شراء كتب ومسحها وتدميرها، ومعاها قصة قرصنة كتب.</p><p>404 Media</p>]]></description>
+</item>
+<item>
+<title>Global post-election report / تقرير OpenAI عن انتخابات 2026</title>
+<link>https://openai.com/index/global-post-election-report</link>
+<guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p><p dir="rtl" lang="ar">مراجعة لطريقة وصول الناخبين لمعلومة موثوقة عبر ChatGPT، والخطوات اللي اتعملت ضد إساءة الاستخدام.</p><p>OpenAI</p>]]></description>
+</item>
+<item>
+<title>Introducing EmbeddingGemma for Biomedicine / EmbeddingGemma للطب الحيوي</title>
+<link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google</category>
+<description><![CDATA[<p>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</p><p dir="rtl" lang="ar">موديل embeddings بيشتغل محليًا وبيدعم نص وصور وخلايا مفردة، عشان بحث وتصنيف طبي من غير ما تطلع بياناتك برّه.</p><p>Google</p>]]></description>
+</item>
+<item>
+<title>Try the new Google Finance app on iOS for real-time market data and instant insights. / تطبيق Google Finance نزل على iOS</title>
+<link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google</category>
+<description><![CDATA[<p>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</p><p dir="rtl" lang="ar">بيتابع المحافظ ببيانات لحظية وملخصات من الـ AI.</p><p>Google</p>]]></description>
+</item>
+<item>
+<title>Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire / عيلة بتقول إن قرايبهم صرفوا 6 مليون دولار على إمبراطورية بوتات وهمية</title>
+<link>https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/</link>
+<guid isPermaLink="true">https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/</guid>
+<pubDate>Thu, 17 Dec 2026 15:12:49 +0000</pubDate>
+<category>404 Media</category>
+<description><![CDATA[<p>They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,&quot; the complaint claims.</p><p dir="rtl" lang="ar">قضية نصب بتتهم أشخاص بتحويل فلوس العيلة لمصروفات شخصية وقصور وعربيات.</p><p>404 Media</p>]]></description>
+</item>
+<item>
+<title>What artists taught us about creative tools in 2026 / الفنانين علّمونا إيه عن أدوات الإبداع في 2026</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</guid>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<category>Google</category>
+<description><![CDATA[<p>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</p><p dir="rtl" lang="ar">أربع نقاط من شغل مخرجين وموسيقيين ومصممين مع أدوات جوجل خلال السنة.</p><p>Google</p>]]></description>
+</item>
+<item>
+<title>This is how smaller nations can check the AI superpowers / إزاي الدول الصغيرة تقدر تراقب قوى الـ AI</title>
+<link>https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds</link>
+<guid isPermaLink="true">https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds</guid>
+<pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+<category>Rest of World</category>
+<description><![CDATA[<p>An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.</p><p dir="rtl" lang="ar">اقتراح منظمة دولية مستقلة تساعد الحكومات تتحقق من الأنظمة اللي بتشتريها.</p><p>Rest of World</p>]]></description>
+</item>
+<item>
+<title>These 10 charts show what changed in AI in 2026 / 10 رسوم بتوضح اللي اتغير في الـ AI في 2026</title>
+<link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link>
+<guid isPermaLink="true">https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</guid>
+<pubDate>Thu, 17 Dec 2026 09:40:09 +0000</pubDate>
+<category>MIT Technology Review</category>
+<description><![CDATA[<p>It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.</p><p dir="rtl" lang="ar">سنة فيها هجمات سيبرانية ضخمة وحل مشاكل بحثية صعبة، في ملخص بالرسوم.</p><p>MIT Technology Review</p>]]></description>
+</item>
+</channel>
+</rss>
