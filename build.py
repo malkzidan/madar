@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge fetched items + the Arabic edition -> data/site.json (+ data/site.js for file:// use)."""
-import json, re, html
+import json, os, re, html
 from datetime import datetime
 
 cur = json.load(open("data/curated.json"))
@@ -8,7 +8,10 @@ p1 = json.load(open("data/ar_part1.json"))
 p2 = json.load(open("data/ar_part2.json"))
 import ar_more
 import ar_new
+from ar_reading import AR_READING
 AR = {**p1, **ar_more.AR, **p2["ar"], **ar_new.AR_NEW}
+CACHE = json.load(open("data/ar_cache.json")) if os.path.exists("data/ar_cache.json") else {"items": {}, "pages": {}}
+AR = {**AR, **{k: tuple(v) for k, v in CACHE.get("items", {}).items()}}
 BOOKS = p2["books"]
 
 JUNK = {"general science", "machine intelligence", "a blog post by liquid ai on hugging face",
@@ -139,8 +142,18 @@ QUOTES = json.load(open("data/quotes.json"))
 # The one place the site's name and tagline live.
 SITE = {"name": "مَدار", "tagline": "AI, from the source"}
 
+READING = json.load(open("data/reading.json")) if os.path.exists("data/reading.json") else {"books": []}
+for b in READING.get("books", []):
+    for pg in b["pages"]:
+        hit = CACHE.get("pages", {}).get(f"{b['id']}:{pg['n']}")
+        hand = AR_READING.get(pg["n"]) if b["id"] == "d2l" else None
+        pair = hand or (tuple(hit) if hit else None)
+        if pair:
+            pg["ar"], pg["why"] = pair[0], pair[1] if len(pair) > 1 else ""
+
 site = {
     "built_at": cur["built_at"],
+    "reading": READING["books"],
     "site": SITE,
     "quotes": QUOTES,
     "people": build("people", "people"),

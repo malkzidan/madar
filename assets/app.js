@@ -144,6 +144,48 @@
     </article>`;
   };
 
+  /* ---------- reading companion ---------- */
+  const rkey = (id) => 'madar.read.' + id;
+  const rload = (id) => { try { return new Set(JSON.parse(localStorage.getItem(rkey(id)) || '[]')); } catch (e) { return new Set(); } };
+  const rsave = (id, set) => { try { localStorage.setItem(rkey(id), JSON.stringify([...set])); } catch (e) {} };
+
+  const readingHTML = () => {
+    const books = D.reading || [];
+    if (!books.length) return '';
+    return books.map((b) => {
+      const read = rload(b.id);
+      const total = b.pages.length;
+      const next = b.pages.find((p) => !read.has(p.n));
+      const done = total - b.pages.filter((p) => !read.has(p.n)).length;
+      const pct = Math.round((done / total) * 100);
+      const head = `<div class="reader" data-book="${esc(b.id)}">
+        <p class="kick"><span class="src">Reading companion</span><span class="dot">·</span>
+          <span class="m">${esc(b.title)}</span></p>
+        <div class="rprog"><span class="bar"><i style="width:${pct}%"></i></span>
+          <span class="rtxt"><b>${done}</b> of ${total} pages · ${total - done} left</span></div>`;
+      if (!next) {
+        return head + `<p class="rhead">You finished this book.</p>
+          <p class="rwhy"><span class="lbl">Done</span>Every page is ticked. The next book joins here when it is ready.</p>
+          </div>`;
+      }
+      const ar = next.ar
+        ? `<p class="rar" dir="rtl">${bidi(next.ar)}</p>`
+        : `<p class="rnote">The Arabic for this page arrives with the next daily run.</p>`;
+      const why = next.why
+        ? `<p class="rwhy"><span class="lbl">Why this page</span>${bidi(next.why)}</p>` : '';
+      return head + `
+        <p class="rhead">${esc(next.head)}</p>
+        <p class="ren" dir="ltr">${esc(next.en)}</p>
+        ${ar}${why}
+        <div class="foot">
+          <button class="rdone" data-book="${esc(b.id)}" data-page="${next.n}"><span class="tick"></span>Mark as read</button>
+          <a class="orig" href="${esc(next.url)}" target="_blank" rel="noopener">Read at the source ${ARROW}</a>
+        </div>
+        <p class="rsrc">${esc(b.authors)} · ${esc(b.licence)} · page ${next.n} of ${total}</p>
+      </div>`;
+    }).join('');
+  };
+
   const bookCard = (i) => `
     <article class="post row book">
       <p class="kick"><span class="src">Free online</span></p>
@@ -206,7 +248,7 @@
       html: () => cut(D.papers).map(paperCard).join('')
         + label('Models') + cut(D.models).map(modelCard).join('') },
     { id: 'books', label: 'Books',
-      html: () => D.books.map(bookCard).join('') },
+      html: () => readingHTML() + label('The shelf') + D.books.map(bookCard).join('') },
     { id: 'quotes', label: 'Quotes',
       html: () => (D.quotes || []).map(quoteCard).join('') },
   ];
@@ -233,6 +275,17 @@
     }
   }
   panel.addEventListener('click', (e) => {
+    const t = e.target.closest('.rdone');
+    if (t) {
+      const id = t.dataset.book, n = Number(t.dataset.page);
+      const set = rload(id);
+      set.add(n);
+      rsave(id, set);
+      const top = switchEl.getBoundingClientRect().top + window.scrollY;
+      show('books', false);
+      window.scrollTo({ top, behavior: 'smooth' });
+      return;
+    }
     const d = e.target.closest('.dchip');
     if (d) {
       newsDay = d.dataset.day;
@@ -284,6 +337,17 @@
   setH(); window.addEventListener('resize', setH);
 
   show(current, false);
+
+  // screenshot helper: ?read=N ticks the first N pages of every book
+  const preset = new URLSearchParams(location.search).get('read');
+  if (preset && D.reading && D.reading.length) {
+    D.reading.forEach((b) => {
+      const set = new Set();
+      b.pages.slice(0, Number(preset)).forEach((p) => set.add(p.n));
+      try { localStorage.setItem('madar.read.' + b.id, JSON.stringify([...set])); } catch (e) {}
+    });
+    show(current, false);
+  }
 
   // screenshot helper: ?ar=1 opens the first card's Arabic
   if (new URLSearchParams(location.search).get('ar')) {

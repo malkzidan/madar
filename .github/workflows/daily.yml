@@ -26,6 +26,12 @@ jobs:
         run: python3 fetch.py
       - name: Curate
         run: python3 curate.py
+      - name: Translate the Arabic
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python3 translate.py
+      - name: Build the reading companion
+        run: python3 reading.py
       - name: Build the page
         run: python3 build.py
       - name: Build the single file
@@ -36,7 +42,7 @@ jobs:
         run: |
           git config user.name "madar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/site.json data/site.js data/curated.json feed.xml madar.html data/raw/desc_cache.json
+          git add data/site.json data/site.js data/curated.json data/reading.json data/ar_cache.json feed.xml madar.html data/raw/desc_cache.json
           git diff --quiet --cached || git commit -m "daily refresh $(date -u +%Y-%m-%d)"
           git push
       - uses: actions/configure-pages@v5

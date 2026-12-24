@@ -1,5 +1,206 @@
 {
  "built_at": "2026-12-24T00:00:00+00:00",
+ "reading": [
+  {
+   "id": "d2l",
+   "title": "Dive into Deep Learning",
+   "authors": "Aston Zhang, Zachary Lipton, Mu Li, Alex Smola",
+   "url": "https://d2l.ai/",
+   "licence": "CC BY-SA 4.0",
+   "pages": [
+    {
+     "n": 1,
+     "head": "Introduction",
+     "en": "Until recently, nearly every computer program that you interacted with during an ordinary day was coded up as a rigid set of rules specifying how it should behave. Say that we wanted to write an application to run an online store.",
+     "url": "https://d2l.ai/chapter_introduction/index.html",
+     "ar": "لحد قريب، كل برنامج كمبيوتر بتستخدمه في يومك كان مكتوب كمجموعة قواعد صارمة بتحدد إزاي يتصرف. تخيّل إنك عايز تعمل تطبيق يدير متجر أونلاين.",
+     "why": "الصفحة دي بتفتح السؤال الأساسي: إمتى القواعد المكتوبة بالإيد مش كفاية، وساعتها الـ machine learning بيبدأ."
+    },
+    {
+     "n": 2,
+     "head": "Basics",
+     "en": "In the Introduction, we saw how machine learning replaces hand-written rules with parameterized programs that learn directly from examples. Suppose you are handed tens of thousands of small grayscale photographs of clothing and asked to build a system that identifies whether each image shows a T-shirt, a sneaker, a coat, or a handbag. No programmer knows how to write explicit if – else rules that map raw pixel intensities to clothing categories reliably.",
+     "url": "https://d2l.ai/chapter_basics/index.html",
+     "ar": "شوفنا في المقدمة إن الـ machine learning بيستبدل القواعد المكتوبة ببرامج فيها parameters بتتعلم من الأمثلة. افترض إن حد إداك آلاف صور صغيرة أبيض وأسود لهُدوم، وطلب منك نظام يعرف إذا كانت الصورة تيشيرت ولا سنيكر ولا بالطو ولا شنطة. مفيش مبرمج يعرف يكتب شروط if-else تحوّل قيم البكسل لتصنيف هدوم بشكل موثوق.",
+     "why": "دي أوضح صورة للمشكلة اللي الـ ML اتعمل عشانها: مهمة سهلة على الإنسان ومستحيلة على شكل قواعد."
+    },
+    {
+     "n": 3,
+     "head": "1 Preliminaries",
+     "en": "To prepare for your dive into deep learning, you will need a few essential survival skills: (i) techniques for storing and manipulating multidimensional data in memory ( Section 1.1 ); (ii) tools for ingesting and cleaning tabular data from raw files, complete with missing entries and categorical text fields ( Section 1.2 ); (iii) fluency in the linear-algebraic operations that transform high-dimensional representations and measure their size ( Section 1.3 ); (iv) differentia…",
+     "url": "https://d2l.ai/chapter_preliminaries/index.html",
+     "ar": "قبل ما تبدأ في الـ deep learning محتاج كام مهارة أساسية: طرق تخزين ومعالجة بيانات متعددة الأبعاد في الذاكرة، وأدوات تقرا وتنضّف جداول من ملفات خام فيها قيم ناقصة ونصوص، وطلاقة في عمليات الجبر الخطي اللي بتحوّل التمثيلات عالية الأبعاد، والتفاضل.",
+     "why": "دي خريطة الفصل الأول: الحاجات اللي هتستخدمها في كل فصل بعد كده."
+    },
+    {
+     "n": 4,
+     "head": "1.1 Data Manipulation",
+     "en": "To get anything done in machine learning, we need a way to store and manipulate data efficiently in memory. We start with n-dimensional arrays, which in deep learning are called tensors. To see why specialized array containers are indispensable, consider a single minibatch of 256 grayscale photographs of resolution 28 × 28 pixels, containing 256 × 28 × 28 = 200,704 numbers. Image files store each pixel as an integer in 0,, 255, which we rescale to [0, 1] by dividing by 255.",
+     "url": "https://d2l.ai/chapter_preliminaries/ndarray.html",
+     "ar": "عشان تعمل أي حاجة في الـ machine learning محتاج طريقة تخزّن بيها البيانات وتعالجها في الذاكرة بكفاءة. بنبدأ بمصفوفات n-dimensional، واللي في الـ deep learning بنسميها tensors. وعشان تشوف ليه الحاويات دي مش رفاهية: تخيّل minibatch فيه 256 صورة رمادية بدقة 28×28 بكسل، يعني 200,704 رقم.",
+     "why": "من هنا يبدأ الكود الحقيقي: كل حاجة في الـ deep learning بتبدأ من tensor."
+    },
+    {
+     "n": 5,
+     "head": "1.2 Data Preprocessing",
+     "en": "So far, we have been working with synthetic data that arrived in ready-made tensors of whatever shape and data type we asked for. To apply deep learning in the wild, however, we must extract messy data stored in arbitrary file formats and preprocess it into clean numerical tensors. Turning a raw table of records into model-ready tensors involves more statistical judgment than the humble word preprocessing suggests.",
+     "url": "https://d2l.ai/chapter_preliminaries/pandas.html",
+     "ar": "لحد هنا كنا شغالين على بيانات جاهزة في tensors بالشكل والنوع اللي طلبناه. لكن عشان تستخدم الـ deep learning في الواقع، لازم تسحب بيانات مبعترة من ملفات بأشكال مختلفة وتحوّلها tensors رقمية نضيفة. تحويل جدول خام لمصفوفة جاهزة للموديل فيه حكم إحصائي أكتر بكتير مما كلمة preprocessing بتوحي.",
+     "why": "أغلب وقت الشغل الحقيقي بيضيع هنا، مش في الموديل."
+    },
+    {
+     "n": 6,
+     "head": "1.3 Linear Algebra",
+     "en": "Dividing an image minibatch by 255 rescales each pixel in isolation, whereas a predictive model must combine hundreds or thousands of input features into a decision. Linear algebra is the mathematical language of such weighted combinations, allowing us to express the forward pass of an entire layer across a minibatch in one compact equation and read off its output shape and floating-point cost ahead of time.",
+     "url": "https://d2l.ai/chapter_preliminaries/linear-algebra.html"
+    },
+    {
+     "n": 7,
+     "head": "1.4 Calculus",
+     "en": "In Ancient Greece, Archimedes calculated the area of a circle by inscribing regular polygons with increasing numbers of sides n ∞ ( Figure 1.4.1 ): as the triangles become thinner, their height approaches r and their combined bases approach the circumference 2 r, giving area 12 r (2 r) = r^2. Approximating curved quantities by simple linear pieces in the limit of small steps lies at the root of both integral calculus and differential calculus.",
+     "url": "https://d2l.ai/chapter_preliminaries/calculus.html"
+    },
+    {
+     "n": 8,
+     "head": "1.5 Automatic Differentiation",
+     "en": "In Section 1.4, deriving the gradient ∇_w L = X^ᵀ (2r) = (2, 4) of our two-parameter line model by hand was straightforward, whereas doing so across dozens of layers and billions of parameters would be hopeless.",
+     "url": "https://d2l.ai/chapter_preliminaries/autograd.html"
+    },
+    {
+     "n": 9,
+     "head": "1.6 Probability and Statistics",
+     "en": "Machine learning is all about reasoning under uncertainty: predicting how likely a patient is to suffer a heart attack, judging whether a sensor reading is anomalous, or telling whether an accuracy difference from 0.90 (230/256 test images) to 0.87 on the next minibatch reflects a real change or random sampling fluctuation.",
+     "url": "https://d2l.ai/chapter_preliminaries/probability.html"
+    },
+    {
+     "n": 10,
+     "head": "2 Linear Regression",
+     "en": "Regression is the workhorse of quantitative prediction whenever the target is a meaningful number rather than a discrete category: estimating a home’s sale price from its floor area and age, forecasting a patient’s hospital stay from vital signs, or predicting next quarter’s electricity demand. It is also an ideal proving ground for deep learning.",
+     "url": "https://d2l.ai/chapter_linear-regression/index.html"
+    },
+    {
+     "n": 11,
+     "head": "2.1 Linear Regression",
+     "en": "Suppose you want to estimate the sale price of a house from its floor area and age. Unlike classification, which assigns an input to a discrete category, regression predicts a continuous numerical quantity. Finding a rule that maps quantitative inputs to a numerical output has a distinguished two-century pedigree.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression.html"
+    },
+    {
+     "n": 12,
+     "head": "2.2 Synthetic Data",
+     "en": "Real-world datasets are messy, and worse yet, they never come with an answer key: when you train a new algorithm on real housing records and get a weight vector w, you have no way of knowing the true data-generating parameters w^* or the irreducible noise floor. Before unleashing an implementation on real data, a seasoned researcher first tests it on synthetic data generated from a known ground-truth model.",
+     "url": "https://d2l.ai/chapter_linear-regression/synthetic-regression-data.html"
+    },
+    {
+     "n": 13,
+     "head": "2.3 Linear Regression Implementation from Scratch",
+     "en": "Now that we have the theory of linear regression ( Section 2.1 ) and a synthetic dataset with known ground-truth parameters ( Section 2.2 ), we are ready to put both into code. In this section, we build every component of the training pipeline from scratch—parameter initialization, the linear forward pass, the squared loss, automatic differentiation, the minibatch iterator, and the SGD update loop—relying only on basic tensor arithmetic and automatic differentiation.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
+    },
+    {
+     "n": 14,
+     "head": "2.4 Object-Oriented Design for Implementation",
+     "en": "In Section 2.3, we implemented linear regression from raw tensors and trained it with a standalone twelve-line train function wired directly to one model and one dataset. As we move on to multilayer perceptrons, convolutional networks, recurrent networks, and Transformers, rewriting data loaders, epoch loops, metric averagers, and live plots in every section would bury the new ideas under repetitive plumbing.",
+     "url": "https://d2l.ai/chapter_linear-regression/oo-design.html"
+    },
+    {
+     "n": 15,
+     "head": "2.5 Concise Implementation of Linear Regression",
+     "en": "In Section 2.3, we built every piece of linear regression from raw tensors: parameter allocation, the affine forward pass, the squared loss, reverse-mode differentiation, the minibatch generator, and the SGD update step. In Section 2.4, we organized those components into reusable base classes ( d2l.Module, d2l.DataModule, and d2l.Trainer ) and verified that LinearRegressionScratch trained through trainer.fit(model, data) reproduced our benchmark results.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression-concise.html"
+    },
+    {
+     "n": 16,
+     "head": "2.6 Generalization",
+     "en": "Imagine two college students, Ellie and Irene, preparing for a statistics final exam by practicing on past exams. Ellie memorizes every past question and its exact numerical answer word for word; scored on those practice exams, she gets 100%.",
+     "url": "https://d2l.ai/chapter_linear-regression/generalization.html"
+    },
+    {
+     "n": 17,
+     "head": "2.7 Weight Decay",
+     "en": "In Section 2.6, we controlled model complexity in the bluntest way possible: by changing the discrete number of polynomial features k + 1. Yet discrete feature selection quickly hits a wall. In high-dimensional problems with hundreds or thousands of features, there are 2^d possible feature subsets, and worse still, we saw that when a polynomial overfits, its weights w_j explode into the millions and beyond to cancel almost-collinear features against one another.",
+     "url": "https://d2l.ai/chapter_linear-regression/weight-decay.html"
+    },
+    {
+     "n": 18,
+     "head": "3 Linear Classification",
+     "en": "In Chapter 2, our goal was to predict a continuous quantity such as the sale price of a house. Many tasks ask for a discrete category instead: an online catalog photo depicts a shirt, a coat, or a sandal, never “5.5” of anything.",
+     "url": "https://d2l.ai/chapter_linear-classification/index.html"
+    },
+    {
+     "n": 19,
+     "head": "3.1 Softmax Regression",
+     "en": "Regression is the tool we reach for when answering how much? or how many? questions. Many supervised learning problems, however, ask which category? instead: a spam filter sorts email into two classes, a clinical tool chooses among candidate diagnoses, and a language model predicts the next token from a vocabulary of tens of thousands of words.",
+     "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html"
+    },
+    {
+     "n": 20,
+     "head": "3.2 Image Classification Data",
+     "en": "To train and test softmax regression, we need an image classification benchmark that is rich enough to separate weak models from strong ones yet compact enough to train in seconds inside an interactive notebook. Classic MNIST handwritten digits ( LeCun et al.",
+     "url": "https://d2l.ai/chapter_linear-classification/image-classification-dataset.html"
+    },
+    {
+     "n": 21,
+     "head": "3.4 Measuring Classifiers",
+     "en": "Our Fashion-MNIST softmax regression model classifies roughly 83\\% of validation images correctly. Does higher accuracy always mean a better classifier? Only when every class is equally important and every type of error carries the exact same cost.",
+     "url": "https://d2l.ai/chapter_linear-classification/classification.html"
+    },
+    {
+     "n": 22,
+     "head": "3.5 Generalization in Classification",
+     "en": "Our Fashion-MNIST classifier achieved roughly 83\\% accuracy on 10,000 validation images. How far can we trust that number as a guarantee of performance on future garments?",
+     "url": "https://d2l.ai/chapter_linear-classification/generalization-classification.html"
+    },
+    {
+     "n": 23,
+     "head": "3.6 Environment and Distribution Shift",
+     "en": "Every guarantee in Section 3.5 rested on one quiet assumption: that deployment data are drawn from the exact same distribution as our training and test sets. In the real world, that assumption breaks constantly. Scanners and cameras get upgraded, seasonal flu waves alter disease prevalence overnight, regional slang evolves, and worse yet, deploying a model can itself cause the population to change its behavior.",
+     "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html"
+    },
+    {
+     "n": 24,
+     "head": "4 Multilayer Perceptrons",
+     "en": "In this chapter, we introduce your first deep neural networks. In Chapter 3, softmax regression assigned a fixed weight to each of the 784 pixels of a Fashion-MNIST garment image and summed the evidence, so every pixel cast the same vote toward a class regardless of what surrounded it. Yet a bright pixel might belong to a sleeve, a handbag strap, or a collar, and only its neighbors can tell which.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/index.html"
+    },
+    {
+     "n": 25,
+     "head": "4.1 Multilayer Perceptrons",
+     "en": "In Chapter 3, softmax regression scored each garment category by taking an affine weighted sum of the input pixels, o_j = Σ_i=1^d x_i w_ij + b_j. That linear form bakes in two severe restrictions: Figure 4.1.1 plots the temperature example. The best linear score rises with temperature throughout, so it rates a patient with hypothermia as the safest of all.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html"
+    },
+    {
+     "n": 26,
+     "head": "4.2 Implementation",
+     "en": "In Section 4.1, we hand-crafted the weights of a two-unit ReLU network to solve XOR. Now let us let minibatch SGD learn hidden features directly from Fashion-MNIST images. Inserting a single hidden layer of h = 256 ReLU units between the d = 784 input pixels and the q = 10 class logits multiplies our parameter count and per-image FLOPs 26-fold (203,530 parameters vs. 7,850 for softmax regression).",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp-implementation.html"
+    },
+    {
+     "n": 27,
+     "head": "4.3 Backpropagation",
+     "en": "In Section 4.2, we trained all 203,530 parameters of our Fashion-MNIST MLP without writing a single derivative by hand: automatic differentiation computed every gradient for us. In Section 1.5, we saw the general principle—reverse-mode automatic differentiation records the forward pass as a computational graph and walks the chain rule backward from the scalar loss. In this section, we open that black box for multilayer perceptrons.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html"
+    },
+    {
+     "n": 28,
+     "head": "4.4 Numerical Stability and Initialization",
+     "en": "In Section 4.2, initializing our one-hidden-layer MLP with N(0, 0.01^2) weights caused a sluggish first epoch, yet the network recovered and reached 87\\% accuracy. What happens if we stack ten hidden layers of width 256 with that same N(0, 0.01^2) initialization? Ten epochs later, the loss has not budged from 10 2.30 and accuracy sits at 10\\% random guessing.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html"
+    },
+    {
+     "n": 29,
+     "head": "4.5 Generalization in Deep Learning",
+     "en": "In Section 2.6, a degree-19 polynomial with 20 parameters interpolated 20 noisy data points and blew up on test data. By that classical intuition, our Fashion-MNIST MLP in Section 4.2, with 203,530 parameters for 60,000 training images (3.4 parameters per image), ought to overfit severely, especially if trained until it interpolates every single training image. Yet it reached 87\\% accuracy on unseen images.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/generalization-deep.html"
+    },
+    {
+     "n": 30,
+     "head": "4.6 Dropout",
+     "en": "When an overparameterized network trains for many epochs on scarce or noisy data, it eventually memorizes training quirks and corrupted labels ( Section 4.5 ). Where weight decay ( Section 2.7 ) penalizes large weights and early stopping ( Section 4.5.4 ) halts training before late-stage memorization, dropout ( Hinton et al. 2012; Srivastava et al.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/dropout.html"
+    }
+   ]
+  }
+ ],
  "site": {
   "name": "مَدار",
   "tagline": "AI, from the source"
@@ -312,6 +513,18 @@
    "native_ar": false
   },
   {
+   "id": "969fe55adb",
+   "kind": "people",
+   "source": "مكشفي (Mukashfi)",
+   "url": "https://mukashfi.substack.com/p/anthropic-claude",
+   "published": "2026-12-20T14:19:57+00:00",
+   "title": "لماذا لا تريد Anthropic أن تمنحك Claude مجاناً؟",
+   "title_ar": "لماذا لا تريد Anthropic أن تمنحك Claude مجاناً؟",
+   "summary_ar": "كيف تحوّل الشركة القيود على الاستخدام المجاني إلى استراتيجية للنمو، وتجعل المستخدم يدفع بعد أن يكتشف قيمة المنتج بنفسه؟",
+   "summary_en": "",
+   "native_ar": true
+  },
+  {
    "id": "7c4e8e753e",
    "kind": "people",
    "source": "Interconnects (Nathan Lambert)",
@@ -322,6 +535,18 @@
    "summary_ar": "ناثان لامبرت بيقول لـ Anthropic إن حبس المعرفة مش أأمن، وإن الأمان مش مشكلة شركة واحدة تحلّها لوحدها.",
    "summary_en": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
    "native_ar": false
+  },
+  {
+   "id": "33633a8b20",
+   "kind": "people",
+   "source": "مكشفي (Mukashfi)",
+   "url": "https://mukashfi.substack.com/p/870",
+   "published": "2026-12-18T15:36:15+00:00",
+   "title": "الوكلاء صنعوا بيروقراطيتهم، والدولة بدأت تحاسب",
+   "title_ar": "الوكلاء صنعوا بيروقراطيتهم، والدولة بدأت تحاسب",
+   "summary_ar": "أسبوع الحدود: تقنين الرموز داخل المختبرات، وفرامل الدولة على التدريب والأطفال، والخليج يصطدم بالكهرباء قبل الرقائق",
+   "summary_en": "",
+   "native_ar": true
   },
   {
    "id": "f57a4e8fc0",
@@ -348,6 +573,18 @@
    "native_ar": false
   },
   {
+   "id": "7fe5fad4d5",
+   "kind": "people",
+   "source": "Import AI (Jack Clark)",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "published": "2026-12-07T14:02:45+00:00",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "title_ar": "Import AI 484: أبحاث AI شبه مستقلة ورسالة حب لموديل",
+   "summary_ar": "جاك كلارك في عدد جديد: بحوث بتتعمل بـ AI شبه لوحده، وموديل من جوجل للخلايا، ورسالة حب مكتوبة لـ AI.",
+   "summary_en": "",
+   "native_ar": false
+  },
+  {
    "id": "a12c0900d7",
    "kind": "people",
    "source": "Ethan Mollick",
@@ -356,6 +593,18 @@
    "title": "The Organizational AI Gap",
    "title_ar": "الشركات لسه مش لاحقة الـ AI",
    "summary_ar": "إيثان موليك: الأفراد بقوا شغالين بـ AI كل واحد لوحده، والشركات لسه بتفكر بطريقة أبطأ من كده.",
+   "summary_en": "",
+   "native_ar": false
+  },
+  {
+   "id": "9e7bffb94d",
+   "kind": "people",
+   "source": "Import AI (Jack Clark)",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "published": "2026-11-30T13:31:36+00:00",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "title_ar": "Import AI 483: داتا سنتر بيصلّح نفسه",
+   "summary_ar": "عدد عن داتا سنتر جوجل اللي بيصلّح نفسه، وهندسة كهرباء بتتعمل بشكل مستقل، وعلاقة الـ AI بالمنهج العلمي.",
    "summary_en": "",
    "native_ar": false
   }
@@ -1142,6 +1391,19 @@
    "native_ar": false
   },
   {
+   "id": "ab59596b67",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "published": "2026-12-20T14:00:07+00:00",
+   "day": "2026-12-20",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "title_ar": "صيادو الثغرات في سوق بيتغير بسرعة بسبب الـ AI",
+   "summary_ar": "الشركات اللي بتحافظ على السوفتوير خايفة إن عدد الثغرات يكبر أسرع من قدرتها على التصليح.",
+   "summary_en": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
+   "native_ar": false
+  },
+  {
    "id": "17be08abff",
    "kind": "news",
    "source": "Hacker News",
@@ -1610,7 +1872,7 @@
    "summary_en": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
    "native_ar": false,
    "meta": {
-    "upvotes": 98,
+    "upvotes": 96,
     "authors": "Heng You, Jinyi Liu, Haoran Li"
    }
   },
@@ -1626,7 +1888,7 @@
    "summary_en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior.",
    "native_ar": false,
    "meta": {
-    "upvotes": 79,
+    "upvotes": 78,
     "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao"
    }
   },
@@ -1674,7 +1936,7 @@
    "summary_en": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure.",
    "native_ar": false,
    "meta": {
-    "upvotes": 59,
+    "upvotes": 55,
     "authors": "Huihui Xu, Lei Chen, Pengcheng Chen"
    }
   },
@@ -2071,6 +2333,54 @@
    "who_en": "You are past the basics and want depth.",
    "note_ar": "شرح احتمالي حديث لكل عيلة موديلات، ومجاني على النت.",
    "who_ar": "لما تكوني كبرتي على الأساسيات وعايزة عمق."
+  },
+  {
+   "id": "book-7",
+   "kind": "book",
+   "title": "Reinforcement Learning: An Introduction",
+   "title_ar": "Reinforcement Learning: An Introduction (Sutton وBarto)",
+   "author": "Richard Sutton, Andrew Barto",
+   "url": "http://incompleteideas.net/book/the-book-2nd.html",
+   "note_en": "The book that defines the field: agents, rewards, value functions, and why trial and error works at all.",
+   "who_en": "You want to understand agents from the ground up, not just prompt them.",
+   "note_ar": "الكتاب اللي عرّف المجال: الوكلاء والمكافآت ودوال القيمة، وليه المحاولة والخطأ بتشتغل أصلاً.",
+   "who_ar": "لما تحب تفهم الوكلاء من الأساس، مش بس تعمل لهم prompts."
+  },
+  {
+   "id": "book-8",
+   "kind": "book",
+   "title": "Understanding Deep Learning",
+   "title_ar": "Understanding Deep Learning (Simon Prince)",
+   "author": "Simon J. D. Prince",
+   "url": "https://udlbook.github.io/udlbook/",
+   "note_en": "The clearest modern explanation of how the pieces fit: architectures, training, and the ideas behind them, with figures that do the work.",
+   "who_en": "You have read one tutorial and want the version that explains why.",
+   "note_ar": "أوضح شرح حديث لتركيبة الـ deep learning: المعماريات والتدريب والأفكار اللي وراها، وبرسومات بتشرح نص الشغل.",
+   "who_ar": "بعد أول tutorial، لما تحتاج تعرف ليه الحاجة شغالة."
+  },
+  {
+   "id": "book-9",
+   "kind": "book",
+   "title": "Foundations of Machine Learning",
+   "title_ar": "Foundations of Machine Learning (Mohri وRostamizadeh وTalwalkar)",
+   "author": "Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar",
+   "url": "https://cs.nyu.edu/~mohri/mlbook/",
+   "note_en": "The theory behind learning: generalization bounds, stability, and what a guarantee actually means.",
+   "who_en": "You are heading into research or a job interview that asks why, not only how.",
+   "note_ar": "النظرية اللي ورا التعلم: حدود التعميم والاستقرار، ومعنى الضمان الرياضي فعلاً.",
+   "who_ar": "لو رايح لبحث أو مقابلة بتسأل ليه، مش إزاي بس."
+  },
+  {
+   "id": "book-10",
+   "kind": "book",
+   "title": "Algorithms for Decision Making",
+   "title_ar": "Algorithms for Decision Making (Kochenderfer وWheeler وWray)",
+   "author": "Mykel Kochenderfer, Tim Wheeler, Kyle Wray",
+   "url": "https://algorithmsbook.com/decisionmaking/",
+   "note_en": "How a machine decides under uncertainty: probability, belief states, and planning, written to be implemented.",
+   "who_en": "You care about agents that act in the world, not only models that answer.",
+   "note_ar": "إزاي الآلة تاخد قرار وسط عدم اليقين: الاحتمالات وحالات الاعتقاد والتخطيط، مكتوب بأسلوب يتنفّذ.",
+   "who_ar": "لو يهمك وكيل بيتصرف في العالم، مش موديل بيرد بس."
   }
  ]
 }

@@ -187,3 +187,29 @@ button{font-family:inherit}
 
 .rss{color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(0,0,0,.12)}
 .rss:hover{border-bottom-color:var(--accent)}
+
+/* ---------- reading companion ---------- */
+.reader{margin:0 0 26px; padding:22px 22px 18px; border:1px solid #EBD9BE; border-radius:22px;
+  background:linear-gradient(180deg,#FFFBF3 0%,#FCF4E7 100%)}
+.reader .kick{margin:0 0 12px}
+.rprog{display:flex; align-items:center; gap:12px; margin:0 0 18px}
+.rprog .bar{flex:1; height:6px; border-radius:99px; background:#EADCC4; overflow:hidden}
+.rprog .bar i{display:block; height:100%; background:var(--accent); border-radius:99px; transition:width .3s}
+.rprog .rtxt{font-family:var(--sans); font-size:11.5px; color:var(--muted); white-space:nowrap}
+.rprog .rtxt b{color:var(--ink); font-weight:600}
+.rhead{font-family:var(--disp); font-size:20px; font-weight:700; letter-spacing:-.3px; margin:0 0 10px; color:var(--ink)}
+.ren{font-family:var(--serif); font-size:16.5px; line-height:1.62; color:var(--ink2); margin:0 0 14px}
+.rar{font-family:'IBM Plex Sans Arabic',var(--sans); font-size:15.5px; line-height:2; color:#3F362B;
+  margin:0 0 12px; padding:12px 14px; background:#fff; border:1px solid #F0E2CB; border-radius:14px}
+.rwhy{font-family:'IBM Plex Sans Arabic',var(--sans); font-size:14.5px; line-height:1.9; color:#5A4B39; margin:0 0 14px}
+.rwhy .lbl{display:block; font-family:var(--sans); font-size:10px; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--accent); margin:0 0 4px}
+.rnote{font-family:var(--sans); font-size:13px; color:var(--muted); margin:0 0 14px}
+.rdone{font-family:var(--sans); font-size:12.5px; white-space:nowrap; color:var(--ink); background:#fff; border:1px solid #E4D3B7;
+  border-radius:99px; padding:8px 14px; cursor:pointer; display:inline-flex; align-items:center; gap:7px}
+.rdone:hover{border-color:var(--accent); color:var(--accent)}
+.rdone .tick{width:13px; height:13px; border:1.5px solid currentColor; border-radius:4px; display:inline-block}
+.rsrc{font-family:var(--sans); font-size:11px; color:#B9A791; margin:12px 0 0}
+
+.reader .foot{flex-wrap:wrap; gap:10px}
+.reader .foot .orig{white-space:nowrap}

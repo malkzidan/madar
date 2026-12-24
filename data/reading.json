@@ -1,0 +1,193 @@
+{
+ "books": [
+  {
+   "id": "d2l",
+   "title": "Dive into Deep Learning",
+   "authors": "Aston Zhang, Zachary Lipton, Mu Li, Alex Smola",
+   "url": "https://d2l.ai/",
+   "licence": "CC BY-SA 4.0",
+   "pages": [
+    {
+     "n": 1,
+     "head": "Introduction",
+     "en": "Until recently, nearly every computer program that you interacted with during an ordinary day was coded up as a rigid set of rules specifying how it should behave. Say that we wanted to write an application to run an online store.",
+     "url": "https://d2l.ai/chapter_introduction/index.html"
+    },
+    {
+     "n": 2,
+     "head": "Basics",
+     "en": "In the Introduction, we saw how machine learning replaces hand-written rules with parameterized programs that learn directly from examples. Suppose you are handed tens of thousands of small grayscale photographs of clothing and asked to build a system that identifies whether each image shows a T-shirt, a sneaker, a coat, or a handbag. No programmer knows how to write explicit if – else rules that map raw pixel intensities to clothing categories reliably.",
+     "url": "https://d2l.ai/chapter_basics/index.html"
+    },
+    {
+     "n": 3,
+     "head": "1 Preliminaries",
+     "en": "To prepare for your dive into deep learning, you will need a few essential survival skills: (i) techniques for storing and manipulating multidimensional data in memory ( Section 1.1 ); (ii) tools for ingesting and cleaning tabular data from raw files, complete with missing entries and categorical text fields ( Section 1.2 ); (iii) fluency in the linear-algebraic operations that transform high-dimensional representations and measure their size ( Section 1.3 ); (iv) differentia…",
+     "url": "https://d2l.ai/chapter_preliminaries/index.html"
+    },
+    {
+     "n": 4,
+     "head": "1.1 Data Manipulation",
+     "en": "To get anything done in machine learning, we need a way to store and manipulate data efficiently in memory. We start with n-dimensional arrays, which in deep learning are called tensors. To see why specialized array containers are indispensable, consider a single minibatch of 256 grayscale photographs of resolution 28 × 28 pixels, containing 256 × 28 × 28 = 200,704 numbers. Image files store each pixel as an integer in 0,, 255, which we rescale to [0, 1] by dividing by 255.",
+     "url": "https://d2l.ai/chapter_preliminaries/ndarray.html"
+    },
+    {
+     "n": 5,
+     "head": "1.2 Data Preprocessing",
+     "en": "So far, we have been working with synthetic data that arrived in ready-made tensors of whatever shape and data type we asked for. To apply deep learning in the wild, however, we must extract messy data stored in arbitrary file formats and preprocess it into clean numerical tensors. Turning a raw table of records into model-ready tensors involves more statistical judgment than the humble word preprocessing suggests.",
+     "url": "https://d2l.ai/chapter_preliminaries/pandas.html"
+    },
+    {
+     "n": 6,
+     "head": "1.3 Linear Algebra",
+     "en": "Dividing an image minibatch by 255 rescales each pixel in isolation, whereas a predictive model must combine hundreds or thousands of input features into a decision. Linear algebra is the mathematical language of such weighted combinations, allowing us to express the forward pass of an entire layer across a minibatch in one compact equation and read off its output shape and floating-point cost ahead of time.",
+     "url": "https://d2l.ai/chapter_preliminaries/linear-algebra.html"
+    },
+    {
+     "n": 7,
+     "head": "1.4 Calculus",
+     "en": "In Ancient Greece, Archimedes calculated the area of a circle by inscribing regular polygons with increasing numbers of sides n ∞ ( Figure 1.4.1 ): as the triangles become thinner, their height approaches r and their combined bases approach the circumference 2 r, giving area 12 r (2 r) = r^2. Approximating curved quantities by simple linear pieces in the limit of small steps lies at the root of both integral calculus and differential calculus.",
+     "url": "https://d2l.ai/chapter_preliminaries/calculus.html"
+    },
+    {
+     "n": 8,
+     "head": "1.5 Automatic Differentiation",
+     "en": "In Section 1.4, deriving the gradient ∇_w L = X^ᵀ (2r) = (2, 4) of our two-parameter line model by hand was straightforward, whereas doing so across dozens of layers and billions of parameters would be hopeless.",
+     "url": "https://d2l.ai/chapter_preliminaries/autograd.html"
+    },
+    {
+     "n": 9,
+     "head": "1.6 Probability and Statistics",
+     "en": "Machine learning is all about reasoning under uncertainty: predicting how likely a patient is to suffer a heart attack, judging whether a sensor reading is anomalous, or telling whether an accuracy difference from 0.90 (230/256 test images) to 0.87 on the next minibatch reflects a real change or random sampling fluctuation.",
+     "url": "https://d2l.ai/chapter_preliminaries/probability.html"
+    },
+    {
+     "n": 10,
+     "head": "2 Linear Regression",
+     "en": "Regression is the workhorse of quantitative prediction whenever the target is a meaningful number rather than a discrete category: estimating a home’s sale price from its floor area and age, forecasting a patient’s hospital stay from vital signs, or predicting next quarter’s electricity demand. It is also an ideal proving ground for deep learning.",
+     "url": "https://d2l.ai/chapter_linear-regression/index.html"
+    },
+    {
+     "n": 11,
+     "head": "2.1 Linear Regression",
+     "en": "Suppose you want to estimate the sale price of a house from its floor area and age. Unlike classification, which assigns an input to a discrete category, regression predicts a continuous numerical quantity. Finding a rule that maps quantitative inputs to a numerical output has a distinguished two-century pedigree.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression.html"
+    },
+    {
+     "n": 12,
+     "head": "2.2 Synthetic Data",
+     "en": "Real-world datasets are messy, and worse yet, they never come with an answer key: when you train a new algorithm on real housing records and get a weight vector w, you have no way of knowing the true data-generating parameters w^* or the irreducible noise floor. Before unleashing an implementation on real data, a seasoned researcher first tests it on synthetic data generated from a known ground-truth model.",
+     "url": "https://d2l.ai/chapter_linear-regression/synthetic-regression-data.html"
+    },
+    {
+     "n": 13,
+     "head": "2.3 Linear Regression Implementation from Scratch",
+     "en": "Now that we have the theory of linear regression ( Section 2.1 ) and a synthetic dataset with known ground-truth parameters ( Section 2.2 ), we are ready to put both into code. In this section, we build every component of the training pipeline from scratch—parameter initialization, the linear forward pass, the squared loss, automatic differentiation, the minibatch iterator, and the SGD update loop—relying only on basic tensor arithmetic and automatic differentiation.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
+    },
+    {
+     "n": 14,
+     "head": "2.4 Object-Oriented Design for Implementation",
+     "en": "In Section 2.3, we implemented linear regression from raw tensors and trained it with a standalone twelve-line train function wired directly to one model and one dataset. As we move on to multilayer perceptrons, convolutional networks, recurrent networks, and Transformers, rewriting data loaders, epoch loops, metric averagers, and live plots in every section would bury the new ideas under repetitive plumbing.",
+     "url": "https://d2l.ai/chapter_linear-regression/oo-design.html"
+    },
+    {
+     "n": 15,
+     "head": "2.5 Concise Implementation of Linear Regression",
+     "en": "In Section 2.3, we built every piece of linear regression from raw tensors: parameter allocation, the affine forward pass, the squared loss, reverse-mode differentiation, the minibatch generator, and the SGD update step. In Section 2.4, we organized those components into reusable base classes ( d2l.Module, d2l.DataModule, and d2l.Trainer ) and verified that LinearRegressionScratch trained through trainer.fit(model, data) reproduced our benchmark results.",
+     "url": "https://d2l.ai/chapter_linear-regression/linear-regression-concise.html"
+    },
+    {
+     "n": 16,
+     "head": "2.6 Generalization",
+     "en": "Imagine two college students, Ellie and Irene, preparing for a statistics final exam by practicing on past exams. Ellie memorizes every past question and its exact numerical answer word for word; scored on those practice exams, she gets 100%.",
+     "url": "https://d2l.ai/chapter_linear-regression/generalization.html"
+    },
+    {
+     "n": 17,
+     "head": "2.7 Weight Decay",
+     "en": "In Section 2.6, we controlled model complexity in the bluntest way possible: by changing the discrete number of polynomial features k + 1. Yet discrete feature selection quickly hits a wall. In high-dimensional problems with hundreds or thousands of features, there are 2^d possible feature subsets, and worse still, we saw that when a polynomial overfits, its weights w_j explode into the millions and beyond to cancel almost-collinear features against one another.",
+     "url": "https://d2l.ai/chapter_linear-regression/weight-decay.html"
+    },
+    {
+     "n": 18,
+     "head": "3 Linear Classification",
+     "en": "In Chapter 2, our goal was to predict a continuous quantity such as the sale price of a house. Many tasks ask for a discrete category instead: an online catalog photo depicts a shirt, a coat, or a sandal, never “5.5” of anything.",
+     "url": "https://d2l.ai/chapter_linear-classification/index.html"
+    },
+    {
+     "n": 19,
+     "head": "3.1 Softmax Regression",
+     "en": "Regression is the tool we reach for when answering how much? or how many? questions. Many supervised learning problems, however, ask which category? instead: a spam filter sorts email into two classes, a clinical tool chooses among candidate diagnoses, and a language model predicts the next token from a vocabulary of tens of thousands of words.",
+     "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html"
+    },
+    {
+     "n": 20,
+     "head": "3.2 Image Classification Data",
+     "en": "To train and test softmax regression, we need an image classification benchmark that is rich enough to separate weak models from strong ones yet compact enough to train in seconds inside an interactive notebook. Classic MNIST handwritten digits ( LeCun et al.",
+     "url": "https://d2l.ai/chapter_linear-classification/image-classification-dataset.html"
+    },
+    {
+     "n": 21,
+     "head": "3.4 Measuring Classifiers",
+     "en": "Our Fashion-MNIST softmax regression model classifies roughly 83\\% of validation images correctly. Does higher accuracy always mean a better classifier? Only when every class is equally important and every type of error carries the exact same cost.",
+     "url": "https://d2l.ai/chapter_linear-classification/classification.html"
+    },
+    {
+     "n": 22,
+     "head": "3.5 Generalization in Classification",
+     "en": "Our Fashion-MNIST classifier achieved roughly 83\\% accuracy on 10,000 validation images. How far can we trust that number as a guarantee of performance on future garments?",
+     "url": "https://d2l.ai/chapter_linear-classification/generalization-classification.html"
+    },
+    {
+     "n": 23,
+     "head": "3.6 Environment and Distribution Shift",
+     "en": "Every guarantee in Section 3.5 rested on one quiet assumption: that deployment data are drawn from the exact same distribution as our training and test sets. In the real world, that assumption breaks constantly. Scanners and cameras get upgraded, seasonal flu waves alter disease prevalence overnight, regional slang evolves, and worse yet, deploying a model can itself cause the population to change its behavior.",
+     "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html"
+    },
+    {
+     "n": 24,
+     "head": "4 Multilayer Perceptrons",
+     "en": "In this chapter, we introduce your first deep neural networks. In Chapter 3, softmax regression assigned a fixed weight to each of the 784 pixels of a Fashion-MNIST garment image and summed the evidence, so every pixel cast the same vote toward a class regardless of what surrounded it. Yet a bright pixel might belong to a sleeve, a handbag strap, or a collar, and only its neighbors can tell which.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/index.html"
+    },
+    {
+     "n": 25,
+     "head": "4.1 Multilayer Perceptrons",
+     "en": "In Chapter 3, softmax regression scored each garment category by taking an affine weighted sum of the input pixels, o_j = Σ_i=1^d x_i w_ij + b_j. That linear form bakes in two severe restrictions: Figure 4.1.1 plots the temperature example. The best linear score rises with temperature throughout, so it rates a patient with hypothermia as the safest of all.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html"
+    },
+    {
+     "n": 26,
+     "head": "4.2 Implementation",
+     "en": "In Section 4.1, we hand-crafted the weights of a two-unit ReLU network to solve XOR. Now let us let minibatch SGD learn hidden features directly from Fashion-MNIST images. Inserting a single hidden layer of h = 256 ReLU units between the d = 784 input pixels and the q = 10 class logits multiplies our parameter count and per-image FLOPs 26-fold (203,530 parameters vs. 7,850 for softmax regression).",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp-implementation.html"
+    },
+    {
+     "n": 27,
+     "head": "4.3 Backpropagation",
+     "en": "In Section 4.2, we trained all 203,530 parameters of our Fashion-MNIST MLP without writing a single derivative by hand: automatic differentiation computed every gradient for us. In Section 1.5, we saw the general principle—reverse-mode automatic differentiation records the forward pass as a computational graph and walks the chain rule backward from the scalar loss. In this section, we open that black box for multilayer perceptrons.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html"
+    },
+    {
+     "n": 28,
+     "head": "4.4 Numerical Stability and Initialization",
+     "en": "In Section 4.2, initializing our one-hidden-layer MLP with N(0, 0.01^2) weights caused a sluggish first epoch, yet the network recovered and reached 87\\% accuracy. What happens if we stack ten hidden layers of width 256 with that same N(0, 0.01^2) initialization? Ten epochs later, the loss has not budged from 10 2.30 and accuracy sits at 10\\% random guessing.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html"
+    },
+    {
+     "n": 29,
+     "head": "4.5 Generalization in Deep Learning",
+     "en": "In Section 2.6, a degree-19 polynomial with 20 parameters interpolated 20 noisy data points and blew up on test data. By that classical intuition, our Fashion-MNIST MLP in Section 4.2, with 203,530 parameters for 60,000 training images (3.4 parameters per image), ought to overfit severely, especially if trained until it interpolates every single training image. Yet it reached 87\\% accuracy on unseen images.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/generalization-deep.html"
+    },
+    {
+     "n": 30,
+     "head": "4.6 Dropout",
+     "en": "When an overparameterized network trains for many epochs on scarce or noisy data, it eventually memorizes training quirks and corrupted labels ( Section 4.5 ). Where weight decay ( Section 2.7 ) penalizes large weights and early stopping ( Section 4.5.4 ) halts training before late-stage memorization, dropout ( Hinton et al. 2012; Srivastava et al.",
+     "url": "https://d2l.ai/chapter_multilayer-perceptrons/dropout.html"
+    }
+   ]
+  }
+ ]
+}
