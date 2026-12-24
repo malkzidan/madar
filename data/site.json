@@ -513,18 +513,6 @@
    "native_ar": false
   },
   {
-   "id": "969fe55adb",
-   "kind": "people",
-   "source": "مكشفي (Mukashfi)",
-   "url": "https://mukashfi.substack.com/p/anthropic-claude",
-   "published": "2026-12-20T14:19:57+00:00",
-   "title": "لماذا لا تريد Anthropic أن تمنحك Claude مجاناً؟",
-   "title_ar": "لماذا لا تريد Anthropic أن تمنحك Claude مجاناً؟",
-   "summary_ar": "كيف تحوّل الشركة القيود على الاستخدام المجاني إلى استراتيجية للنمو، وتجعل المستخدم يدفع بعد أن يكتشف قيمة المنتج بنفسه؟",
-   "summary_en": "",
-   "native_ar": true
-  },
-  {
    "id": "7c4e8e753e",
    "kind": "people",
    "source": "Interconnects (Nathan Lambert)",
@@ -535,18 +523,6 @@
    "summary_ar": "ناثان لامبرت بيقول لـ Anthropic إن حبس المعرفة مش أأمن، وإن الأمان مش مشكلة شركة واحدة تحلّها لوحدها.",
    "summary_en": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
    "native_ar": false
-  },
-  {
-   "id": "33633a8b20",
-   "kind": "people",
-   "source": "مكشفي (Mukashfi)",
-   "url": "https://mukashfi.substack.com/p/870",
-   "published": "2026-12-18T15:36:15+00:00",
-   "title": "الوكلاء صنعوا بيروقراطيتهم، والدولة بدأت تحاسب",
-   "title_ar": "الوكلاء صنعوا بيروقراطيتهم، والدولة بدأت تحاسب",
-   "summary_ar": "أسبوع الحدود: تقنين الرموز داخل المختبرات، وفرامل الدولة على التدريب والأطفال، والخليج يصطدم بالكهرباء قبل الرقائق",
-   "summary_en": "",
-   "native_ar": true
   },
   {
    "id": "f57a4e8fc0",
@@ -573,18 +549,6 @@
    "native_ar": false
   },
   {
-   "id": "7fe5fad4d5",
-   "kind": "people",
-   "source": "Import AI (Jack Clark)",
-   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-   "published": "2026-12-07T14:02:45+00:00",
-   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-   "title_ar": "Import AI 484: أبحاث AI شبه مستقلة ورسالة حب لموديل",
-   "summary_ar": "جاك كلارك في عدد جديد: بحوث بتتعمل بـ AI شبه لوحده، وموديل من جوجل للخلايا، ورسالة حب مكتوبة لـ AI.",
-   "summary_en": "",
-   "native_ar": false
-  },
-  {
    "id": "a12c0900d7",
    "kind": "people",
    "source": "Ethan Mollick",
@@ -595,21 +559,22 @@
    "summary_ar": "إيثان موليك: الأفراد بقوا شغالين بـ AI كل واحد لوحده، والشركات لسه بتفكر بطريقة أبطأ من كده.",
    "summary_en": "",
    "native_ar": false
-  },
-  {
-   "id": "9e7bffb94d",
-   "kind": "people",
-   "source": "Import AI (Jack Clark)",
-   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-   "published": "2026-11-30T13:31:36+00:00",
-   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "title_ar": "Import AI 483: داتا سنتر بيصلّح نفسه",
-   "summary_ar": "عدد عن داتا سنتر جوجل اللي بيصلّح نفسه، وهندسة كهرباء بتتعمل بشكل مستقل، وعلاقة الـ AI بالمنهج العلمي.",
-   "summary_en": "",
-   "native_ar": false
   }
  ],
  "news": [
+  {
+   "id": "5a1831a33c",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "published": "2026-12-24T15:01:33+00:00",
+   "day": "2026-12-24",
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests.",
+   "native_ar": false
+  },
   {
    "id": "d8624c6149",
    "kind": "news",
@@ -777,19 +742,6 @@
    "title_ar": "أوبن إيه آي عايزة جهاز فيدرالي يراقب أقوى موديلات الـ AI",
    "summary_ar": "سام ألتمان طلب من واشنطن جهة تفرض على الشركات تثبت إن موديلاتها آمنة قبل ما تنزّلها.",
    "summary_en": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm.",
-   "native_ar": false
-  },
-  {
-   "id": "4d1e2dbeb3",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-   "published": "2026-12-24T09:45:30+00:00",
-   "day": "2026-12-24",
-   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-   "title_ar": "رياضيين بيطالبوا بمقاطعة باحث في أنثروبيك",
-   "summary_ar": "خطاب مفتوح بـ 547 توقيع بيتهم ليفنت ألبوجه بتقديم أوراق كتير على مسابقة بمبالغ كبيرة.",
-   "summary_en": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis…",
    "native_ar": false
   },
   {
@@ -1391,19 +1343,6 @@
    "native_ar": false
   },
   {
-   "id": "ab59596b67",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "published": "2026-12-20T14:00:07+00:00",
-   "day": "2026-12-20",
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "title_ar": "صيادو الثغرات في سوق بيتغير بسرعة بسبب الـ AI",
-   "summary_ar": "الشركات اللي بتحافظ على السوفتوير خايفة إن عدد الثغرات يكبر أسرع من قدرتها على التصليح.",
-   "summary_en": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports.",
-   "native_ar": false
-  },
-  {
    "id": "17be08abff",
    "kind": "news",
    "source": "Hacker News",
@@ -1872,7 +1811,7 @@
    "summary_en": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
    "native_ar": false,
    "meta": {
-    "upvotes": 96,
+    "upvotes": 102,
     "authors": "Heng You, Jinyi Liu, Haoran Li"
    }
   },
@@ -1888,7 +1827,7 @@
    "summary_en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior.",
    "native_ar": false,
    "meta": {
-    "upvotes": 78,
+    "upvotes": 84,
     "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao"
    }
   },
@@ -1904,7 +1843,7 @@
    "summary_en": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality.",
    "native_ar": false,
    "meta": {
-    "upvotes": 72,
+    "upvotes": 84,
     "authors": "Kangye Ji, Yanze Zou, Hanyun Cui"
    }
   },
@@ -1936,7 +1875,7 @@
    "summary_en": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure.",
    "native_ar": false,
    "meta": {
-    "upvotes": 55,
+    "upvotes": 60,
     "authors": "Huihui Xu, Lei Chen, Pengcheng Chen"
    }
   },
