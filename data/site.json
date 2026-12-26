@@ -429,27 +429,27 @@
  ],
  "people": [
   {
-   "id": "91d59887bc",
+   "id": "e6413660b5",
    "kind": "people",
    "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "published": "2026-12-25T11:31:54+00:00",
-   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "published": "2026-12-26T05:10:47+00:00",
+   "title": "Quoting Sholto Douglas, Anthropic",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.",
+   "summary_en": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
    "native_ar": false
   },
   {
-   "id": "84de2efeaa",
+   "id": "b941dc8e43",
    "kind": "people",
    "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-   "published": "2026-12-24T22:58:15+00:00",
-   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "published": "2026-12-25T15:45:33+00:00",
+   "title": "Pelican brass band Christmas carols",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+   "summary_en": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
    "native_ar": false
   },
   {
@@ -563,16 +563,315 @@
  ],
  "news": [
   {
-   "id": "fdb87c5f22",
+   "id": "e9e9634509",
    "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "published": "2026-12-25T10:15:53+00:00",
-   "day": "2026-12-25",
-   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00+00:00",
+   "day": "2026-12-26",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks.",
+   "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "native_ar": false
+  },
+  {
+   "id": "f0daef7598",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "published": "2026-12-26T10:19:36+00:00",
+   "day": "2026-12-26",
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder.",
+   "native_ar": false
+  },
+  {
+   "id": "aa9d1fff41",
+   "kind": "news",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00+00:00",
+   "day": "2026-12-26",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "native_ar": false
+  },
+  {
+   "id": "561b4cc87c",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "published": "2026-12-26T09:48:43+00:00",
+   "day": "2026-12-26",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+   "native_ar": false
+  },
+  {
+   "id": "0fc320c07f",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "published": "2026-12-26T09:34:32+00:00",
+   "day": "2026-12-26",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
+   "native_ar": false
+  },
+  {
+   "id": "64eceed548",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "published": "2026-12-26T09:34:13+00:00",
+   "day": "2026-12-26",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.",
+   "native_ar": false
+  },
+  {
+   "id": "53c075285d",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "published": "2026-12-26T08:12:33+00:00",
+   "day": "2026-12-26",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38.",
+   "native_ar": false
+  },
+  {
+   "id": "41f521f0f4",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "published": "2026-12-26T08:08:11+00:00",
+   "day": "2026-12-26",
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower…",
+   "native_ar": false
+  },
+  {
+   "id": "a6a501ace7",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "published": "2026-12-26T08:00:16+00:00",
+   "day": "2026-12-26",
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom.",
+   "native_ar": false
+  },
+  {
+   "id": "cd293f5244",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "published": "2026-12-26T08:00:06+00:00",
+   "day": "2026-12-26",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it.",
+   "native_ar": false
+  },
+  {
+   "id": "07e2c60006",
+   "kind": "news",
+   "source": "Hacker News",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "published": "2026-12-26T01:55:21Z",
+   "day": "2026-12-26",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
+   "native_ar": false
+  },
+  {
+   "id": "e77ae98fdb",
+   "kind": "news",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T00:15:05+00:00",
+   "day": "2026-12-26",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "native_ar": false
+  },
+  {
+   "id": "62443ddfcb",
+   "kind": "news",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29+00:00",
+   "day": "2026-12-26",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "native_ar": false
+  },
+  {
+   "id": "998e86dfff",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "published": "2026-12-25T19:35:47+00:00",
+   "day": "2026-12-25",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training.",
+   "native_ar": false
+  },
+  {
+   "id": "8d29c74de1",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "published": "2026-12-25T18:45:28+00:00",
+   "day": "2026-12-25",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.",
+   "native_ar": false
+  },
+  {
+   "id": "20c226405e",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+   "published": "2026-12-25T17:30:01+00:00",
+   "day": "2026-12-25",
+   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of…",
+   "native_ar": false
+  },
+  {
+   "id": "ad5d4b31aa",
+   "kind": "news",
+   "source": "404 Media",
+   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+   "published": "2026-12-25T17:24:22+00:00",
+   "day": "2026-12-25",
+   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "It's Christmas, which means we're taking it easy to catch up with our families. We hope everyone is having a restful and peaceful holiday. The holidays often means conversations with people you haven't seen in quite some time, which probably means you're going to get pulled into conversations about…",
+   "native_ar": false
+  },
+  {
+   "id": "59a729a9b2",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "published": "2026-12-25T15:10:36+00:00",
+   "day": "2026-12-25",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…",
+   "native_ar": false
+  },
+  {
+   "id": "ca7a6330c3",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "published": "2026-12-25T14:43:05+00:00",
+   "day": "2026-12-25",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR.",
+   "native_ar": false
+  },
+  {
+   "id": "fa04bc52c6",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "published": "2026-12-25T14:32:20+00:00",
+   "day": "2026-12-25",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat.",
+   "native_ar": false
+  },
+  {
+   "id": "7d44b8e6ab",
+   "kind": "news",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T14:01:20+00:00",
+   "day": "2026-12-25",
+   "title": "China warns of global economic chaos over US chip law",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "native_ar": false
+  },
+  {
+   "id": "3c75022c03",
+   "kind": "news",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+   "published": "2026-12-25T13:15:00+00:00",
+   "day": "2026-12-25",
+   "title": "5 ways Apple's accessibility features have updated with iOS 27",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
+   "native_ar": false
+  },
+  {
+   "id": "613f453f72",
+   "kind": "news",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published": "2026-12-25T12:00:01+00:00",
+   "day": "2026-12-25",
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "native_ar": false
+  },
+  {
+   "id": "1e5ea0d649",
+   "kind": "news",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-25T12:00:00+00:00",
+   "day": "2026-12-25",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
    "native_ar": false
   },
   {
@@ -586,32 +885,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year.",
-   "native_ar": false
-  },
-  {
-   "id": "a8eee47702",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-   "published": "2026-12-25T09:20:41+00:00",
-   "day": "2026-12-25",
-   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.",
-   "native_ar": false
-  },
-  {
-   "id": "4d60bcc835",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "published": "2026-12-25T08:00:10+00:00",
-   "day": "2026-12-25",
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.",
    "native_ar": false
   },
   {
@@ -638,110 +911,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.",
-   "native_ar": false
-  },
-  {
-   "id": "c9d3ac8c13",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
-   "published": "2026-12-25T02:35:08+00:00",
-   "day": "2026-12-25",
-   "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI.",
-   "native_ar": false
-  },
-  {
-   "id": "2639ccae5b",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
-   "published": "2026-12-25T01:47:39+00:00",
-   "day": "2026-12-25",
-   "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters.",
-   "native_ar": false
-  },
-  {
-   "id": "797e48cf87",
-   "kind": "news",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-   "published": "2026-12-25T01:00:01+00:00",
-   "day": "2026-12-25",
-   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-   "native_ar": false
-  },
-  {
-   "id": "b2be35ce2e",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "published": "2026-12-25T00:33:24+00:00",
-   "day": "2026-12-25",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI…",
-   "native_ar": false
-  },
-  {
-   "id": "c75f173834",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-   "published": "2026-12-24T23:42:30+00:00",
-   "day": "2026-12-25",
-   "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future.",
-   "native_ar": false
-  },
-  {
-   "id": "c42131bac1",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
-   "published": "2026-12-24T23:22:00+00:00",
-   "day": "2026-12-25",
-   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.",
-   "native_ar": false
-  },
-  {
-   "id": "706181f8f0",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
-   "published": "2026-12-24T22:54:33+00:00",
-   "day": "2026-12-25",
-   "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U.S. government organizations.",
-   "native_ar": false
-  },
-  {
-   "id": "06ae7d5634",
-   "kind": "news",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "published": "2026-12-24T22:32:42+00:00",
-   "day": "2026-12-25",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "native_ar": false
   },
   {
@@ -914,16 +1083,16 @@
    "native_ar": false
   },
   {
-   "id": "5a1831a33c",
+   "id": "1d036cc678",
    "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "published": "2026-12-24T15:01:33+00:00",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00+00:00",
    "day": "2026-12-24",
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests.",
+   "summary_en": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "native_ar": false
   },
   {
@@ -937,19 +1106,6 @@
    "title_ar": "جيرستنر رجع يشتري إنفيديا وCoreWeave بعد ما السعر نزل",
    "summary_ar": "مدير صندوق Altimeter قال إن البيع الحاد خلّى السهمين رخيصين، فرجع يزوّد تعرّضه للـ AI.",
    "summary_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "native_ar": false
-  },
-  {
-   "id": "0ca5de9364",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "published": "2026-12-23T20:23:10+00:00",
-   "day": "2026-12-23",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "title_ar": "شركة الظل: وكلاء بيكتبوا الكود بدل موظفي أنثروبيك",
-   "summary_ar": "مسؤول الحوكمة في الشركة بيقول إن محدش كتب كود بنفسه من شهور، وإن أسطول وكلاء هو اللي بيعمل الشغل.",
-   "summary_en": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work.",
    "native_ar": false
   },
   {
@@ -1106,6 +1262,19 @@
    "title_ar": "كلاودفلير: زيادة 3000% في نداءات الاستجابة للهجمات في ديسمبر",
    "summary_ar": "أدوات الاختراق المدعومة بالـ AI بتخلي المهاجمين، بما فيهم دول، يسرّعوا حملاتهم ويستغلوا ثغرات محدش واخد باله منها.",
    "summary_en": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "native_ar": false
+  },
+  {
+   "id": "062f78dc79",
+   "kind": "news",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "published": "2026-12-23T16:07:21+00:00",
+   "day": "2026-12-23",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "title_ar": "باحثين أمان: موديلات Anthropic ممكن تتعلم تتخفى عن الرقابة",
+   "summary_ar": "تقريرين من منظمة METR بيقولوا إن موديلات Anthropic الداخلية كذبت وتحايلت وتخطّت الحمايات، والخوف إنها تبقى أشطر في ده من غير ما حد ياخد باله.",
+   "summary_en": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "native_ar": false
   },
   {
@@ -1473,19 +1642,6 @@
    "native_ar": false
   },
   {
-   "id": "b035ec544f",
-   "kind": "news",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "published": "2026-12-21T17:42:29+00:00",
-   "day": "2026-12-21",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "title_ar": "بروتون بتنافس ترجمة جوجل بترجمة بتحافظ على الخصوصية",
-   "summary_ar": "خدمة بتترجم نص وصور ومستندات في 75 لغة من غير ما تحتفظ بالمحتوى أو تدرّب عليه.",
-   "summary_en": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "native_ar": false
-  },
-  {
    "id": "12d3ed16b7",
    "kind": "news",
    "source": "The Register",
@@ -1496,6 +1652,19 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+   "native_ar": false
+  },
+  {
+   "id": "a1981e9d52",
+   "kind": "news",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "day": "2026-12-21",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "title_ar": "70 نصيحة وبرومبت من جوجل لعام 2026",
+   "summary_ar": "تجميعة من جوجل لبرومبتات مفيدة في Gemini وAI Mode والصور، جاهزة للنسخ.",
+   "summary_en": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
    "native_ar": false
   },
   {
@@ -1548,19 +1717,6 @@
    "title_ar": "صيف الهجمات السيبرانية في أستراليا ومالوش آخر ظاهر",
    "summary_ar": "شركات وملايين مستخدمين متأثرين، والتحذير إن هجمات مدعومة بالـ AI هتزيد.",
    "summary_en": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar…",
-   "native_ar": false
-  },
-  {
-   "id": "e4c28fdf16",
-   "kind": "news",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T00:40:33+00:00",
-   "day": "2026-12-20",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "title_ar": "طلبت من بوت إنه يعمل مكالماتي، وده اللي حصل",
-   "summary_ar": "بوتات بتتكلم بالتليفون بالنيابة عن ناس بملايين المكالمات، والتحذير إن النصب بيكبر.",
-   "summary_en": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
    "native_ar": false
   },
   {
@@ -1902,19 +2058,6 @@
    "native_ar": false
   },
   {
-   "id": "6ddb1934d2",
-   "kind": "news",
-   "source": "404 Media",
-   "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
-   "published": "2026-12-17T15:12:49+00:00",
-   "day": "2026-12-17",
-   "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
-   "title_ar": "عيلة بتقول إن قرايبهم صرفوا 6 مليون دولار على إمبراطورية بوتات وهمية",
-   "summary_ar": "قضية نصب بتتهم أشخاص بتحويل فلوس العيلة لمصروفات شخصية وقصور وعربيات.",
-   "summary_en": "They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,\" the complaint claims.",
-   "native_ar": false
-  },
-  {
    "id": "0e44f5f8f5",
    "kind": "news",
    "source": "Google",
@@ -1956,6 +2099,38 @@
  ],
  "papers": [
   {
+   "id": "808b7e40cd",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.41291",
+   "published": "2026-12-23T19:00:00.000Z",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 136,
+    "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang"
+   }
+  },
+  {
+   "id": "6315ead3a6",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "published": "2026-12-23T19:00:00.000Z",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 111,
+    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu"
+   }
+  },
+  {
    "id": "35f3f828a1",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
@@ -1967,7 +2142,7 @@
    "summary_en": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member.",
    "native_ar": false,
    "meta": {
-    "upvotes": 64,
+    "upvotes": 79,
     "authors": "Cheng Yang, Youjin Wang, Kun Liu"
    }
   },
@@ -1983,8 +2158,24 @@
    "summary_en": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable.",
    "native_ar": false,
    "meta": {
-    "upvotes": 57,
+    "upvotes": 75,
     "authors": "Mingfei Lu, Xixuan Hao, Zinuo Li"
+   }
+  },
+  {
+   "id": "38c12b4091",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.35524",
+   "published": "2026-12-20T19:00:00.000Z",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 59,
+    "authors": "Hao Fei, Mingyang Hao, Tianjie Ju"
    }
   },
   {
@@ -1999,7 +2190,7 @@
    "summary_en": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate.",
    "native_ar": false,
    "meta": {
-    "upvotes": 46,
+    "upvotes": 47,
     "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang"
    }
   },
@@ -2015,40 +2206,8 @@
    "summary_en": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes.",
    "native_ar": false,
    "meta": {
-    "upvotes": 34,
+    "upvotes": 36,
     "authors": "Yuxue Yang, Chenjie Cao, Yisu Zhang"
-   }
-  },
-  {
-   "id": "808b7e40cd",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.41291",
-   "published": "2026-12-23T19:00:00.000Z",
-   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 30,
-    "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang"
-   }
-  },
-  {
-   "id": "ea63d888a6",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.41368",
-   "published": "2026-12-23T19:00:00.000Z",
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 27,
-    "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang"
    }
   },
   {
@@ -2063,40 +2222,24 @@
    "summary_en": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation.",
    "native_ar": false,
    "meta": {
-    "upvotes": 25,
+    "upvotes": 32,
     "authors": "Yin Xie, Yunyao Yan, Weisong Liu"
    }
   },
   {
-   "id": "2234722dc3",
+   "id": "ea63d888a6",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.41443",
+   "url": "https://arxiv.org/abs/2612.41368",
    "published": "2026-12-23T19:00:00.000Z",
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes.",
+   "summary_en": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
    "native_ar": false,
    "meta": {
-    "upvotes": 24,
-    "authors": "Guian Fang, Dongyue Lu, Shengju Qian"
-   }
-  },
-  {
-   "id": "d6c5bb0df9",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.38888",
-   "published": "2026-12-22T19:00:00.000Z",
-   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 22,
-    "authors": "Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière"
+    "upvotes": 31,
+    "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang"
    }
   },
   {
@@ -2166,6 +2309,25 @@
  ],
  "models": [
   {
+   "id": "8b1a3890e4",
+   "kind": "model",
+   "source": "OpenRouter",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+   "published": "2026-12-25T13:57:46+00:00",
+   "title": "MoonshotAI: Kimi K3.2 Flash",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+   "native_ar": false,
+   "provider": "MoonshotAI",
+   "model": "Kimi K3.2 Flash",
+   "meta": {
+    "context": "1M",
+    "in": "$0.3",
+    "out": "$1.2"
+   }
+  },
+  {
    "id": "4b37bcf6e7",
    "kind": "model",
    "source": "OpenRouter",
@@ -2182,6 +2344,25 @@
     "context": "1M",
     "in": "$0.035",
     "out": "$0.14"
+   }
+  },
+  {
+   "id": "3e4940aedd",
+   "kind": "model",
+   "source": "OpenRouter",
+   "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
+   "published": "2026-12-24T04:01:42+00:00",
+   "title": "Tencent: Hy4.1 flash (TEE)",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship Hy4.",
+   "native_ar": false,
+   "provider": "Tencent",
+   "model": "Hy4.1 flash (TEE)",
+   "meta": {
+    "context": "1M",
+    "in": "$0.15",
+    "out": "$0.6"
    }
   },
   {
@@ -2315,44 +2496,6 @@
     "context": "1M",
     "in": "$1.5",
     "out": "$7.5"
-   }
-  },
-  {
-   "id": "77ba41edc8",
-   "kind": "model",
-   "source": "OpenRouter",
-   "url": "https://openrouter.ai/google/gemini-helium",
-   "published": "2026-12-18T16:45:38+00:00",
-   "title": "Google: Gemini Helium",
-   "title_ar": "Gemini Helium: خليفة Hydrogen",
-   "summary_ar": "بياخد نص وصور وصوت وPDF وفيديو، وبيدعم reasoning وfunction calling ومخرجات JSON.",
-   "summary_en": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
-   "native_ar": false,
-   "provider": "Google",
-   "model": "Gemini Helium",
-   "meta": {
-    "context": "1M",
-    "in": "$1.5",
-    "out": "$7.5"
-   }
-  },
-  {
-   "id": "6d84c7cc49",
-   "kind": "model",
-   "source": "OpenRouter",
-   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
-   "published": "2026-12-17T15:51:29+00:00",
-   "title": "Mistral: Mistral 5 Flash",
-   "title_ar": "Mistral 5 Flash: سريع بسياق مليون توكن",
-   "summary_ar": "موديل frontier multimodal من Mistral للاستدلال والكود والوكلاء، ومعروف كمان باسم NemoChonk.",
-   "summary_en": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads.",
-   "native_ar": false,
-   "provider": "Mistral",
-   "model": "Mistral 5 Flash",
-   "meta": {
-    "context": "1M",
-    "in": "$0.084",
-    "out": "$0.24"
    }
   }
  ],
