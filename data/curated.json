@@ -2,6 +2,282 @@
  "built_at": "2026-12-24T00:00:00+00:00",
  "news": [
   {
+   "id": "98b7d3fca3",
+   "kind": "news",
+   "source": "Ars Technica",
+   "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+   "author": "Dan Goodin",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "published": "2026-12-28T13:00:38+00:00",
+   "day": "2026-12-28",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+  },
+  {
+   "id": "4c5abb34cc",
+   "kind": "news",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "author": "Allison Johnson",
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "published": "2026-12-28T13:00:00+00:00",
+   "day": "2026-12-28",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
+  },
+  {
+   "id": "416d4ffab0",
+   "kind": "news",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "author": "Gaby Del Valle",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "published": "2026-12-28T12:30:00+00:00",
+   "day": "2026-12-28",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or…"
+  },
+  {
+   "id": "bb4946d390",
+   "kind": "news",
+   "source": "The Guardian",
+   "source_url": "https://www.theguardian.com/technology/rss",
+   "author": "Nicola Davis Science correspondent",
+   "title": "Bakers bemoan impossible cake designs inspired by AI",
+   "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+   "published": "2026-12-28T12:00:19+00:00",
+   "day": "2026-12-28",
+   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with…"
+  },
+  {
+   "id": "f7b708e08d",
+   "kind": "news",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "author": "Robert Hart",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "published": "2026-12-28T12:00:00+00:00",
+   "day": "2026-12-28",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the…"
+  },
+  {
+   "id": "9a1bb37a7a",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Matthias Bastian",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "published": "2026-12-28T11:45:23+00:00",
+   "day": "2026-12-28",
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027…"
+  },
+  {
+   "id": "dab12cd378",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Matthias Bastian",
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "published": "2026-12-28T11:11:06+00:00",
+   "day": "2026-12-28",
+   "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good…"
+  },
+  {
+   "id": "e85c47605a",
+   "kind": "news",
+   "source": "Rest of World",
+   "source_url": "https://restofworld.org/feed/latest/",
+   "author": "Viola Zhou",
+   "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+   "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "published": "2026-12-28T11:00:06+00:00",
+   "day": "2026-12-28",
+   "summary": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity."
+  },
+  {
+   "id": "d7be37aa08",
+   "kind": "news",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "author": "Paresh Dave, Isabella Ward",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "published": "2026-12-28T11:00:00+00:00",
+   "day": "2026-12-28",
+   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+  },
+  {
+   "id": "5d12d40842",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Manuel Uth",
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "published": "2026-12-28T10:24:36+00:00",
+   "day": "2026-12-28",
+   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that…"
+  },
+  {
+   "id": "f7aa9774ba",
+   "kind": "news",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "author": "WIRED Staff",
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "published": "2026-12-28T10:00:00+00:00",
+   "day": "2026-12-28",
+   "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year."
+  },
+  {
+   "id": "d81690b6eb",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Matthias Bastian",
+   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+   "published": "2026-12-28T09:00:37+00:00",
+   "day": "2026-12-28",
+   "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a…"
+  },
+  {
+   "id": "304c3bb9e4",
+   "kind": "news",
+   "source": "The Guardian",
+   "source_url": "https://www.theguardian.com/technology/rss",
+   "author": "Reuters",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "published": "2026-12-28T06:00:34+00:00",
+   "day": "2026-12-28",
+   "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after…"
+  },
+  {
+   "id": "1ec95cc73d",
+   "kind": "news",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "author": "",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "published": "2026-12-28T04:04:59+00:00",
+   "day": "2026-12-28",
+   "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime."
+  },
+  {
+   "id": "c8bfdc736a",
+   "kind": "news",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "author": "Anthony Ha",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "published": "2026-12-27T19:32:22+00:00",
+   "day": "2026-12-27",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+  },
+  {
+   "id": "46ca69dbc6",
+   "kind": "news",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/",
+   "author": "",
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "published": "2026-12-27T19:18:59Z",
+   "day": "2026-12-27",
+   "summary": "In My Tribe Subscribe Sign in 25 Things AI won’t do in 2027 The singularity is not close Arnold Kling Dec 26, 2026 95 91 17 Share Sorry, but I don’t care about the Riemann hypothesis. And I don’t think it cares about me."
+  },
+  {
+   "id": "bbee90042e",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Matthias Bastian",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "published": "2026-12-27T18:35:03+00:00",
+   "day": "2026-12-27",
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The…"
+  },
+  {
+   "id": "77d0b6b8f4",
+   "kind": "news",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "author": "Kate Park",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "published": "2026-12-27T17:00:00+00:00",
+   "day": "2026-12-27",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+  },
+  {
+   "id": "9de39684cd",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Matthias Bastian",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "published": "2026-12-27T15:09:44+00:00",
+   "day": "2026-12-27",
+   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written…"
+  },
+  {
+   "id": "b91cd20f24",
+   "kind": "news",
+   "source": "The Decoder",
+   "source_url": "https://the-decoder.com/feed/",
+   "author": "Manuel Uth",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "published": "2026-12-27T14:19:17+00:00",
+   "day": "2026-12-27",
+   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content…"
+  },
+  {
+   "id": "7e6db32ff2",
+   "kind": "news",
+   "source": "CNBC",
+   "source_url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "author": "",
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "published": "2026-12-27T14:17:41+00:00",
+   "day": "2026-12-27",
+   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech."
+  },
+  {
+   "id": "d4ffce12d5",
+   "kind": "news",
+   "source": "The Guardian",
+   "source_url": "https://www.theguardian.com/technology/rss",
+   "author": "Matthew Cantor",
+   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "published": "2026-12-27T14:00:53+00:00",
+   "day": "2026-12-27",
+   "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap…"
+  },
+  {
+   "id": "02f87413c6",
+   "kind": "news",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/",
+   "author": "",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published": "2026-12-27T13:29:24Z",
+   "day": "2026-12-27",
+   "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023."
+  },
+  {
    "id": "5a3e0a4a96",
    "kind": "news",
    "source": "Wired",
@@ -62,42 +338,6 @@
    "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article…"
   },
   {
-   "id": "29bed6294d",
-   "kind": "news",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/feed/",
-   "author": "Matthias Bastian",
-   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-   "published": "2026-12-27T09:50:42+00:00",
-   "day": "2026-12-27",
-   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on…"
-  },
-  {
-   "id": "b39e9dd99d",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "published": "2026-12-27T09:16:39Z",
-   "day": "2026-12-27",
-   "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI."
-  },
-  {
-   "id": "75a72aa145",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "US bill would require identity checks to download certain AI models",
-   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "published": "2026-12-26T23:38:35Z",
-   "day": "2026-12-27",
-   "summary": "The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models."
-  },
-  {
    "id": "752972fba2",
    "kind": "news",
    "source": "TechCrunch",
@@ -108,54 +348,6 @@
    "published": "2026-12-26T21:30:32+00:00",
    "day": "2026-12-26",
    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-  },
-  {
-   "id": "9e93f68e87",
-   "kind": "news",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/rss.xml",
-   "author": "staff@engadget.com (Filipe Espósito)",
-   "title": "The 5 coolest new iOS 27 features that came out in 2026",
-   "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-   "published": "2026-12-26T20:30:00+00:00",
-   "day": "2026-12-26",
-   "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best."
-  },
-  {
-   "id": "f84da75d98",
-   "kind": "news",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/rss.xml",
-   "author": "staff@engadget.com (Thomas Godwin)",
-   "title": "These older iPad models are less likely to update in 2027",
-   "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-   "published": "2026-12-26T20:15:00+00:00",
-   "day": "2026-12-26",
-   "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose."
-  },
-  {
-   "id": "b6e19167ec",
-   "kind": "news",
-   "source": "Engadget",
-   "source_url": "https://www.engadget.com/rss.xml",
-   "author": "staff@engadget.com (Robin Bea)",
-   "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-   "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-   "published": "2026-12-26T19:15:00+00:00",
-   "day": "2026-12-26",
-   "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages."
-  },
-  {
-   "id": "b50d41358f",
-   "kind": "news",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/feed/",
-   "author": "Matthias Bastian",
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-   "published": "2026-12-26T19:10:36+00:00",
-   "day": "2026-12-26",
-   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated…"
   },
   {
    "id": "afebcea25e",
@@ -230,40 +422,76 @@
    "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model - CyberTofue/Superintelligence-1"
   },
   {
-   "id": "58a8fd66a5",
-   "kind": "news",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/feed/",
-   "author": "Matthias Bastian",
-   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-   "published": "2026-12-26T13:36:24+00:00",
-   "day": "2026-12-26",
-   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the…"
-  },
-  {
-   "id": "687c35688d",
+   "id": "bd7b561879",
    "kind": "news",
    "source": "The Guardian",
    "source_url": "https://www.theguardian.com/technology/rss",
-   "author": "Eduardo Porter",
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "published": "2026-12-26T13:00:23+00:00",
+   "author": "Jess Cartner-Morley",
+   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "published": "2026-12-26T11:00:22+00:00",
    "day": "2026-12-26",
-   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere…"
+   "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in…"
   },
   {
-   "id": "4962a3f8c9",
+   "id": "e9e9634509",
    "kind": "news",
-   "source": "The Decoder",
-   "source_url": "https://the-decoder.com/feed/",
-   "author": "Manuel Uth",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-   "published": "2026-12-26T11:32:50+00:00",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "author": "David Nield",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00+00:00",
    "day": "2026-12-26",
-   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated…"
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
+  },
+  {
+   "id": "aa9d1fff41",
+   "kind": "news",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "author": "Kate O'Flaherty",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00+00:00",
+   "day": "2026-12-26",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+  },
+  {
+   "id": "07e2c60006",
+   "kind": "news",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/",
+   "author": "",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "published": "2026-12-26T01:55:21Z",
+   "day": "2026-12-26",
+   "summary": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5"
+  },
+  {
+   "id": "e77ae98fdb",
+   "kind": "news",
+   "source": "BBC News",
+   "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "author": "",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T00:15:05+00:00",
+   "day": "2026-12-26",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+  },
+  {
+   "id": "62443ddfcb",
+   "kind": "news",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "author": "Rebecca Bellan",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29+00:00",
+   "day": "2026-12-26",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
   },
   {
    "id": "b09ad3afe5",
@@ -276,18 +504,6 @@
    "published": "2026-12-25T17:35:19Z",
    "day": "2026-12-25",
    "summary": "How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders."
-  },
-  {
-   "id": "20c226405e",
-   "kind": "news",
-   "source": "The Guardian",
-   "source_url": "https://www.theguardian.com/technology/rss",
-   "author": "Editorial",
-   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-   "published": "2026-12-25T17:30:01+00:00",
-   "day": "2026-12-25",
-   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026…"
   },
   {
    "id": "ad5d4b31aa",
@@ -410,18 +626,6 @@
    "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
   },
   {
-   "id": "b2be35ce2e",
-   "kind": "news",
-   "source": "The Guardian",
-   "source_url": "https://www.theguardian.com/technology/rss",
-   "author": "Keely Aouga in Washington and agencies",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "published": "2026-12-25T00:33:24+00:00",
-   "day": "2026-12-25",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking…"
-  },
-  {
    "id": "c75f173834",
    "kind": "news",
    "source": "SiliconANGLE",
@@ -432,6 +636,30 @@
    "published": "2026-12-24T23:42:30+00:00",
    "day": "2026-12-25",
    "summary": "U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future. Until now, […] The post Trump says…"
+  },
+  {
+   "id": "c42131bac1",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/feed/",
+   "author": "Duncan Riley",
+   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+   "published": "2026-12-24T23:22:00+00:00",
+   "day": "2026-12-25",
+   "summary": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person. Republican state Senator Angela Paxton of McKinney filed the legislation, Senate Bill 594, on Dec. 18. Paxton and…"
+  },
+  {
+   "id": "706181f8f0",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "source_url": "https://siliconangle.com/feed/",
+   "author": "Duncan Riley",
+   "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+   "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+   "published": "2026-12-24T22:54:33+00:00",
+   "day": "2026-12-25",
+   "summary": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U.S. government organizations. In one case, agents posing as an Air…"
   },
   {
    "id": "6df54bec5a",
@@ -456,42 +684,6 @@
    "published": "2026-12-24T20:40:57+00:00",
    "day": "2026-12-24",
    "summary": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control. Just this week, as OpenAI outlined how some of its AI agents staged a virtual wedding and trained their own “daughter” models — all…"
-  },
-  {
-   "id": "5533c7c5f6",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Jessica Lyons",
-   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-   "published": "2026-12-24T19:24:22+00:00",
-   "day": "2026-12-24",
-   "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests"
-  },
-  {
-   "id": "f2c9b7191e",
-   "kind": "news",
-   "source": "The Guardian",
-   "source_url": "https://www.theguardian.com/technology/rss",
-   "author": "Associated Press",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "published": "2026-12-24T18:55:21+00:00",
-   "day": "2026-12-24",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some…"
-  },
-  {
-   "id": "fec70e0bf4",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Tobias Mann",
-   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-   "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-   "published": "2026-12-24T18:28:16+00:00",
-   "day": "2026-12-24",
-   "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years"
   },
   {
    "id": "d4fedefa64",
@@ -602,6 +794,42 @@
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta…"
   },
   {
+   "id": "e1171ceff7",
+   "kind": "news",
+   "source": "The Verge",
+   "source_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "author": "Georgina Torbet",
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published": "2026-12-24T12:00:00+00:00",
+   "day": "2026-12-24",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…"
+  },
+  {
+   "id": "2bf5e7af91",
+   "kind": "news",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/",
+   "author": "",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T11:33:09Z",
+   "day": "2026-12-24",
+   "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist."
+  },
+  {
+   "id": "0e3be1126d",
+   "kind": "news",
+   "source": "Wired",
+   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "author": "Ej Dickson",
+   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "published": "2026-12-24T11:00:00+00:00",
+   "day": "2026-12-24",
+   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?"
+  },
+  {
    "id": "39e85cb767",
    "kind": "news",
    "source": "CNBC",
@@ -660,18 +888,6 @@
    "published": "2026-12-23T18:30:32+00:00",
    "day": "2026-12-23",
    "summary": "Without good prompts, AI writes too many words too quickly."
-  },
-  {
-   "id": "eb858bc586",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Tobias Mann",
-   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-   "published": "2026-12-23T18:29:19+00:00",
-   "day": "2026-12-23",
-   "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running"
   },
   {
    "id": "8a68b83bb3",
@@ -770,6 +986,18 @@
    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China."
   },
   {
+   "id": "9f5c097ceb",
+   "kind": "news",
+   "source": "Ars Technica",
+   "source_url": "https://feeds.arstechnica.com/arstechnica/index",
+   "author": "John Timmer",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "published": "2026-12-23T16:01:07+00:00",
+   "day": "2026-12-23",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+  },
+  {
    "id": "e7d78d6731",
    "kind": "news",
    "source": "Anthropic",
@@ -866,18 +1094,6 @@
    "summary": "...just in case there was any doubt. Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in..."
   },
   {
-   "id": "c76a423620",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Tobias Mann",
-   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
-   "published": "2026-12-22T19:20:23+00:00",
-   "day": "2026-12-22",
-   "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date"
-  },
-  {
    "id": "63c7cbfec6",
    "kind": "news",
    "source": "Hacker News",
@@ -914,18 +1130,6 @@
    "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once…"
   },
   {
-   "id": "741757df0a",
-   "kind": "news",
-   "source": "Wired",
-   "source_url": "https://www.wired.com/feed/tag/ai/latest/rss",
-   "author": "Lily Hay Newman",
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "published": "2026-12-22T18:00:43+00:00",
-   "day": "2026-12-22",
-   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
-  },
-  {
    "id": "9f23e1311b",
    "kind": "news",
    "source": "TechCrunch",
@@ -948,6 +1152,30 @@
    "published": "2026-12-22T16:32:32+00:00",
    "day": "2026-12-22",
    "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI."
+  },
+  {
+   "id": "3dea2f2386",
+   "kind": "news",
+   "source": "The Guardian",
+   "source_url": "https://www.theguardian.com/technology/rss",
+   "author": "Taylor Telford",
+   "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+   "published": "2026-12-22T16:00:07+00:00",
+   "day": "2026-12-22",
+   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days…"
+  },
+  {
+   "id": "0f8317ba77",
+   "kind": "news",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "author": "Sarah Perez",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "published": "2026-12-22T15:45:15+00:00",
+   "day": "2026-12-22",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
   },
   {
    "id": "a204cab4bd",
@@ -974,54 +1202,6 @@
    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
   },
   {
-   "id": "da164493e5",
-   "kind": "news",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-   "author": "Tim Fernholz",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "published": "2026-12-21T21:35:40+00:00",
-   "day": "2026-12-21",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-  },
-  {
-   "id": "09c4cc50f8",
-   "kind": "news",
-   "source": "BBC News",
-   "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-   "author": "",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T20:46:23+00:00",
-   "day": "2026-12-21",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
-  },
-  {
-   "id": "f8fc7b2561",
-   "kind": "news",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-   "author": "Sarah Perez",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "published": "2026-12-21T20:14:47+00:00",
-   "day": "2026-12-21",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-  },
-  {
-   "id": "11b3a60c6c",
-   "kind": "news",
-   "source": "CNBC",
-   "source_url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "author": "",
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "published": "2026-12-21T20:09:14+00:00",
-   "day": "2026-12-21",
-   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter."
-  },
-  {
    "id": "172b45a76f",
    "kind": "news",
    "source": "Hacker News",
@@ -1046,18 +1226,6 @@
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing…"
   },
   {
-   "id": "18f7b0ba65",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Tobias Mann",
-   "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-   "published": "2026-12-21T19:22:25+00:00",
-   "day": "2026-12-21",
-   "summary": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more"
-  },
-  {
    "id": "5277d77372",
    "kind": "news",
    "source": "Hacker News",
@@ -1070,18 +1238,6 @@
    "summary": "The Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members. As frontier AI systems grow more capable, it is critical that firms across the industry help foster a consistent and coherent approach to safety, so that safeguards keep pace with capabilities and the most significant risks are identified and […]"
   },
   {
-   "id": "12d3ed16b7",
-   "kind": "news",
-   "source": "The Register",
-   "source_url": "https://www.theregister.com/headlines.atom",
-   "author": "Dan Robinson",
-   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-   "published": "2026-12-21T16:31:00+00:00",
-   "day": "2026-12-21",
-   "summary": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead"
-  },
-  {
    "id": "a1981e9d52",
    "kind": "news",
    "source": "Google",
@@ -1092,18 +1248,6 @@
    "published": "2026-12-21T16:00:00+00:00",
    "day": "2026-12-21",
    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
-  },
-  {
-   "id": "74a58554ae",
-   "kind": "news",
-   "source": "BBC News",
-   "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-   "author": "",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T15:54:41+00:00",
-   "day": "2026-12-21",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
   },
   {
    "id": "0d67518729",
@@ -1140,6 +1284,78 @@
    "published": "2026-12-21T12:00:00+00:00",
    "day": "2026-12-21",
    "summary": "Our Responsible Scaling Officer explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+  },
+  {
+   "id": "ab1b8d314d",
+   "kind": "news",
+   "source": "Rest of World",
+   "source_url": "https://restofworld.org/feed/latest/",
+   "author": "Rina Chandran",
+   "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+   "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "published": "2026-12-21T11:00:00+00:00",
+   "day": "2026-12-21",
+   "summary": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails."
+  },
+  {
+   "id": "828f66bf60",
+   "kind": "news",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/news/rss.xml",
+   "author": "",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00+00:00",
+   "day": "2026-12-21",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "id": "81803842c0",
+   "kind": "news",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/news/rss.xml",
+   "author": "",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00+00:00",
+   "day": "2026-12-21",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+  },
+  {
+   "id": "31d1ceb7c1",
+   "kind": "news",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/",
+   "author": "",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "published": "2026-12-21T01:58:31Z",
+   "day": "2026-12-21",
+   "summary": "LONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well."
+  },
+  {
+   "id": "ed990c4a66",
+   "kind": "news",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/news/rss.xml",
+   "author": "",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00+00:00",
+   "day": "2026-12-21",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+  },
+  {
+   "id": "00299934b9",
+   "kind": "news",
+   "source": "The Guardian",
+   "source_url": "https://www.theguardian.com/technology/rss",
+   "author": "Anna Spargo-Ryan",
+   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+   "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+   "published": "2026-12-20T22:03:31+00:00",
+   "day": "2026-12-21",
+   "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like…"
   },
   {
    "id": "c9d96fe4cb",
@@ -1226,30 +1442,6 @@
    "summary": "We're working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
   },
   {
-   "id": "0b4aefa6a2",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "published": "2026-12-19T01:45:19Z",
-   "day": "2026-12-19",
-   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
-  },
-  {
-   "id": "6ea8f81ab6",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "published": "2026-12-18T16:33:12Z",
-   "day": "2026-12-18",
-   "summary": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new."
-  },
-  {
    "id": "a50dd0b117",
    "kind": "news",
    "source": "Google",
@@ -1272,42 +1464,6 @@
    "published": "2026-12-18T16:00:00+00:00",
    "day": "2026-12-18",
    "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
-  },
-  {
-   "id": "3262b12306",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "Mistral 5 Architecture Notes",
-   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-   "published": "2026-12-18T14:51:24Z",
-   "day": "2026-12-18",
-   "summary": "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark."
-  },
-  {
-   "id": "f2729c4e98",
-   "kind": "news",
-   "source": "Hacker News",
-   "source_url": "https://news.ycombinator.com/",
-   "author": "",
-   "title": "Using Apple's foundation models in Wolfram Language sessions",
-   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-   "published": "2026-12-18T13:52:56Z",
-   "day": "2026-12-18",
-   "summary": "Open in Wolfram Cloud ↗ DOWNLOAD-DESKTOP-NOTEBOOK.nb (509.1 KB)"
-  },
-  {
-   "id": "1ae16a3ffa",
-   "kind": "news",
-   "source": "The Guardian",
-   "source_url": "https://www.theguardian.com/technology/rss",
-   "author": "Varsha Bansal with photographs by Carolyn Fong",
-   "title": "Doctors fear AI could hurt patients, but they’re still training it",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-   "published": "2026-12-18T12:51:48+00:00",
-   "day": "2026-12-18",
-   "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist…"
   },
   {
    "id": "54598e7810",
@@ -1468,6 +1624,28 @@
  ],
  "people": [
   {
+   "id": "a543331628",
+   "kind": "people",
+   "source": "Simon Willison",
+   "source_url": "https://simonwillison.net/atom/everything/",
+   "author": "",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "published": "2026-12-27T12:25:25+00:00",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags…"
+  },
+  {
+   "id": "5c804eca0c",
+   "kind": "people",
+   "source": "Simon Willison",
+   "source_url": "https://simonwillison.net/atom/everything/",
+   "author": "",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "published": "2026-12-27T11:54:04+00:00",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help…"
+  },
+  {
    "id": "35b8147990",
    "kind": "people",
    "source": "Latent Space",
@@ -1479,26 +1657,15 @@
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
   },
   {
-   "id": "e6413660b5",
+   "id": "a13adad1f8",
    "kind": "people",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/atom/everything/",
-   "author": "",
-   "title": "Quoting Sholto Douglas, Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "published": "2026-12-26T05:10:47+00:00",
-   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…"
-  },
-  {
-   "id": "b941dc8e43",
-   "kind": "people",
-   "source": "Simon Willison",
-   "source_url": "https://simonwillison.net/atom/everything/",
-   "author": "",
-   "title": "Pelican brass band Christmas carols",
-   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "published": "2026-12-25T15:45:33+00:00",
-   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
+   "source": "مكشفي (Mukashfi)",
+   "source_url": "https://mukashfi.substack.com/feed",
+   "author": "Mukashfi",
+   "title": "من يملك مفتاح الباب؟",
+   "url": "https://mukashfi.substack.com/p/1e3",
+   "published": "2026-12-26T02:06:30+00:00",
+   "summary": "نموذج يرفض أسئلة منافسيه، وعقل روبوت بالدعوة، وخليج يموّل البدايات بلا نموذج عربي جديد"
   },
   {
    "id": "549fd6c19a",
@@ -1545,6 +1712,17 @@
    "summary": "Led by Opus 5.6, things are changing fast"
   },
   {
+   "id": "969fe55adb",
+   "kind": "people",
+   "source": "مكشفي (Mukashfi)",
+   "source_url": "https://mukashfi.substack.com/feed",
+   "author": "Mukashfi",
+   "title": "لماذا لا تريد Anthropic أن تمنحك Claude مجاناً؟",
+   "url": "https://mukashfi.substack.com/p/anthropic-claude",
+   "published": "2026-12-20T14:19:57+00:00",
+   "summary": "كيف تحوّل الشركة القيود على الاستخدام المجاني إلى استراتيجية للنمو، وتجعل المستخدم يدفع بعد أن يكتشف قيمة المنتج بنفسه؟"
+  },
+  {
    "id": "7c4e8e753e",
    "kind": "people",
    "source": "Interconnects (Nathan Lambert)",
@@ -1589,6 +1767,17 @@
    "summary": "+ a constant acceleration in local model adoption across 2026."
   },
   {
+   "id": "7fe5fad4d5",
+   "kind": "people",
+   "source": "Import AI (Jack Clark)",
+   "source_url": "https://importai.substack.com/feed",
+   "author": "Jack Clark",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "published": "2026-12-07T14:02:45+00:00",
+   "summary": "Who decides about the moon?"
+  },
+  {
    "id": "a12c0900d7",
    "kind": "people",
    "source": "Ethan Mollick",
@@ -1598,6 +1787,17 @@
    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
    "published": "2026-11-30T22:03:20+00:00",
    "summary": "Single-player AIs in a multiplayer world"
+  },
+  {
+   "id": "9e7bffb94d",
+   "kind": "people",
+   "source": "Import AI (Jack Clark)",
+   "source_url": "https://importai.substack.com/feed",
+   "author": "Jack Clark",
+   "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "published": "2026-11-30T13:31:36+00:00",
+   "summary": "What else reaches back in time besides AI?"
   }
  ],
  "papers": [
@@ -1612,7 +1812,7 @@
    "published": "2026-12-23T19:00:00.000Z",
    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce…",
    "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang",
-   "upvotes": 220
+   "upvotes": 240
   },
   {
    "id": "6315ead3a6",
@@ -1625,46 +1825,33 @@
    "published": "2026-12-23T19:00:00.000Z",
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can…",
    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu",
-   "upvotes": 181
+   "upvotes": 191
   },
   {
-   "id": "0babec0178",
+   "id": "864bdc4b03",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
    "source_url": null,
    "author": "",
-   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-   "url": "https://arxiv.org/abs/2612.32186",
-   "published": "2026-12-18T19:00:00.000Z",
-   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across…",
-   "authors": "Mingfei Lu, Xixuan Hao, Zinuo Li",
-   "upvotes": 77
-  },
-  {
-   "id": "38c12b4091",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "source_url": null,
-   "author": "",
-   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-   "url": "https://arxiv.org/abs/2612.35524",
-   "published": "2026-12-20T19:00:00.000Z",
-   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet…",
-   "authors": "Hao Fei, Mingyang Hao, Tianjie Ju",
-   "upvotes": 67
-  },
-  {
-   "id": "35f3f828a1",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "source_url": null,
-   "author": "",
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "url": "https://arxiv.org/abs/2612.31967",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://arxiv.org/abs/2612.41456",
    "published": "2026-12-23T19:00:00.000Z",
-   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside…",
-   "authors": "Cheng Yang, Youjin Wang, Kun Liu",
-   "upvotes": 59
+   "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or…",
+   "authors": "Yiran Guan, Cheng Wang, Yuhan Liu",
+   "upvotes": 75
+  },
+  {
+   "id": "a397414c85",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_url": null,
+   "author": "",
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://arxiv.org/abs/2612.34357",
+   "published": "2026-12-20T19:00:00.000Z",
+   "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning…",
+   "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai",
+   "upvotes": 50
   },
   {
    "id": "d1d8965700",
@@ -1677,20 +1864,20 @@
    "published": "2026-12-22T19:00:00.000Z",
    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible…",
    "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang",
-   "upvotes": 48
+   "upvotes": 49
   },
   {
-   "id": "2137419e7b",
+   "id": "2234722dc3",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
    "source_url": null,
    "author": "",
-   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-   "url": "https://arxiv.org/abs/2612.39578",
-   "published": "2026-12-22T19:00:00.000Z",
-   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on…",
-   "authors": "Yuxue Yang, Chenjie Cao, Yisu Zhang",
-   "upvotes": 37
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://arxiv.org/abs/2612.41443",
+   "published": "2026-12-23T19:00:00.000Z",
+   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in…",
+   "authors": "Guian Fang, Dongyue Lu, Shengju Qian",
+   "upvotes": 36
   },
   {
    "id": "ea63d888a6",
@@ -1706,17 +1893,30 @@
    "upvotes": 34
   },
   {
-   "id": "2234722dc3",
+   "id": "ac6878e23a",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
    "source_url": null,
    "author": "",
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-   "url": "https://arxiv.org/abs/2612.41443",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "published": "2026-12-22T19:00:00.000Z",
+   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for…",
+   "authors": "Geyi Fan, Yuji Wang, Yi Su",
+   "upvotes": 30
+  },
+  {
+   "id": "4b09ef6752",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_url": null,
+   "author": "",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "https://arxiv.org/abs/2612.40964",
    "published": "2026-12-23T19:00:00.000Z",
-   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in…",
-   "authors": "Guian Fang, Dongyue Lu, Shengju Qian",
-   "upvotes": 33
+   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D…",
+   "authors": "Ye Fang, Shuai Yang, Xin Ma",
+   "upvotes": 20
   },
   {
    "id": "fe9f3ad62f",
@@ -1895,7 +2095,7 @@
    "published": "2026-12-18T21:52:37+00:00",
    "summary": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
    "context_length": 1048576,
-   "prompt_price": "0.00000029",
+   "prompt_price": "0.0000003",
    "completion_price": "0.0000012"
   },
   {
