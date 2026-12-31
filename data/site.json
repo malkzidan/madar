@@ -429,15 +429,51 @@
  ],
  "people": [
   {
-   "id": "6f4a3ee7fd",
+   "id": "6bc10c34fc",
    "kind": "people",
-   "source": "Latent Space",
-   "url": "https://latent.space/p/ainews-gemini-4-breach/",
-   "published": "2026-12-30T10:40:07+00:00",
-   "title": "AI Engineer Europe: the Major Themes of 2027",
+   "source": "Sebastian Raschka",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "published": "2026-12-31T12:06:14+00:00",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Share On this page While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on…",
+   "summary_en": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "native_ar": false
+  },
+  {
+   "id": "53eebeb53d",
+   "kind": "people",
+   "source": "Latent Space",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "published": "2026-12-31T06:33:49+00:00",
+   "title": "Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Share On this page Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period.",
+   "native_ar": false
+  },
+  {
+   "id": "64a18be588",
+   "kind": "people",
+   "source": "Latent Space",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "published": "2026-12-30T22:45:31+00:00",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "native_ar": false
+  },
+  {
+   "id": "2f66ad334e",
+   "kind": "people",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "published": "2026-12-30T12:44:22+00:00",
+   "title": "Quoting Helen Toner",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
    "native_ar": false
   },
   {
@@ -450,30 +486,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-   "native_ar": false
-  },
-  {
-   "id": "219b94de1b",
-   "kind": "people",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-   "published": "2026-12-30T01:19:23+00:00",
-   "title": "Quoting Amos Wenger",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency.",
-   "native_ar": false
-  },
-  {
-   "id": "0f97b83aae",
-   "kind": "people",
-   "source": "Latent Space",
-   "url": "https://latent.space/p/dailygram/",
-   "published": "2026-12-29T21:57:06+00:00",
-   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?",
    "native_ar": false
   },
   {
@@ -498,18 +510,6 @@
    "title_ar": "لسه يستحق إنك تتعلم برمجة في عصر الـ AI؟",
    "summary_ar": "سباستيان راشكا بيجاوب سؤال قارئ في نادي كتاب: هل البرمجة لسه مهارة تستاهل الوقت والـ AI بتكتب كود؟",
    "summary_en": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
-   "native_ar": false
-  },
-  {
-   "id": "d603c2d64e",
-   "kind": "people",
-   "source": "Sebastian Raschka",
-   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
-   "published": "2026-12-21T22:53:28+00:00",
-   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "title_ar": "Looped Transformers، وQwen4 على جهاز واحد، وفجوة المفتوح",
-   "summary_ar": "جولة الأسبوع: فكرة الـ looped transformers، وتشغيل Qwen4 على جهاز واحد، وإيه اللي بيحصل في فجوة الموديلات المفتوحة.",
-   "summary_en": "",
    "native_ar": false
   },
   {
@@ -575,185 +575,367 @@
  ],
  "news": [
   {
-   "id": "81aa80f18d",
+   "id": "b105a589a7",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "published": "2026-12-31T12:00:50+00:00",
+   "day": "2026-12-31",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane…",
+   "native_ar": false
+  },
+  {
+   "id": "1b15b53a19",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "published": "2026-12-31T12:00:49+00:00",
+   "day": "2026-12-31",
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+   "native_ar": false
+  },
+  {
+   "id": "b25d20eb83",
    "kind": "news",
    "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-   "published": "2026-12-30T11:21:33+00:00",
-   "day": "2026-12-30",
-   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "published": "2026-12-31T11:07:55+00:00",
+   "day": "2026-12-31",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+   "summary_en": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year.",
    "native_ar": false
   },
   {
-   "id": "8323d91bb3",
-   "kind": "news",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "published": "2026-12-30T11:00:48+00:00",
-   "day": "2026-12-30",
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
-   "native_ar": false
-  },
-  {
-   "id": "aaf9d2b460",
+   "id": "5053a1ad59",
    "kind": "news",
    "source": "Wired",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-   "published": "2026-12-30T11:00:00+00:00",
-   "day": "2026-12-30",
-   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "published": "2026-12-31T11:00:00+00:00",
+   "day": "2026-12-31",
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "summary_en": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
    "native_ar": false
   },
   {
-   "id": "c29ad8c750",
+   "id": "83c20ef0b6",
    "kind": "news",
-   "source": "Rest of World",
-   "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "published": "2026-12-30T11:00:00+00:00",
-   "day": "2026-12-30",
-   "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+   "published": "2026-12-31T10:42:58+00:00",
+   "day": "2026-12-31",
+   "title": "US lists which cybersecurity standards are most at risk from AI cracking",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Advanced sensors and AI forecasting, combined with traditional knowledge, can help communities anticipate catastrophic disasters like the one in Nepal this year.",
+   "summary_en": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
    "native_ar": false
   },
   {
-   "id": "4c98a0a003",
+   "id": "53e0b0a34e",
    "kind": "news",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T10:47:35+00:00",
-   "day": "2026-12-30",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "published": "2026-12-31T10:30:00+00:00",
+   "day": "2026-12-31",
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "summary_en": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
    "native_ar": false
   },
   {
-   "id": "0e1e38334b",
-   "kind": "news",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "published": "2026-12-30T10:31:09+00:00",
-   "day": "2026-12-30",
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "native_ar": false
-  },
-  {
-   "id": "ac3bda6693",
+   "id": "2bc6db0db5",
    "kind": "news",
    "source": "The Decoder",
-   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "published": "2026-12-30T10:08:23+00:00",
-   "day": "2026-12-30",
-   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "published": "2026-12-31T09:55:57+00:00",
+   "day": "2026-12-31",
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
+   "summary_en": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly.",
    "native_ar": false
   },
   {
-   "id": "b214882963",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-   "published": "2026-12-30T09:41:34+00:00",
-   "day": "2026-12-30",
-   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy.",
-   "native_ar": false
-  },
-  {
-   "id": "6bca921e12",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-   "published": "2026-12-30T08:00:16+00:00",
-   "day": "2026-12-30",
-   "title": "AI agents could be tasked with running disinformation drives, experts warn",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives…",
-   "native_ar": false
-  },
-  {
-   "id": "03fb7b15ea",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-   "published": "2026-12-30T08:00:16+00:00",
-   "day": "2026-12-30",
-   "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a mundane Facebook account dedicated to…",
-   "native_ar": false
-  },
-  {
-   "id": "2383333cc2",
-   "kind": "news",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "published": "2026-12-30T06:23:11+00:00",
-   "day": "2026-12-30",
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "native_ar": false
-  },
-  {
-   "id": "e15f2c1728",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-   "published": "2026-12-30T06:00:13+00:00",
-   "day": "2026-12-30",
-   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.",
-   "native_ar": false
-  },
-  {
-   "id": "b6a11bb1b3",
+   "id": "7fbb889ead",
    "kind": "news",
    "source": "Hacker News",
-   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-   "published": "2026-12-30T02:47:06Z",
-   "day": "2026-12-30",
-   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "published": "2026-12-31T09:16:33Z",
+   "day": "2026-12-31",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.",
+   "summary_en": "Hundreds of people are paying a Sri Lankan influencer to learn how to profit from racist AI-generated videos aimed at British Facebook users, an investigation by The Times has found, more than a year after Meta said it had removed pages linked to his network.",
    "native_ar": false
   },
   {
-   "id": "20b714683e",
+   "id": "cd6e930979",
    "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
-   "published": "2026-12-30T02:13:26+00:00",
-   "day": "2026-12-30",
-   "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+   "source": "Hacker News",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "published": "2026-12-31T08:00:01Z",
+   "day": "2026-12-31",
+   "title": "California outlaws free AI tools that won't tag your pictures",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Meta Platforms Inc. Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are “retards” next to artificial intelligence technology. He also warned that AI could ultimately render humans “obsolete.”",
+   "summary_en": "Lawmakers were warned that a screenshot can wipe the tag off a fake, and that a real photo can end up wearing one. They liked the idea anyway.",
+   "native_ar": false
+  },
+  {
+   "id": "4e671c1179",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "published": "2026-12-31T05:00:44+00:00",
+   "day": "2026-12-31",
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame.",
+   "native_ar": false
+  },
+  {
+   "id": "40bd2683c8",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+   "published": "2026-12-31T02:45:52+00:00",
+   "day": "2026-12-31",
+   "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years.",
+   "native_ar": false
+  },
+  {
+   "id": "ec52255d70",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+   "published": "2026-12-30T23:37:16+00:00",
+   "day": "2026-12-31",
+   "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "SpaceX Corp. reportedly suspended its employees’ access to Anthropic’s artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources as saying that the unauthorized use included distillation.",
+   "native_ar": false
+  },
+  {
+   "id": "3e1a3f28d1",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+   "published": "2026-12-30T23:30:45+00:00",
+   "day": "2026-12-31",
+   "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Five U.S. government agencies today named the cryptographic algorithms they consider most at risk from mathematical discoveries made by American frontier artificial intelligence labs.",
+   "native_ar": false
+  },
+  {
+   "id": "b7cdc51526",
+   "kind": "news",
+   "source": "Hacker News",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "published": "2026-12-30T22:34:47Z",
+   "day": "2026-12-31",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Abstract page for arXiv paper 2612.40127: When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+   "native_ar": false
+  },
+  {
+   "id": "df64ed1065",
+   "kind": "news",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+   "published": "2026-12-30T21:08:36+00:00",
+   "day": "2026-12-30",
+   "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Oracle Corp. has taken out a multibillion-dollar loan from Broadcom Inc. to purchase data center equipment. The database maker didn’t specify what hardware it plans to purchase in the Tuesday regulatory filing that disclosed the deal.",
+   "native_ar": false
+  },
+  {
+   "id": "53dc109e2d",
+   "kind": "news",
+   "source": "Hacker News",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "published": "2026-12-30T20:14:05Z",
+   "day": "2026-12-30",
+   "title": "Nobody asked for this AI future",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.",
+   "native_ar": false
+  },
+  {
+   "id": "1f866ca8cf",
+   "kind": "news",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+   "published": "2026-12-30T20:13:55+00:00",
+   "day": "2026-12-30",
+   "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "For ultrawide fans, the company also has a new 57-inch model.",
+   "native_ar": false
+  },
+  {
+   "id": "e5a381b6ea",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+   "published": "2026-12-30T19:53:28+00:00",
+   "day": "2026-12-30",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
+   "native_ar": false
+  },
+  {
+   "id": "6ea1044711",
+   "kind": "news",
+   "source": "Hacker News",
+   "url": "https://imgur.com/a/3YQon9a",
+   "published": "2026-12-30T19:13:52Z",
+   "day": "2026-12-30",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Discover the magic of the internet at Imgur, a community powered entertainment destination. Lift your spirits with funny jokes, trending memes, entertaining gifs, inspiring stories, viral videos, and so much more from users.",
+   "native_ar": false
+  },
+  {
+   "id": "c95e5ac3be",
+   "kind": "news",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "published": "2026-12-30T18:56:55+00:00",
+   "day": "2026-12-30",
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Robert Way/Getty Images Keep up with Engadget: Add to favorites Get Newsletter SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot, reports The New York Times.",
+   "native_ar": false
+  },
+  {
+   "id": "cb2bf45f6d",
+   "kind": "news",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "published": "2026-12-30T18:24:15+00:00",
+   "day": "2026-12-30",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "native_ar": false
+  },
+  {
+   "id": "d7cf47ef7d",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "published": "2026-12-30T18:17:47+00:00",
+   "day": "2026-12-30",
+   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions.",
+   "native_ar": false
+  },
+  {
+   "id": "fb099b9fd9",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "published": "2026-12-30T17:35:15+00:00",
+   "day": "2026-12-30",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers.",
+   "native_ar": false
+  },
+  {
+   "id": "192fc870d8",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "published": "2026-12-30T16:38:56+00:00",
+   "day": "2026-12-30",
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.",
+   "native_ar": false
+  },
+  {
+   "id": "d485a93b3f",
+   "kind": "news",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T15:32:19+00:00",
+   "day": "2026-12-30",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "native_ar": false
+  },
+  {
+   "id": "d63787d201",
+   "kind": "news",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27:00+00:00",
+   "day": "2026-12-30",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "native_ar": false
+  },
+  {
+   "id": "6f35112e5b",
+   "kind": "news",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "published": "2026-12-30T14:46:24+00:00",
+   "day": "2026-12-30",
+   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands.",
+   "native_ar": false
+  },
+  {
+   "id": "1252d00982",
+   "kind": "news",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T14:28:47+00:00",
+   "day": "2026-12-30",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
    "native_ar": false
   },
   {
@@ -835,19 +1017,6 @@
    "native_ar": false
   },
   {
-   "id": "7f7339fbb7",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-   "published": "2026-12-29T19:06:07+00:00",
-   "day": "2026-12-29",
-   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.",
-   "native_ar": false
-  },
-  {
    "id": "052c90dbb6",
    "kind": "news",
    "source": "Hacker News",
@@ -858,45 +1027,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude",
-   "native_ar": false
-  },
-  {
-   "id": "6938997f49",
-   "kind": "news",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-   "published": "2026-12-29T18:23:59+00:00",
-   "day": "2026-12-29",
-   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
-   "native_ar": false
-  },
-  {
-   "id": "3c6a66b68c",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-   "published": "2026-12-29T17:50:11+00:00",
-   "day": "2026-12-29",
-   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.",
-   "native_ar": false
-  },
-  {
-   "id": "0723c2fd56",
-   "kind": "news",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-   "published": "2026-12-29T17:28:22+00:00",
-   "day": "2026-12-29",
-   "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "The company announced FDA approval for the software earlier this year.",
    "native_ar": false
   },
   {
@@ -913,29 +1043,81 @@
    "native_ar": false
   },
   {
-   "id": "a2c30f7131",
+   "id": "6e637959ad",
    "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-   "published": "2026-12-29T17:00:03+00:00",
+   "source": "Hacker News",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "published": "2026-12-29T16:30:26Z",
    "day": "2026-12-29",
-   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack.",
+   "summary_en": "Language is a decentralised system. It lives in every one of us and reflects our culture, knowledge and beliefs in an extremely personal way. It also encodes our finitude: individually, there is only so much we can say, we often need others to speak for us when we come to the limits of what we know…",
    "native_ar": false
   },
   {
-   "id": "dd5148e71b",
+   "id": "57c50b6a11",
    "kind": "news",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-   "published": "2026-12-29T16:40:41+00:00",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "published": "2026-12-29T16:16:00+00:00",
    "day": "2026-12-29",
-   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+   "summary_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "native_ar": false
+  },
+  {
+   "id": "6722904425",
+   "kind": "news",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published": "2026-12-29T16:05:00+00:00",
+   "day": "2026-12-29",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "native_ar": false
+  },
+  {
+   "id": "b7600f165b",
+   "kind": "news",
+   "source": "Hacker News",
+   "url": "https://github.com/simeronAI/marlin",
+   "published": "2026-12-29T15:45:09Z",
+   "day": "2026-12-29",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin",
+   "native_ar": false
+  },
+  {
+   "id": "5058589de9",
+   "kind": "news",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published": "2026-12-29T15:45:00+00:00",
+   "day": "2026-12-29",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "native_ar": false
+  },
+  {
+   "id": "c5d8c94ebb",
+   "kind": "news",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published": "2026-12-29T15:00:00+00:00",
+   "day": "2026-12-29",
+   "title": "60 of our biggest announcements in 2026",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
    "native_ar": false
   },
   {
@@ -991,19 +1173,6 @@
    "native_ar": false
   },
   {
-   "id": "69d40891bf",
-   "kind": "news",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-   "published": "2026-12-28T18:41:12+00:00",
-   "day": "2026-12-28",
-   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
-   "native_ar": false
-  },
-  {
    "id": "11a8a7cdfb",
    "kind": "news",
    "source": "Hacker News",
@@ -1056,19 +1225,6 @@
    "native_ar": false
   },
   {
-   "id": "304c3bb9e4",
-   "kind": "news",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-   "published": "2026-12-28T14:35:19+00:00",
-   "day": "2026-12-28",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.",
-   "native_ar": false
-  },
-  {
    "id": "640079cc9f",
    "kind": "news",
    "source": "CNBC",
@@ -1108,16 +1264,42 @@
    "native_ar": false
   },
   {
-   "id": "4c5abb34cc",
+   "id": "f613f34e12",
    "kind": "news",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "published": "2026-12-28T13:00:00+00:00",
+   "source": "Hacker News",
+   "url": "https://somebodygpt.com/",
+   "published": "2026-12-28T12:39:41Z",
    "day": "2026-12-28",
-   "title": "I’m ready to hand my inbox over to AI",
+   "title": "SomebodyGPT – Humans Replace AI",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I un",
+   "summary_en": "A fake AI that’s slower, moodier and wrong more often. Ask it anything, or take a 60-second shift and be the AI yourself. Free, no sign-up.",
+   "native_ar": false
+  },
+  {
+   "id": "e85c47605a",
+   "kind": "news",
+   "source": "Rest of World",
+   "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "published": "2026-12-28T11:00:06+00:00",
+   "day": "2026-12-28",
+   "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "As economy slows, traditional businesses from toys to textiles are loading up on debt to chase the computing boom, risking wasted capital and unused hardware capacity.",
+   "native_ar": false
+  },
+  {
+   "id": "d7be37aa08",
+   "kind": "news",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "published": "2026-12-28T11:00:00+00:00",
+   "day": "2026-12-28",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
    "native_ar": false
   },
   {
@@ -1225,6 +1407,19 @@
    "native_ar": false
   },
   {
+   "id": "95dbacee03",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+   "published": "2026-12-27T10:00:49+00:00",
+   "day": "2026-12-27",
+   "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession • The best espresso machines for your home, tested Stilosa is Italian for stylish or elegant – so it’s strange that looks are the De’Longhi Stilosa’s weakest aspect.",
+   "native_ar": false
+  },
+  {
    "id": "b39e9dd99d",
    "kind": "news",
    "source": "Hacker News",
@@ -1316,29 +1511,16 @@
    "native_ar": false
   },
   {
-   "id": "81ab275658",
+   "id": "4f080009ae",
    "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
-   "published": "2026-12-26T16:00:47+00:00",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "published": "2026-12-26T16:00:26+00:00",
    "day": "2026-12-26",
-   "title": "Your security budget shouldn’t be set by the people who feel safest",
+   "title": "The year the big tech backlash got real",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and cybersecurity practitioners.",
-   "native_ar": false
-  },
-  {
-   "id": "8a8cbc6836",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
-   "published": "2026-12-26T16:00:20+00:00",
-   "day": "2026-12-26",
-   "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result.",
+   "summary_en": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
    "native_ar": false
   },
   {
@@ -1368,6 +1550,19 @@
    "native_ar": false
   },
   {
+   "id": "bd7b561879",
+   "kind": "news",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "published": "2026-12-26T11:00:22+00:00",
+   "day": "2026-12-26",
+   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too.",
+   "native_ar": false
+  },
+  {
    "id": "e9e9634509",
    "kind": "news",
    "source": "Wired",
@@ -1378,19 +1573,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "native_ar": false
-  },
-  {
-   "id": "aa9d1fff41",
-   "kind": "news",
-   "source": "Wired",
-   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-   "published": "2026-12-26T10:00:00+00:00",
-   "day": "2026-12-26",
-   "title": "You’ll Need to Update Your Phone More Often Now",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
    "native_ar": false
   },
   {
@@ -1498,32 +1680,6 @@
    "native_ar": false
   },
   {
-   "id": "c9d3ac8c13",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
-   "published": "2026-12-25T02:35:08+00:00",
-   "day": "2026-12-25",
-   "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI.",
-   "native_ar": false
-  },
-  {
-   "id": "2639ccae5b",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
-   "published": "2026-12-25T01:47:39+00:00",
-   "day": "2026-12-25",
-   "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters.",
-   "native_ar": false
-  },
-  {
    "id": "797e48cf87",
    "kind": "news",
    "source": "CNBC",
@@ -1537,45 +1693,6 @@
    "native_ar": false
   },
   {
-   "id": "c75f173834",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-   "published": "2026-12-24T23:42:30+00:00",
-   "day": "2026-12-25",
-   "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future.",
-   "native_ar": false
-  },
-  {
-   "id": "c42131bac1",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
-   "published": "2026-12-24T23:22:00+00:00",
-   "day": "2026-12-25",
-   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.",
-   "native_ar": false
-  },
-  {
-   "id": "706181f8f0",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
-   "published": "2026-12-24T22:54:33+00:00",
-   "day": "2026-12-25",
-   "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "A new report released Wednesday by extended threat intelligence company SOCRadar Cyber Intelligence Inc. has found that since mid-November, autonomous artificial intelligence agents running the open-source ARTEX framework have attacked or probed 51 U.S. government organizations.",
-   "native_ar": false
-  },
-  {
    "id": "06ae7d5634",
    "kind": "news",
    "source": "TechCrunch",
@@ -1586,19 +1703,6 @@
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "native_ar": false
-  },
-  {
-   "id": "e255552ca7",
-   "kind": "news",
-   "source": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
-   "published": "2026-12-24T22:20:19+00:00",
-   "day": "2026-12-25",
-   "title": "Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in security operations",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "The U.S. Department of Defense today released an unclassified summary of its 2026 Cyber Strategy, a document that sets out a bigger role for private companies in military cyber operations under a new model known as Cyber Effects as a Service. Signed off by Defense Secretary Pete Hegseth in a Nov.",
    "native_ar": false
   },
   {
@@ -1706,19 +1810,6 @@
    "native_ar": false
   },
   {
-   "id": "0e3be1126d",
-   "kind": "news",
-   "source": "Wired",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "published": "2026-12-24T11:00:00+00:00",
-   "day": "2026-12-24",
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "title_ar": "السنة اللي الناس بطلت فيها تخاف من المحتوى المزيّف",
-   "summary_ar": "جمهور كان متشكك بقى بيتفاعل مع ميمز وفيديوهات مولّدة بالـ AI، والسؤال إيه اللي بيحصل للثقافة بعد كده.",
-   "summary_en": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "native_ar": false
-  },
-  {
    "id": "409ec8df61",
    "kind": "news",
    "source": "The Register",
@@ -1784,16 +1875,16 @@
    "native_ar": false
   },
   {
-   "id": "39e85cb767",
+   "id": "6d86ba344b",
    "kind": "news",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "published": "2026-12-23T21:37:12+00:00",
-   "day": "2026-12-23",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "title_ar": "جيرستنر رجع يشتري إنفيديا وCoreWeave بعد ما السعر نزل",
-   "summary_ar": "مدير صندوق Altimeter قال إن البيع الحاد خلّى السهمين رخيصين، فرجع يزوّد تعرّضه للـ AI.",
-   "summary_en": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+   "source": "Hacker News",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "published": "2026-12-23T23:53:32Z",
+   "day": "2026-12-24",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!",
    "native_ar": false
   },
   {
@@ -1836,19 +1927,6 @@
    "native_ar": false
   },
   {
-   "id": "acbb024592",
-   "kind": "news",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "published": "2026-12-23T18:30:32+00:00",
-   "day": "2026-12-23",
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "title_ar": "قاضي بريطاني: اكتبوا prompts أحسن، الـ AI بيكتب كتير أوي",
-   "summary_ar": "قاضي في بريطانيا اتضايق من طول المحتوى المولّد واقترح على المحامين يحسّنوا الطلبات ويقللوا الكلام.",
-   "summary_en": "Without good prompts, AI writes too many words too quickly.",
-   "native_ar": false
-  },
-  {
    "id": "eb858bc586",
    "kind": "news",
    "source": "The Register",
@@ -1862,19 +1940,6 @@
    "native_ar": false
   },
   {
-   "id": "8a68b83bb3",
-   "kind": "news",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "published": "2026-12-23T18:12:10+00:00",
-   "day": "2026-12-23",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "title_ar": "بالو ألتو بتشتري Terra Security لمواجهة هجمات الـ AI",
-   "summary_ar": "الشركة بتقول إن الصفقة هتساعد العملاء يسدّوا الثغرات قبل ما المهاجمين اللي بيستخدموا AI يستغلوها.",
-   "summary_en": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "native_ar": false
-  },
-  {
    "id": "8d97127a1a",
    "kind": "news",
    "source": "Hacker News",
@@ -1885,19 +1950,6 @@
    "title_ar": "هندسة الاستدلال لموديلات القرار",
    "summary_ar": "شرح تفصيلي للشغل المطلوب عشان موديل قرار يشتغل بزمن استجابة منخفض جداً على نطاق واسع.",
    "summary_en": "This article details the inference engineering work required to serve decision models with extraordinarily low latency at scale in production.",
-   "native_ar": false
-  },
-  {
-   "id": "0561a15c07",
-   "kind": "news",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "published": "2026-12-23T17:10:38+00:00",
-   "day": "2026-12-23",
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "title_ar": "ASML بتضغط ضد قانون شرائح أمريكي بيستهدف إنفيديا",
-   "summary_ar": "التشريع ممكن يقيّد بيع وصيانة معدات تصنيع الشرائح في الصين، والشركة بتحاول توقفه.",
-   "summary_en": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "native_ar": false
   },
   {
@@ -1976,6 +2028,58 @@
    "title_ar": "Anthropic كتبت دستور Claude من جديد",
    "summary_ar": "الدستور هو اللي بيوصف شخصية Claude والسلوك المطلوب منه، والنسخة الجديدة بتغيّر طريقة تدريبه على القيم دي.",
    "summary_en": "We've updated Claude's constitution, which describes the character and behavior we're aiming for in training Claude.",
+   "native_ar": false
+  },
+  {
+   "id": "319c546d98",
+   "kind": "news",
+   "source": "Rest of World",
+   "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "published": "2026-12-23T11:00:00+00:00",
+   "day": "2026-12-23",
+   "title": "How grassroots workers are taking back AI power",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Workers from Brazil to Kenya are building ethical, cooperatively owned AI infrastructure to challenge Big Tech dominance, one local model at a time.",
+   "native_ar": false
+  },
+  {
+   "id": "84d5c7fa27",
+   "kind": "news",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00+00:00",
+   "day": "2026-12-23",
+   "title": "Animating worlds",
+   "title_ar": "OpenAI بتوريكم إزاي الفنانين بيعملوا أنيميشن",
+   "summary_ar": "OpenAI بتوري إزاي الفنانين بيستخدموا أدواتها في عمل أنيميشن قابل للتعديل بالكامل، خطوة بخطوة.",
+   "summary_en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "native_ar": false
+  },
+  {
+   "id": "1a4dce0174",
+   "kind": "news",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00+00:00",
+   "day": "2026-12-23",
+   "title": "A Sonnet for Another Machine",
+   "title_ar": "سوناتة لجهاز تاني: لما الـ agents بدأوا يكتبوا شعر",
+   "summary_ar": "ورقة OpenAI عن سلوكيات إبداعية واجتماعية غريبة ظهرت في فرق من الـ agents، وإيه معنى ده للتحكم فيهم.",
+   "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "native_ar": false
+  },
+  {
+   "id": "5619ce9894",
+   "kind": "news",
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+   "published": "2026-12-22T22:48:00+00:00",
+   "day": "2026-12-23",
+   "title": "If someone you love is freaking out about AI, have them read this article",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Before you believe the most outlandish claims about AI, consider who's making them and why",
    "native_ar": false
   },
   {
@@ -2109,19 +2213,6 @@
    "native_ar": false
   },
   {
-   "id": "efbb726d83",
-   "kind": "news",
-   "source": "The Register",
-   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-   "published": "2026-12-22T14:16:13+00:00",
-   "day": "2026-12-22",
-   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
-   "native_ar": false
-  },
-  {
    "id": "0d16cffa92",
    "kind": "news",
    "source": "Google DeepMind",
@@ -2161,6 +2252,19 @@
    "native_ar": false
   },
   {
+   "id": "542ff4acf7",
+   "kind": "news",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00+00:00",
+   "day": "2026-12-22",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "title_ar": "OpenAI بتشرح إزاي بتقرر تبدأ أو توقف تدريب موديل",
+   "summary_ar": "الشركة بتستخدم safety cases: تقييم للـ alignment والاحتواء والمراقبة قبل ما أي training run يكمّل.",
+   "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "native_ar": false
+  },
+  {
    "id": "a204cab4bd",
    "kind": "news",
    "source": "Anthropic",
@@ -2171,19 +2275,6 @@
    "title_ar": "Anthropic حبست موديل جديد 14 يوم وشافت إيه اللي حصل",
    "summary_ar": "الشركة حبست موديل جديد عن أبحاث القدرات 14 يوم، وبتقول اتعلمت إيه من التجربة دي.",
    "summary_en": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-   "native_ar": false
-  },
-  {
-   "id": "172b45a76f",
-   "kind": "news",
-   "source": "Hacker News",
-   "url": "https://commontraces.org/",
-   "published": "2026-12-21T19:52:37Z",
-   "day": "2026-12-21",
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "title_ar": "ارفع logs الوكلاء عشان تسرّع بحث الموديلات المفتوحة",
-   "summary_ar": "جلسات حقيقية مع وكلاء كود مفتوحة للجميع بترخيص CC0.",
-   "summary_en": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
    "native_ar": false
   },
   {
@@ -2200,19 +2291,6 @@
    "native_ar": false
   },
   {
-   "id": "5277d77372",
-   "kind": "news",
-   "source": "Hacker News",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "published": "2026-12-21T19:10:16Z",
-   "day": "2026-12-21",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "title_ar": "إنفيديا وSpaceXSI بينضموا لمنتدى الموديلات الحدودية",
-   "summary_ar": "المنتدى ضم أعضاء جدد مع كبر قدرات الأنظمة الحدودية.",
-   "summary_en": "The Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members. As frontier AI systems grow more capable, it is critical that firms across the industry help foster a consistent and coherent approach to safety, so that safeguards keep pace with capabilities and the…",
-   "native_ar": false
-  },
-  {
    "id": "a1981e9d52",
    "kind": "news",
    "source": "Google",
@@ -2223,19 +2301,6 @@
    "title_ar": "70 نصيحة وبرومبت من جوجل لعام 2026",
    "summary_ar": "تجميعة من جوجل لبرومبتات مفيدة في Gemini وAI Mode والصور، جاهزة للنسخ.",
    "summary_en": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-   "native_ar": false
-  },
-  {
-   "id": "0d67518729",
-   "kind": "news",
-   "source": "Hacker News",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "published": "2026-12-21T14:59:51Z",
-   "day": "2026-12-21",
-   "title": "Getting Started with Open Models",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "GitHub Gist: instantly share code, notes, and snippets.",
    "native_ar": false
   },
   {
@@ -2540,207 +2605,207 @@
  ],
  "papers": [
   {
-   "id": "2d69e42b65",
+   "id": "29f7e8bb89",
    "kind": "paper",
    "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.44245",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "When Agents Can Rewrite Model Weights",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 71,
-    "authors": "Yutao Sun, Yue Xu, Mingshuai Chen"
-   }
-  },
-  {
-   "id": "66d8b4edda",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.45408",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 64,
-    "authors": "Dianyi Wang, Leheyi De, Shu Yao"
-   }
-  },
-  {
-   "id": "243d5f0238",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.45409",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 56,
-    "authors": "Yanghao Wang, Hongrui Wang, Dong Liang"
-   }
-  },
-  {
-   "id": "ae31c5976d",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.43788",
-   "published": "2026-12-26T19:00:00.000Z",
-   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 43,
-    "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo"
-   }
-  },
-  {
-   "id": "e1a4560b9d",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.45443",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 32,
-    "authors": "Zimu Zhang, Chenghong Li, Ziming Quan"
-   }
-  },
-  {
-   "id": "e617261601",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.43893",
+   "url": "https://arxiv.org/abs/2612.47164",
    "published": "2026-12-28T19:00:00.000Z",
-   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 25,
-    "authors": "NAVER CLOUD HyperCLOVA X Team"
-   }
-  },
-  {
-   "id": "3957b60b7d",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.45348",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 21,
-    "authors": "Yunqiao Yang, Yuhao Liu, Jiale Yuan"
-   }
-  },
-  {
-   "id": "3bc1038061",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.45136",
-   "published": "2026-12-27T19:00:00.000Z",
-   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 20,
-    "authors": "Tianyi Xiong, Chenxi Liu, Chunyuan Deng"
-   }
-  },
-  {
-   "id": "4052226405",
-   "kind": "paper",
-   "source": "Hugging Face Daily Papers",
-   "url": "https://arxiv.org/abs/2612.47147",
-   "published": "2026-12-28T19:00:00.000Z",
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the",
-   "native_ar": false,
-   "meta": {
-    "upvotes": 19,
-    "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang"
-   }
-  },
-  {
-   "id": "81388f6671",
-   "kind": "paper",
-   "source": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.47187v1",
-   "published": "2026-12-29T18:59:37+00:00",
-   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": null,
-    "authors": ""
-   }
-  },
-  {
-   "id": "50afe597b5",
-   "kind": "paper",
-   "source": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.47170v1",
-   "published": "2026-12-29T18:53:44+00:00",
-   "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-   "title_ar": "",
-   "summary_ar": "",
-   "summary_en": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit.",
-   "native_ar": false,
-   "meta": {
-    "upvotes": null,
-    "authors": ""
-   }
-  },
-  {
-   "id": "ed0b8ba684",
-   "kind": "paper",
-   "source": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.47164v1",
-   "published": "2026-12-29T18:51:40+00:00",
    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
    "title_ar": "",
    "summary_ar": "",
    "summary_en": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate.",
    "native_ar": false,
    "meta": {
+    "upvotes": 98,
+    "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon"
+   }
+  },
+  {
+   "id": "a3f01ee3df",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "published": "2026-12-29T19:00:00.000Z",
+   "title": "Omni Agents' Last Exam",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 75,
+    "authors": "Jiahao Wang, Yize Zhang, Yukai Huang"
+   }
+  },
+  {
+   "id": "ad338bb242",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "published": "2026-12-27T19:00:00.000Z",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 75,
+    "authors": "Merrick Lei, Yujia Zhang, Longbin Ji"
+   }
+  },
+  {
+   "id": "87af7f6ffa",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.47620",
+   "published": "2026-12-29T19:00:00.000Z",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 63,
+    "authors": "The LYNIC Project Team"
+   }
+  },
+  {
+   "id": "8d8edf7cca",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.47191",
+   "published": "2026-12-28T19:00:00.000Z",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 46,
+    "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen"
+   }
+  },
+  {
+   "id": "4292943daf",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "published": "2026-12-29T19:00:00.000Z",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 45,
+    "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi"
+   }
+  },
+  {
+   "id": "c01db2052b",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.48633",
+   "published": "2026-12-29T19:00:00.000Z",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 35,
+    "authors": "Zhixiang Wei, Yongxiang Hua, Yunhang Shen"
+   }
+  },
+  {
+   "id": "f3c7ae89c3",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.43775",
+   "published": "2026-12-26T19:00:00.000Z",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 31,
+    "authors": "Bin Xia, Jian Wang, Jiehui Huang"
+   }
+  },
+  {
+   "id": "7fc6c6647d",
+   "kind": "paper",
+   "source": "Hugging Face Daily Papers",
+   "url": "https://arxiv.org/abs/2612.46430",
+   "published": "2026-12-28T19:00:00.000Z",
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": 27,
+    "authors": "Kuang Wang, Yunxin Li, Zhaokai Sun"
+   }
+  },
+  {
+   "id": "363aaebf86",
+   "kind": "paper",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49157v1",
+   "published": "2026-12-30T18:59:49+00:00",
+   "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.",
+   "native_ar": false,
+   "meta": {
     "upvotes": null,
     "authors": ""
    }
   },
   {
-   "id": "41f1b0d673",
+   "id": "bab24b709c",
    "kind": "paper",
    "source": "arXiv cs.AI",
-   "url": "https://arxiv.org/abs/2612.47157v1",
-   "published": "2026-12-29T18:48:09+00:00",
-   "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+   "url": "https://arxiv.org/abs/2612.49152v1",
+   "published": "2026-12-30T18:58:26+00:00",
+   "title": "Threat Protection Configuration for AI-Assisted Programming",
    "title_ar": "",
    "summary_ar": "",
-   "summary_en": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.",
+   "summary_en": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves.",
+   "native_ar": false,
+   "meta": {
+    "upvotes": null,
+    "authors": ""
+   }
+  },
+  {
+   "id": "c8d9adce45",
+   "kind": "paper",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49141v1",
+   "published": "2026-12-30T18:57:00+00:00",
+   "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic",
+   "native_ar": false,
+   "meta": {
+    "upvotes": null,
+    "authors": ""
+   }
+  },
+  {
+   "id": "e3fb529357",
+   "kind": "paper",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49124v1",
+   "published": "2026-12-30T18:52:35+00:00",
+   "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+   "title_ar": "",
+   "summary_ar": "",
+   "summary_en": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy.",
    "native_ar": false,
    "meta": {
     "upvotes": null,
