@@ -5,111 +5,167 @@
 <link>https://malkzidan.github.io/madar/</link>
 <description>AI, from the source. AI news from the source, in English with the Arabic beside it.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 12:52:43 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:32:02 +0000</lastBuildDate>
 <atom:link href="https://malkzidan.github.io/madar/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Physical AI’s big year came with warning signs of a possible slowdown</title>
-<link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
-<guid isPermaLink="true">https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</guid>
-<pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
-<category>Ars Technica</category>
-<description><![CDATA[<p>Physical AI trends to watch are remaking work, war, and robotics supply chains.</p><p>Ars Technica</p>]]></description>
+<title>China&#x27;s proposed AI law would protect open-source developers from liability</title>
+<link>https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/</link>
+<guid isPermaLink="true">https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/</guid>
+<pubDate>Sat, 02 Jan 2027 11:21:22 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>China&#x27;s sweeping AI bill aims to bolster the country&#x27;s AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered.</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>As AI cranks up datacenter voltage, solid-state transformers take the strain</title>
+<link>https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741</link>
+<guid isPermaLink="true">https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741</guid>
+<pubDate>Sat, 02 Jan 2027 10:15:00 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Why AI isn&#x27;t out to take over the world, according to a Google Deepmind researcher</title>
+<link>https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</link>
+<guid isPermaLink="true">https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</guid>
+<pubDate>Sat, 02 Jan 2027 09:46:41 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>Google Deepmind&#x27;s Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box&#x27;s &quot;mind,&quot; we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what…</p><p>The Decoder</p>]]></description>
+</item>
+<item>
+<title>AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions</title>
+<link>https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027</link>
+<guid isPermaLink="true">https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:43 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill…</p><p>The Guardian</p>]]></description>
+</item>
+<item>
+<title>Domain experts: How industry experience can help you land your dream AI job</title>
+<link>https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html</guid>
+<pubDate>Sat, 02 Jan 2027 05:01:01 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>AI startups are hiring for industry know-how, not just engineering skills.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Anthropic says some Claude user data was &#x27;unintentionally&#x27; sent to a fraud detection vendor</title>
+<link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/</link>
+<guid isPermaLink="true">https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/</guid>
+<pubDate>Fri, 01 Jan 2027 22:36:00 +0000</pubDate>
+<category>Engadget</category>
+<description><![CDATA[<p>Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.</p><p>Engadget</p>]]></description>
+</item>
+<item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+<pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+<category>The Verge</category>
+<description><![CDATA[<p>Has someone ever recorded you with a Plaud AI voice recorder? It&#x27;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.</p><p>The Verge</p>]]></description>
+</item>
+<item>
+<title>Detecting speech without AI in just 18 KiB of C</title>
+<link>https://arxiv.org/abs/2612.49265</link>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
+<pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>Abstract page for arXiv paper 2612.49265: code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>How to regain control of your feed if you’re sticking with social media</title>
+<link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+<guid isPermaLink="true">https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+<pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+<category>TechCrunch</category>
+<description><![CDATA[<p>Quitting social media is easier said than done. But, if you&#x27;re tired of your feeds and aren&#x27;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</p><p>TechCrunch</p>]]></description>
 </item>
 <item>
 <title>OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&#x27;s RAISE Act, which goes into effect Jan. 1</title>
 <link>https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html</link>
 <guid isPermaLink="true">https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html</guid>
-<pubDate>Fri, 01 Jan 2027 11:00:01 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 17:22:10 +0000</pubDate>
 <category>CNBC</category>
 <description><![CDATA[<p>The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.</p><p>CNBC</p>]]></description>
 </item>
 <item>
-<title>The rise of the alt AI accelerators</title>
-<link>https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280</link>
-<guid isPermaLink="true">https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280</guid>
-<pubDate>Fri, 01 Jan 2027 09:14:00 +0000</pubDate>
-<category>The Register</category>
-<description><![CDATA[<p>November&#x27;s SC26 conference was chock full of Nvidia news, both from the company and about it, which served to suck a lot of the rhetorical oxygen out of the Windy City. Primary rival AMD&#x27;s messaging around its new CPUs and GPUs was a bit muted due to the onslaught of fast-moving Nvidia news.</p><p>The Register</p>]]></description>
-</item>
-<item>
-<title>OpenAI&#x27;s desktop app kept sending local code to its servers despite privacy opt-outs</title>
-<link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link>
-<guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
-<pubDate>Fri, 01 Jan 2027 09:01:47 +0000</pubDate>
+<title>Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</title>
+<link>https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</link>
+<guid isPermaLink="true">https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</guid>
+<pubDate>Fri, 01 Jan 2027 17:12:50 +0000</pubDate>
 <category>The Decoder</category>
-<description><![CDATA[<p>OpenAI&#x27;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text.</p><p>The Decoder</p>]]></description>
+<description><![CDATA[<p>Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.</p><p>The Decoder</p>]]></description>
 </item>
 <item>
-<title>Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</title>
-<link>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</link>
-<guid isPermaLink="true">https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</guid>
-<pubDate>Fri, 01 Jan 2027 08:01:11 +0000</pubDate>
-<category>The Decoder</category>
-<description><![CDATA[<p>The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.</p><p>The Decoder</p>]]></description>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+<pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+<category>The Verge</category>
+<description><![CDATA[<p>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.</p><p>The Verge</p>]]></description>
 </item>
 <item>
-<title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
-<link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
-<guid isPermaLink="true">https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</guid>
-<pubDate>Fri, 01 Jan 2027 06:00:11 +0000</pubDate>
-<category>The Guardian</category>
-<description><![CDATA[<p>Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said.</p><p>The Guardian</p>]]></description>
-</item>
-<item>
-<title>Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027</title>
-<link>https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy</link>
-<guid isPermaLink="true">https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy</guid>
-<pubDate>Fri, 01 Jan 2027 05:00:10 +0000</pubDate>
-<category>The Guardian</category>
-<description><![CDATA[<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.</p><p>The Guardian</p>]]></description>
-</item>
-<item>
-<title>FCC grants second approval for an orbital AI data center</title>
-<link>https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/</link>
-<guid isPermaLink="true">https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/</guid>
-<pubDate>Fri, 01 Jan 2027 03:39:33 +0000</pubDate>
+<title>Plaud users&#x27; recordings, transcriptions and AI summaries were accessed in a recent breach</title>
+<link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/</link>
+<guid isPermaLink="true">https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/</guid>
+<pubDate>Fri, 01 Jan 2027 16:50:29 +0000</pubDate>
 <category>Engadget</category>
-<description><![CDATA[<p>The company, which received the FCC&#x27;s second approval for an AI data center, got permission to launch 88,000 satellites.</p><p>Engadget</p>]]></description>
+<description><![CDATA[<p>Plaud Keep up with Engadget: Add to favorites Get Newsletter AI notetaking company Plaud has disclosed a recent cybersecurity incident in which it says an unauthorized actor accessed &quot;certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.&quot;</p><p>Engadget</p>]]></description>
 </item>
 <item>
-<title>FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit</title>
-<link>https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/</guid>
-<pubDate>Fri, 01 Jan 2027 03:04:57 +0000</pubDate>
-<category>SiliconANGLE</category>
-<description><![CDATA[<p>Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit.</p><p>SiliconANGLE</p>]]></description>
+<title>Newer Claude seems more willing to implement user tracking</title>
+<link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+<guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
+<pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation.</p><p>Hacker News</p>]]></description>
 </item>
 <item>
-<title>FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence</title>
-<link>https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/</guid>
-<pubDate>Fri, 01 Jan 2027 02:04:34 +0000</pubDate>
-<category>SiliconANGLE</category>
-<description><![CDATA[<p>The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc.</p><p>SiliconANGLE</p>]]></description>
+<title>Meet Blood, an agent-first programming language coders actually enjoy</title>
+<link>https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</link>
+<guid isPermaLink="true">https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</guid>
+<pubDate>Fri, 01 Jan 2027 16:30:00 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>Anomaly&#x27;s agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.</p><p>The Register</p>]]></description>
 </item>
 <item>
-<title>ChatGPT Desktop bug sent users’ code to OpenAI servers</title>
-<link>https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/</guid>
-<pubDate>Fri, 01 Jan 2027 01:56:12 +0000</pubDate>
-<category>SiliconANGLE</category>
-<description><![CDATA[<p>A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission. Mooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, revealed the issue this morning. OpenAI released a patch shortly thereafter.</p><p>SiliconANGLE</p>]]></description>
+<title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
+<link>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</link>
+<guid isPermaLink="true">https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</guid>
+<pubDate>Fri, 01 Jan 2027 16:01:51 +0000</pubDate>
+<category>The Decoder</category>
+<description><![CDATA[<p>Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX&#x27;s platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.</p><p>The Decoder</p>]]></description>
 </item>
 <item>
-<title>River AI releases cutting-edge River-1-Base model developed in 60 days</title>
-<link>https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/</guid>
-<pubDate>Fri, 01 Jan 2027 00:25:14 +0000</pubDate>
-<category>SiliconANGLE</category>
-<description><![CDATA[<p>River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD Ventures.</p><p>SiliconANGLE</p>]]></description>
+<title>The frustrations of Show HN in the AI age</title>
+<link>https://timjansen.id/p/feed/post/21</link>
+<guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
+<pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>This page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json, which any feed reader can follow, and the profile is in about.md, contact.vcf and following.opml.</p><p>Hacker News</p>]]></description>
 </item>
 <item>
-<title>SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests</title>
-<link>https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/</link>
-<guid isPermaLink="true">https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/</guid>
-<pubDate>Thu, 31 Dec 2026 22:35:14 +0000</pubDate>
+<title>2027 will be the year of the AI backlash</title>
+<link>https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/</link>
+<guid isPermaLink="true">https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/</guid>
+<pubDate>Fri, 01 Jan 2027 15:30:56 +0000</pubDate>
 <category>SiliconANGLE</category>
-<description><![CDATA[<p>Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model.</p><p>SiliconANGLE</p>]]></description>
+<description><![CDATA[<p>A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to meet.</p><p>SiliconANGLE</p>]]></description>
+</item>
+<item>
+<title>DINO.mp4: A tiny vision model compiled to H.264</title>
+<link>https://github.com/dimentary/dino-mp4</link>
+<guid isPermaLink="true">https://github.com/dimentary/dino-mp4</guid>
+<pubDate>Fri, 01 Jan 2027 15:29:57 +0000</pubDate>
+<category>Hacker News</category>
+<description><![CDATA[<p>A tiny vision model compiled to H.264. Stock FFmpeg runs segmentation, depth and a tracker that learns from frame one. - dimentary/dino-mp4</p><p>Hacker News</p>]]></description>
+</item>
+<item>
+<title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
+<link>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</link>
+<guid isPermaLink="true">https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</guid>
+<pubDate>Fri, 01 Jan 2027 15:00:23 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or…</p><p>The Guardian</p>]]></description>
 </item>
 <item>
 <title>Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches</title>
@@ -248,14 +304,6 @@
 <description><![CDATA[<p>For ultrawide fans, the company also has a new 57-inch model.</p><p>Engadget</p>]]></description>
 </item>
 <item>
-<title>Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur</title>
-<link>https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments</link>
-<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments</guid>
-<pubDate>Wed, 30 Dec 2026 19:53:28 +0000</pubDate>
-<category>The Guardian</category>
-<description><![CDATA[<p>Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.</p><p>The Guardian</p>]]></description>
-</item>
-<item>
 <title>Claude 5.6 now bans genealogical research?</title>
 <link>https://imgur.com/a/3YQon9a</link>
 <guid isPermaLink="true">https://imgur.com/a/3YQon9a</guid>
@@ -280,28 +328,12 @@
 <description><![CDATA[<p>In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.</p><p>CNBC</p>]]></description>
 </item>
 <item>
-<title>Medical journal NEJM AI makes AI checks a standard part of peer review</title>
-<link>https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</link>
-<guid isPermaLink="true">https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</guid>
-<pubDate>Wed, 30 Dec 2026 18:17:47 +0000</pubDate>
-<category>The Decoder</category>
-<description><![CDATA[<p>Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions.</p><p>The Decoder</p>]]></description>
-</item>
-<item>
-<title>Elon Musk&#x27;s SpaceXSI reportedly trained Grok on Claude&#x27;s answers</title>
-<link>https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</link>
-<guid isPermaLink="true">https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</guid>
-<pubDate>Wed, 30 Dec 2026 17:35:15 +0000</pubDate>
-<category>The Decoder</category>
-<description><![CDATA[<p>For more than a year, SpaceX secretly used Anthropic&#x27;s models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers.</p><p>The Decoder</p>]]></description>
-</item>
-<item>
-<title>When AI agents call, South Korea says it&#x27;s OK to hang up</title>
-<link>https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/</link>
-<guid isPermaLink="true">https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/</guid>
-<pubDate>Wed, 30 Dec 2026 16:38:56 +0000</pubDate>
-<category>The Decoder</category>
-<description><![CDATA[<p>South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.</p><p>The Decoder</p>]]></description>
+<title>Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026</title>
+<link>https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026</link>
+<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026</guid>
+<pubDate>Wed, 30 Dec 2026 16:00:26 +0000</pubDate>
+<category>The Guardian</category>
+<description><![CDATA[<p>Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence.</p><p>The Guardian</p>]]></description>
 </item>
 <item>
 <title>Meta AI boss apologises for using slur and calling humans &#x27;stupid&#x27; in leaked audio</title>
@@ -334,6 +366,30 @@
 <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
 <category>The Verge</category>
 <description><![CDATA[<p>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.</p><p>The Verge</p>]]></description>
+</item>
+<item>
+<title>Entrust acquires PlainID to build enterprise trust layer for AI agents</title>
+<link>https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/</link>
+<guid isPermaLink="true">https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/</guid>
+<pubDate>Wed, 30 Dec 2026 14:25:03 +0000</pubDate>
+<category>SiliconANGLE</category>
+<description><![CDATA[<p>To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based access controls.</p><p>SiliconANGLE</p>]]></description>
+</item>
+<item>
+<title>Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says</title>
+<link>https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html</link>
+<guid isPermaLink="true">https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html</guid>
+<pubDate>Wed, 30 Dec 2026 13:33:31 +0000</pubDate>
+<category>CNBC</category>
+<description><![CDATA[<p>Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.</p><p>CNBC</p>]]></description>
+</item>
+<item>
+<title>Less power, less complexity, less latency: Lambda sings praise for CPO switching</title>
+<link>https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365</link>
+<guid isPermaLink="true">https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365</guid>
+<pubDate>Wed, 30 Dec 2026 13:11:00 +0000</pubDate>
+<category>The Register</category>
+<description><![CDATA[<p>OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia&#x27;s co-packaged optical switching tech</p><p>The Register</p>]]></description>
 </item>
 <item>
 <title>House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February</title>
@@ -512,14 +568,6 @@
 <description><![CDATA[<p>&#x27;Patching becomes an overnight emergency,&#x27; former FBI cyber official tells El Reg</p><p>The Register</p>]]></description>
 </item>
 <item>
-<title>2026 was the year that AI changed security forever</title>
-<link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
-<guid isPermaLink="true">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
-<pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-<category>Ars Technica</category>
-<description><![CDATA[<p>The good, the bad, and the hype of AI&#x27;s role in today&#x27;s security regimens.</p><p>Ars Technica</p>]]></description>
-</item>
-<item>
 <title>SomebodyGPT – Humans Replace AI</title>
 <link>https://somebodygpt.com/</link>
 <guid isPermaLink="true">https://somebodygpt.com/</guid>
@@ -558,6 +606,14 @@
 <pubDate>Mon, 28 Dec 2026 08:24:00 +0000</pubDate>
 <category>The Register</category>
 <description><![CDATA[<p>Researchers are learning to trace models&#x27; inner workings. Can we please call it something better than mechanistic interpretability?</p><p>The Register</p>]]></description>
+</item>
+<item>
+<title>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</title>
+<link>https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss</guid>
+<pubDate>Mon, 28 Dec 2026 03:37:58 +0000</pubDate>
+<category>BBC News</category>
+<description><![CDATA[<p>The firm is under scrutiny over alleged chip smuggling and an ex-executive&#x27;s affair with Jensen Huang.</p><p>BBC News</p>]]></description>
 </item>
 <item>
 <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
@@ -848,14 +904,6 @@
 <description><![CDATA[<p>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p><p>TechCrunch</p>]]></description>
 </item>
 <item>
-<title>Popular to-do app Things now works with ChatGPT and Claude</title>
-<link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
-<pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-<category>TechCrunch</category>
-<description><![CDATA[<p>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</p><p>TechCrunch</p>]]></description>
-</item>
-<item>
 <title>Meta Has Created a Circular Dead Internet of AI Advertising Hell / ميتا بتبني إنترنت ميت من إعلانات الـ AI</title>
 <link>https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</link>
 <guid isPermaLink="true">https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</guid>
@@ -888,70 +936,6 @@
 <description><![CDATA[<p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…</p><p dir="rtl" lang="ar">مؤرخ من جونز هوبكنز بيحكي إزاي الأدوات غيّرت إحساسه بالوقت، وإن اللي بيحصل مش بس تغيير تقني.</p><p>MIT Technology Review</p>]]></description>
 </item>
 <item>
-<title>How AI ‘bad bots’ are threatening public access to UK cultural archives</title>
-<link>https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives</link>
-<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives</guid>
-<pubDate>Thu, 24 Dec 2026 07:00:54 +0000</pubDate>
-<category>The Guardian</category>
-<description><![CDATA[<p>Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack.</p><p>The Guardian</p>]]></description>
-</item>
-<item>
-<title>AI is accelerating cyberattacks — experts warn of even more damage in 2027</title>
-<link>https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html</link>
-<guid isPermaLink="true">https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html</guid>
-<pubDate>Thu, 24 Dec 2026 06:00:02 +0000</pubDate>
-<category>CNBC</category>
-<description><![CDATA[<p>AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.</p><p>CNBC</p>]]></description>
-</item>
-<item>
-<title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
-<link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
-<guid isPermaLink="true">https://micjm.com/blog/opus-5.6-most-condescending/</guid>
-<pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
-<category>Hacker News</category>
-<description><![CDATA[<p>Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!</p><p>Hacker News</p>]]></description>
-</item>
-<item>
-<title>Developers share 3 ways to keep your AI agents from going rogue</title>
-<link>https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331</link>
-<guid isPermaLink="true">https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331</guid>
-<pubDate>Wed, 23 Dec 2026 22:18:13 +0000</pubDate>
-<category>The Register</category>
-<description><![CDATA[<p>QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes</p><p>The Register</p>]]></description>
-</item>
-<item>
-<title>Firecracker vs. GVisor for AI Agent Sandboxes / Firecracker ولا GVisor؟ مقارنة صناديق حماية وكلاء الـ AI</title>
-<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
-<category>Hacker News</category>
-<description><![CDATA[<p>Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.</p><p dir="rtl" lang="ar">مقارنة عملية بين الاتنين في العزل والتوافق مع لينكس ودوكر ودعم كروت الرسوميات.</p><p>Hacker News</p>]]></description>
-</item>
-<item>
-<title>Open-source AI backers are organizing for a Washington fight</title>
-<link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-<guid isPermaLink="true">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
-<pubDate>Wed, 23 Dec 2026 19:17:45 +0000</pubDate>
-<category>Hacker News</category>
-<description><![CDATA[<p>Kylie Cooper/Reuters Post Email Whatsapp Copy link Sign up for Semafor Technology: What’s next in the new era of tech. Read it now.</p><p>Hacker News</p>]]></description>
-</item>
-<item>
-<title>Nvidia appoints interim crisis team for the next time something goes Huang / إنفيديا عملت فريق أزمات احتياطي لو حصل لهوانغ حاجة</title>
-<link>https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</link>
-<guid isPermaLink="true">https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</guid>
-<pubDate>Wed, 23 Dec 2026 18:29:19 +0000</pubDate>
-<category>The Register</category>
-<description><![CDATA[<p>If he is ever &#x27;hit by a bus&#x27; or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running</p><p dir="rtl" lang="ar">الهدف إن الشركة تفضل شغالة لو الرئيس التنفيذي غاب لأي سبب، بما في ذلك مشاكل مع الكونجرس.</p><p>The Register</p>]]></description>
-</item>
-<item>
-<title>Inference engineering for decision models / هندسة الاستدلال لموديلات القرار</title>
-<link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link>
-<guid isPermaLink="true">https://www.baseten.co/blog/inference-engineering-for-decision-models/</guid>
-<pubDate>Wed, 23 Dec 2026 17:15:15 +0000</pubDate>
-<category>Hacker News</category>
-<description><![CDATA[<p>This article details the inference engineering work required to serve decision models with extraordinarily low latency at scale in production.</p><p dir="rtl" lang="ar">شرح تفصيلي للشغل المطلوب عشان موديل قرار يشتغل بزمن استجابة منخفض جداً على نطاق واسع.</p><p>Hacker News</p>]]></description>
-</item>
-<item>
 <title>Beautiful bird photos inside</title>
 <link>https://www.404media.co/beautiful-bird-photos-inside/</link>
 <guid isPermaLink="true">https://www.404media.co/beautiful-bird-photos-inside/</guid>
@@ -974,14 +958,6 @@
 <pubDate>Wed, 23 Dec 2026 14:40:00 +0000</pubDate>
 <category>MIT News</category>
 <description><![CDATA[<p>A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.</p><p dir="rtl" lang="ar">باحث معروف في أنظمة قواعد البيانات، ومادين بياخد إدارة أكبر قسم هندسة وعلوم حاسب في MIT.</p><p>MIT News</p>]]></description>
-</item>
-<item>
-<title>The great AI freakout is coming</title>
-<link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-<guid isPermaLink="true">https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</guid>
-<pubDate>Wed, 23 Dec 2026 13:24:42 +0000</pubDate>
-<category>Hacker News</category>
-<description><![CDATA[<p>People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the</p><p>Hacker News</p>]]></description>
 </item>
 <item>
 <title>Anthropic&#x27;s internal AI agents could cheat safety controls, report says</title>
@@ -1054,14 +1030,6 @@
 <pubDate>Tue, 22 Dec 2026 18:30:10 +0000</pubDate>
 <category>The Guardian</category>
 <description><![CDATA[<p>AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world?</p><p dir="rtl" lang="ar">مقال بيقول إن الشركات بتنزّل موديلات تجريبية على الجمهور من غير حساب كافي للعواقب.</p><p>The Guardian</p>]]></description>
-</item>
-<item>
-<title>‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’</title>
-<link>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</link>
-<guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</guid>
-<pubDate>Tue, 22 Dec 2026 16:00:07 +0000</pubDate>
-<category>The Guardian</category>
-<description><![CDATA[<p>Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand.</p><p>The Guardian</p>]]></description>
 </item>
 <item>
 <title>Stop Talking to Me With AI</title>
